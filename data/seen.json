@@ -128,22 +128,27 @@
   "first": "2026-12-26T15:18:18.991Z"
  },
  "buildoff2026autonomousgarbagecollectingrobotchallenge": {
-  "first": "2026-12-26T15:18:18.991Z"
+  "first": "2026-12-26T15:18:18.991Z",
+  "reminded": true
  },
  "quackathon24hourcodingagenthackathonbyproduck": {
-  "first": "2026-12-26T15:18:18.991Z"
+  "first": "2026-12-26T15:18:18.991Z",
+  "reminded": true
  },
  "genisysworldslargestagenticaihackathon": {
-  "first": "2026-12-26T15:18:18.991Z"
+  "first": "2026-12-26T15:18:18.991Z",
+  "reminded": true
  },
  "hacksprint30": {
   "first": "2026-12-26T15:18:18.991Z"
  },
  "stockrollthenationalmarketsimulation": {
-  "first": "2026-12-26T15:18:18.991Z"
+  "first": "2026-12-26T15:18:18.991Z",
+  "reminded": true
  },
  "grabthetechxthecodevibeshackathon202627": {
-  "first": "2026-12-26T15:18:18.991Z"
+  "first": "2026-12-26T15:18:18.991Z",
+  "reminded": true
  },
  "pulsequest": {
   "first": "2026-12-26T15:18:18.991Z"
@@ -1191,5 +1196,8 @@
  },
  "nextgenstemhackathon": {
   "first": "2026-12-26T16:29:36.236Z"
+ },
+ "byteblitzinstronova2k27": {
+  "first": "2026-12-26T18:31:36.471Z"
  }
 }
