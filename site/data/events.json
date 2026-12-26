@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-26T15:36:54.586Z",
+ "checked": "2026-12-26T16:26:09.211Z",
  "failed": [
   "Devfolio"
  ],
@@ -1800,29 +1800,6 @@
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
   {
-   "id": "unstop-1870928",
-   "source": "Unstop",
-   "name": "JoyStix DTU Winter 2026 Game Jam",
-   "org": "Delhi Technological University (DTU), New Delhi",
-   "url": "https://unstop.com/hackathons/joystix-winter-game-jam-dtu-new-delhi-1870928",
-   "region": "India",
-   "mode": "online",
-   "place": "Online",
-   "starts": "",
-   "ends": "",
-   "deadline": "2026-12-30T19:05:29.000Z",
-   "approx": false,
-   "paid": false,
-   "prizeInr": 5000,
-   "prizeUsd": 0,
-   "prize": "₹5,000",
-   "team": "1-5",
-   "travel": "",
-   "topics": [],
-   "notable": true,
-   "firstSeen": "2026-12-26T15:18:18.991Z"
-  },
-  {
    "id": "devpost-32231",
    "source": "Devpost",
    "name": "Zyrelyx Global AI Hackathon",
@@ -3201,31 +3178,6 @@
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
   {
-   "id": "unstop-1814354",
-   "source": "Unstop",
-   "name": "India AI Fest 2027 | AI Hackathon",
-   "org": "Internet and Mobile Association of India",
-   "url": "https://unstop.com/hackathons/crp-india-ai-fest-2027-ai-hackathon-internet-and-mobile-association-of-india-1814354",
-   "region": "India",
-   "mode": "online",
-   "place": "Online",
-   "starts": "",
-   "ends": "",
-   "deadline": "2027-01-02T18:29:00.000Z",
-   "approx": false,
-   "paid": false,
-   "prizeInr": 0,
-   "prizeUsd": 0,
-   "prize": "",
-   "team": "1-2",
-   "travel": "",
-   "topics": [
-    "AI"
-   ],
-   "notable": false,
-   "firstSeen": "2026-12-26T15:18:18.991Z"
-  },
-  {
    "id": "unstop-1883713",
    "source": "Unstop",
    "name": "DataQuest 2027",
@@ -3320,6 +3272,31 @@
     "Security"
    ],
    "notable": true,
+   "firstSeen": "2026-12-26T15:18:18.991Z"
+  },
+  {
+   "id": "unstop-1814354",
+   "source": "Unstop",
+   "name": "India AI Fest 2027 | AI Hackathon",
+   "org": "Internet and Mobile Association of India",
+   "url": "https://unstop.com/hackathons/crp-india-ai-fest-2027-ai-hackathon-internet-and-mobile-association-of-india-1814354",
+   "region": "India",
+   "mode": "online",
+   "place": "Online",
+   "starts": "",
+   "ends": "",
+   "deadline": "2027-01-02T18:29:00.000Z",
+   "approx": false,
+   "paid": false,
+   "prizeInr": 0,
+   "prizeUsd": 0,
+   "prize": "",
+   "team": "1-2",
+   "travel": "",
+   "topics": [
+    "AI"
+   ],
+   "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
   {
@@ -4076,6 +4053,29 @@
     "Cloud"
    ],
    "notable": false,
+   "firstSeen": "2026-12-26T15:18:18.991Z"
+  },
+  {
+   "id": "unstop-1870928",
+   "source": "Unstop",
+   "name": "JoyStix DTU Winter 2026 Game Jam",
+   "org": "Delhi Technological University (DTU), New Delhi",
+   "url": "https://unstop.com/hackathons/joystix-winter-game-jam-dtu-new-delhi-1870928",
+   "region": "India",
+   "mode": "online",
+   "place": "Online",
+   "starts": "",
+   "ends": "",
+   "deadline": "2027-01-05T18:05:29.000Z",
+   "approx": false,
+   "paid": false,
+   "prizeInr": 5000,
+   "prizeUsd": 0,
+   "prize": "₹5,000",
+   "team": "1-5",
+   "travel": "",
+   "topics": [],
+   "notable": true,
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
   {
