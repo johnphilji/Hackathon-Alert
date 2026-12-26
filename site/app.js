@@ -1,5 +1,6 @@
 import { draft, aiPrompt } from './match.js';
 import { INTERESTS, isOpen, daysLeft, judge, picks, prize } from './picks.js';
+import { EMPTY, SORTS, PRIZES, TEAMS, addDays, search, active } from './filters.js';
 import { art, paint } from './art.js';
 import { locate, SUGGESTED } from './geo.js';
 import * as cloud from './cloud.js';
@@ -145,21 +146,65 @@ function item(e) {
     el('div', {}, el('h3', {}, e.name), el('p', { class: 'mut' }, [s && { saved: 'Saved', applied: 'Applied', skipped: 'Skipped' }[s], place(e), prize(e), e.paid && 'Entry fee', e.travel && 'Travel support'].filter(Boolean).join(' · '))),
     el('div', { class: 'left' }, el('span', { class: 'big' }, n), el('small', {}, unit)));
 }
-const FILTERS = { All: () => true, 'Strong picks': e => e.notable, 'This week': e => { const d = daysLeft(e); return d !== null && d <= 7; }, Online: e => e.mode === 'online' || e.mode === 'hybrid', 'In person': e => e.mode !== 'online', 'Travel support': e => e.travel, 'Free entry': e => !e.paid };
-const browsing = { q: '', filter: 'All', shown: 30 };
+const FUNNEL = 'M4 7h16M7 12h10M10 17h4', CROSS = 'M7 7l10 10M17 7L7 17';
+const browsing = { q: '', sort: 'closing', f: { ...EMPTY }, shown: 30 };
+const weekOf = () => ({ by: 'closing', from: addDays(new Date(), 0), to: addDays(new Date(), 7) });
+const QUICK = [['Strong picks', () => ({ strong: true })], ['Closing this week', weekOf], ['Online', () => ({ mode: 'online' })], ['In person', () => ({ mode: 'offline' })], ['Free entry', () => ({ free: true })], ['Travel support', () => ({ travel: true })]];
+const has = (f, patch) => Object.entries(patch).every(([k, v]) => f[k] === v);
 function browse() {
-  const box = el('div', { class: 'list' }), count = el('p', { class: 'mut', 'aria-live': 'polite' }), more = button('Show more', () => { browsing.shown += 30; draw(); }, 'wide');
+  const box = el('div', { class: 'list' }), count = el('p', { 'aria-live': 'polite' }), row = el('div', { class: 'scroll', role: 'group', 'aria-label': 'Quick filters' }), badge = el('span', { class: 'dot', 'aria-hidden': 'true' });
+  const more = button('Show more', () => { browsing.shown += 30; draw(); }, 'wide');
+  const change = (patch, focus) => { Object.assign(browsing.f, patch); browsing.shown = 30; draw(); row.scrollLeft = 0; if (focus) (row.querySelector('button') || open).focus({ preventScroll: true }); };
+  const open = button([icon(FUNNEL), badge], () => filterSheet(f => { browsing.f = f; browsing.shown = 30; draw(); row.scrollLeft = 0; scrollTo(0, 0); }), 'filter');
   const draw = () => {
-    const q = browsing.q.toLowerCase(), hits = data.events.filter(e => isOpen(e) && FILTERS[browsing.filter](e) && `${e.name} ${e.org} ${place(e)} ${e.topics.join(' ')}`.toLowerCase().includes(q));
-    count.textContent = `${hits.length} open, closing soonest first`; box.replaceChildren(...hits.slice(0, browsing.shown).map(item)); more.hidden = hits.length <= browsing.shown;
-    if (!hits.length) box.append(el('p', {}, failed ? 'Events could not be loaded. Check your connection and reload.' : browsing.filter === 'Travel support' ? 'No open event clearly offers travel support right now.' : 'Nothing matches. Try another word or filter.'));
+    const hits = search(data.events, browsing.f, { q: browsing.q, sort: browsing.sort, state: state() }), on = active(browsing.f), week = has(browsing.f, weekOf());
+    count.replaceChildren(el('strong', {}, String(hits.length)), hits.length === 1 ? ' hackathon' : ' hackathons');
+    badge.textContent = on.length || ''; badge.hidden = !on.length; open.setAttribute('aria-label', on.length ? `Filters, ${on.length} on` : 'Filters');
+    // Filters in use come first, each removable; the rest of the row offers quick ones.
+    row.replaceChildren(...on.map(([l, off]) => { const label = 'from' in off && week ? 'Closing this week' : l; return button([label, icon(CROSS)], () => change(off, true), 'chip on', { 'aria-label': `Remove filter: ${label}` }); }),
+      ...QUICK.filter(([, patch]) => !has(browsing.f, patch())).map(([l, patch]) => button(l, () => change(patch(), true), 'chip')));
+    box.replaceChildren(...hits.slice(0, browsing.shown).map(item)); more.hidden = hits.length <= browsing.shown;
+    if (!hits.length) box.append(failed ? el('p', {}, 'Events could not be loaded. Check your connection and reload.') : el('div', { class: 'panel' }, el('h2', {}, 'Nothing fits yet'), el('p', {}, on.length ? 'Remove a filter or two to see more.' : 'Try another word.'),
+      button(on.length ? 'Clear filters' : 'Clear search', () => { browsing.q = input.value = ''; change({ ...EMPTY }); }, 'go')));
   };
-  const chips = Object.keys(FILTERS).map(k => button(k, ev => { browsing.filter = k; browsing.shown = 30; for (const c of chips) c.setAttribute('aria-pressed', c === ev.currentTarget); draw(); }, 'chip', { 'aria-pressed': String(k === browsing.filter) }));
   const input = el('input', { id: 'q', type: 'search', 'aria-label': 'Search hackathons', placeholder: 'Name, city, college or topic', oninput: () => { browsing.q = input.value; browsing.shown = 30; draw(); } }); input.value = browsing.q;
+  const sort = el('select', { 'aria-label': 'Sort by', onchange: () => { browsing.sort = sort.value; browsing.shown = 30; draw(); } }, Object.entries(SORTS).map(([v, l]) => el('option', { value: v }, l))); sort.value = browsing.sort;
   const stale = data.checked && Date.now() - new Date(data.checked) > 864e5;
-  view.replaceChildren(el('div', { class: 'stack' }, el('h1', {}, 'Every hackathon'), input, el('div', { class: 'scroll' }, chips), count, box, more,
+  view.replaceChildren(el('div', { class: 'stack' }, el('h1', {}, 'Every hackathon'), el('div', { class: 'find' }, input, open), row, el('div', { class: 'row between' }, count, sort), box, more,
     data.checked && el('p', { class: 'mut' }, `Checked ${new Date(data.checked).toLocaleString('en-IN', { dateStyle: 'medium', timeStyle: 'short' })}.${stale ? ' That is over a day ago, so some may have closed.' : ''}${data.failed?.length ? ` ${data.failed.join(' and ')} could not be refreshed.` : ''}`)));
   draw();
+}
+/** Every filter in one sheet. Works on a copy, so closing it without tapping Show changes nothing. */
+function filterSheet(done) {
+  let f = structuredClone(browsing.f); f.city ||= prefs()?.city || '';
+  const openNow = data.events.filter(e => isOpen(e)), today = new Date(), body = el('div', { class: 'sheet-body' }), go = button('', () => { done({ ...f, city: f.where === 'city' ? f.city : '' }); d.close(); }, 'go wide');
+  const clear = button('Clear all', () => { f = { ...EMPTY, topics: [], sources: [], city: prefs()?.city || '' }; build(); body.scrollTop = 0; }, 'text');
+  const d = el('dialog', { class: 'sheet', 'aria-labelledby': 'filter-title', onclick: ev => { if (ev.target === d) d.close(); } }, el('header', {}, el('h2', { id: 'filter-title' }, 'Filters'), clear, button(icon(CROSS), () => d.close(), 'round', { 'aria-label': 'Close filters' })), body, el('footer', {}, go));
+  const update = () => { const n = search(data.events, f, { q: browsing.q, state: state() }).length; go.textContent = n ? `Show ${n} hackathon${n === 1 ? '' : 's'}` : 'No hackathons fit'; clear.disabled = !active(f).length; };
+  const block = (title, ...kids) => el('section', { role: 'group', 'aria-label': title }, el('h3', {}, title), kids);
+  /** Chips where one is chosen, or several when the value is a list. */
+  const chips = (k, options, after) => { const list = Array.isArray(f[k]), all = options.map(([v, l]) => [v, button(l, () => { f[k] = !list ? v : f[k].includes(v) ? f[k].filter(x => x !== v) : [...f[k], v]; paintAll(); after?.(); update(); }, 'chip')]); const paintAll = () => { for (const [v, b] of all) b.setAttribute('aria-pressed', String(list ? f[k].includes(v) : f[k] === v)); }; paintAll(); return el('div', { class: 'chips' }, all.map(x => x[1])); };
+  function build() {
+    const box = k => { const i = el('input', { type: 'date', onchange: () => { f[k] = i.value; drawDates(); update(); } }); return i; }, from = box('from'), to = box('to'), note = el('p', { class: 'mut' });
+    const presets = [['Any time', '', ''], ...[['Next 7 days', 7], ['Next 30 days', 30], ['Next 3 months', 91]].map(([l, n]) => [l, addDays(today, 0), addDays(today, n)])].map(([l, a, b]) => [a, b, button(l, () => { f.from = a; f.to = b; drawDates(); update(); }, 'chip')]);
+    const drawDates = () => { from.value = f.from; to.value = f.to; for (const [a, b, c] of presets) c.setAttribute('aria-pressed', String(f.from === a && f.to === b));
+      const known = openNow.filter(e => f.by === 'event' ? e.starts : e.deadline).length; note.textContent = f.by === 'event' ? `Only ${known} of ${openNow.length} list an event date. The rest are hidden when you pick dates.` : ''; note.hidden = f.by !== 'event'; };
+    const city = el('div', {}, cityPicker(f.city, v => { f.city = v; update(); })), near = () => { city.hidden = f.where !== 'city'; }; drawDates(); near();
+    const flip = (k, l, hint) => toggle(l, hint, f[k], on => { f[k] = on; update(); }), found = k => [...new Set(openNow.flatMap(k))];
+    body.replaceChildren(
+      block('Dates', el('div', { class: 'seg' }, chips('by', [['closing', 'Registration closes'], ['event', 'Event happens']], drawDates)), el('div', { class: 'chips' }, presets.map(x => x[2])), el('div', { class: 'dates' }, el('label', {}, 'From', from), el('label', {}, 'To', to)), note),
+      block('Format', chips('mode', [['', 'Any'], ['online', 'Online'], ['offline', 'In person']]), el('p', { class: 'mut' }, 'Hybrid events show in both.')),
+      block('Place', chips('where', [['', 'Anywhere'], ['city', 'Near a city'], ['india', 'India'], ['abroad', 'Abroad']], near), city),
+      block('Topics', chips('topics', INTERESTS.filter(t => found(e => e.topics).includes(t)).map(t => [t, t]))),
+      block('Prize', chips('prize', [[0, 'Any'], ...PRIZES]), el('p', { class: 'mut' }, 'Prizes in dollars are converted roughly.')),
+      block('Team size', chips('team', [[0, 'Any'], ...TEAMS]), el('p', { class: 'mut' }, "Events that don't list a size still show.")),
+      el('section', { class: 'group' }, el('h3', {}, 'Only show'), flip('free', 'Free entry', 'No entry fee'), flip('strong', 'Strong picks', 'A big prize or a well-known host'), flip('travel', 'Travel support', 'Mentions help with travel costs'), flip('fresh', 'New to me', "Hide ones I've saved, applied to or skipped")),
+      block('Website', chips('sources', found(e => [e.source]).map(s => [s, s]))));
+    update();
+  }
+  const leave = () => d.close(); addEventListener('hashchange', leave, { once: true });
+  d.onclose = () => { removeEventListener('hashchange', leave); document.body.append(toast); d.remove(); };
+  build(); document.body.append(d); d.append(toast); d.showModal();
 }
 function mine() {
   const s = state(), of = k => data.events.filter(e => s[e.id] === k), section = (title, k) => { const list = of(k); return list.length && el('section', { class: 'stack' }, el('h2', {}, title), el('div', { class: 'list' }, list.map(item))); };
