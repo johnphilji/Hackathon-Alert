@@ -1,0 +1,7 @@
+{
+  "ntfyServer": "https://ntfy.sh",
+  "ntfyTopic": "hackathon-alert-india",
+  "notable": { "minPrizeInr": 50000, "minPrizeUsd": 5000 },
+  "maxAlertsPerRun": 4,
+  "remindHoursBefore": 48
+}
