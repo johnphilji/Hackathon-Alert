@@ -1,6 +1,6 @@
 // Pure functions: turn each source's records into one shape. No network here.
-import { topics } from '../site/topics.js';
-export { topics };
+import { topics, mainTopics } from '../site/topics.js';
+export { topics, mainTopics };
 const NAMED = { nbsp: ' ', amp: '&', lt: '<', gt: '>', quot: '"', mdash: '-', ndash: '-', rsquo: "'", lsquo: "'" };
 export const text = html => String(html || '')
   .replace(/<\/(p|li|h\d|div|tr)>|<br\s*\/?>/gi, '. ').replace(/<[^>]+>/g, ' ')
@@ -35,17 +35,18 @@ const NOTED = /\b(IITs?|NITs?|IIITs?|BITS|IISc|IIMs?|DTU|NSUT|VIT|Indian Institu
 
 export function fromUnstop(x) {
   const r = x.regnRequirements || {}, a = x.address_with_country_logo || {}, plain = text(x.details);
-  const cash = (x.prizes || []).filter(p => /rupee|INR/i.test(`${p.currency} ${p.currencyCode}`)).reduce((s, p) => s + (+p.cash || 0), 0);
+  const listed = (x.prizes || []).filter(p => /rupee|INR/i.test(`${p.currency} ${p.currencyCode}`)).reduce((s, p) => s + (+p.cash || 0), 0);
+  const cash = listed > 2e7 ? 0 : listed; // over ₹2 crore is almost always a typing mistake in the listing, so it isn't repeated
   const country = a.country?.name || '';
   const online = x.region === 'online';
   return {
     id: `unstop-${x.id}`, source: 'Unstop', name: text(x.title), org: x.organisation?.name || '',
     url: https(x.seo_url), region: !online && country && country !== 'India' ? 'Abroad' : 'India', mode: x.region || '',
-    place: online ? 'Online' : [a.city, a.state].filter(Boolean).join(', '),
+    place: online ? 'Online' : [...new Set([a.city, a.state].filter(Boolean))].join(', '),
     starts: '', ends: '', deadline: closing(r.end_regn_dt || x.end_date), approx: false,
     paid: !!x.isPaid, prizeInr: cash, prizeUsd: 0, prize: cash ? `₹${cash.toLocaleString('en-IN')}` : '',
     team: r.max_team_size ? (r.min_team_size === r.max_team_size ? `${r.max_team_size}` : `${r.min_team_size}-${r.max_team_size}`) : '',
-    travel: travelSupport(plain), topics: topics(`${x.title} ${plain}`)
+    travel: travelSupport(plain), topics: mainTopics(x.title || '', plain)
   };
 }
 

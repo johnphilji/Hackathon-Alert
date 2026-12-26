@@ -10,3 +10,5 @@ const TOPICS = {
   'Voice': /\b(voice|speech)\b/i, 'Education': /\b(edtech|education)\b/i
 };
 export const topics = s => Object.keys(TOPICS).filter(k => TOPICS[k].test(s));
+/** A long description mentions many things in passing, so a topic counts only if it is in the title or comes up three times. */
+export const mainTopics = (title, body) => Object.keys(TOPICS).filter(k => TOPICS[k].test(title) || (body.match(new RegExp(TOPICS[k].source, 'gi')) || []).length >= 3);

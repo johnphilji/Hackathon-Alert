@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { travelSupport, devpostRange, closing, select, topics, text, isNotable } from '../scripts/normalize.mjs';
+import { travelSupport, devpostRange, closing, select, topics, mainTopics, text, isNotable } from '../scripts/normalize.mjs';
 const ev = o => ({ id: 'a', source: 'Unstop', name: 'X', url: 'https://x.co', region: 'India', mode: 'offline', deadline: '', approx: false, travel: '', ...o });
 test('travel refusals are never reported as support', () => {
   for (const s of ['Travel Policy: No travel reimbursement will be provided.', 'Travelling allowance will not be provided.', 'Is travel reimbursed? No. Travel costs are not reimbursed.',
@@ -29,6 +29,7 @@ test('selection', () => {
 });
 test('topics, text and quality', () => {
   assert.deepEqual(topics('Agentic AI for banking'), ['AI', 'Agents', 'Fintech']);
+  assert.deepEqual(mainTopics('Hack', 'health desk, AI and more AI, plus AI'), ['AI']);
   assert.equal(text('<p>A &amp; B</p>'), 'A & B.');
   const c = { minPrizeInr: 50000, minPrizeUsd: 5000 };
   assert.ok(isNotable(ev({ org: 'IIT Bombay' }), c)); assert.ok(!isNotable(ev({ org: 'IIT Bombay', paid: true }), c)); assert.ok(!isNotable(ev({ prizeInr: 1000 }), c));

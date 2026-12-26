@@ -2,11 +2,13 @@
 
 Get a phone notification when a good new hackathon opens, then prepare your application in a couple of taps. It covers hackathons in India, online, and abroad when there is travel support.
 
+![Setup, your picks, an event and your answers](docs/screens.png)
+
 ## How it works
 
 1. **Every three hours** a GitHub Action reads open hackathons from Unstop, Devpost and Devfolio.
 2. **Worthwhile new ones are sent to your phone** through [ntfy](https://ntfy.sh), a free notification app. By default that means free to enter with a prize of at least ₹50,000 or $5,000, hosted by a well-known institute, or offering travel support.
-3. **You decide.** Tap *Prepare application* to see answers drafted from your own profile, or ignore it.
+3. **You decide.** Tap *Prepare application* to see answers drafted from your own profile, or ignore it. In the app, swipe through passes picked for you: right to save, left to skip.
 4. **You submit.** The app opens the official page, where you sign in, paste your answers and register.
 
 There is no server and no account. Your profile stays in your browser.
@@ -14,6 +16,10 @@ There is no server and no account. Your profile stays in your browser.
 ### Why it doesn't press submit for you
 
 Registering needs your login and commits you, and often a team, to attend. Unstop's `robots.txt` also disallows automated access to its competition registration pages. This app never asks for your passwords.
+
+## What the app asks
+
+Setup takes five answers, and each one changes what you see: your name, what you love building, where you would go, who you hack with, and whether you want phone alerts. Your college, projects and links are only needed when you prepare an application.
 
 ## Set up your own copy
 
@@ -60,4 +66,4 @@ npm start
 
 ## Licence
 
-MIT
+MIT. The Big Shoulders and Instrument Sans fonts are under the SIL Open Font License, included in `site/fonts`.
