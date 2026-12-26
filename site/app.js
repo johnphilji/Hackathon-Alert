@@ -85,7 +85,7 @@ const place = e => [...new Set((e.place || '').split(', '))].join(', ') || (e.re
 const long = s => s.length > 26 ? 'long' : '';
 function countdown(e) {
   const d = daysLeft(e);
-  return !isOpen(e) ? ['Closed', shortDate(e.deadline, e.approx)] : d === null ? ['Open', 'date not listed'] : d === 0 ? ['Today', 'last day'] : [String(d), d === 1 ? 'day left' : 'days left'];
+  return !isOpen(e) ? ['Closed', shortDate(e.deadline, e.approx)] : d === null ? (e.starts ? [shortDate(e.starts, true), 'starts'] : ['Open', 'date not listed']) : d === 0 ? ['Today', 'last day'] : [String(d), d === 1 ? 'day left' : 'days left'];
 }
 const fact = (big, small) => big && el('div', {}, el('span', { class: 'big' }, big), el('small', {}, small));
 
@@ -174,7 +174,7 @@ function eventPage(id) {
   if (!e) return view.replaceChildren(el('div', { class: 'stack narrow' }, el('h1', {}, failed ? 'No connection' : 'This one has closed'), el('p', {}, failed ? 'Reload when you are back online.' : 'It is no longer listed.'), el('a', { class: 'btn go', href: '#browse' }, 'See open hackathons')));
   const p = profile(), s = state()[id], [n, unit] = countdown(e), { why, warn } = judge(e, prefs() || {}, p);
   const set = (k, message) => { mark(id, k); eventPage(id); say(message); };
-  const by = !e.deadline ? 'Date not listed. Check the event page.' : e.approx ? `Submissions close around ${shortDate(e.deadline, true)}` : `Register by ${new Date(e.deadline).toLocaleString('en-IN', { day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit' })}`;
+  const by = !e.deadline ? 'Closing date not listed. Check the event page.' : e.approx ? `Submissions close around ${shortDate(e.deadline, true)}` : `Register by ${new Date(e.deadline).toLocaleString('en-IN', { day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit' })}`;
   const hero = paint(el('header', { class: 'pass hero' }, art(e.id, 9, 3), el('div', { class: 'body' }, el('h1', { class: long(e.name) }, e.name), el('p', {}, [e.org, place(e), dates(e)].filter(Boolean).join(' · ')), el('div', { class: 'facts' }, fact(n, unit), e.prize && fact(prize(e), 'in prizes'), e.team && fact(e.team, 'per team')))), e.topics, e.id);
   const ready = (p.projects || []).length > 0, saved = store.get('drafts', {})[id] || {};
   const answers = !ready ? quickProject(() => eventPage(id)) : draft(e, p).map(([k, v], i) => {
@@ -182,7 +182,7 @@ function eventPage(id) {
     return el('div', { class: 'answer' }, el('div', { class: 'row between' }, el('label', { for: `d${i}` }, k), button('Copy', () => copy(t.value, k), '', { 'aria-label': `Copy ${k}` })), t);
   });
   view.replaceChildren(el('div', { class: 'stack narrow' }, el('div', { class: 'row between' }, button('Back', () => history.length > 1 ? history.back() : (location.hash = 'picks'), 'text'), s ? button({ saved: 'Saved', applied: 'Applied', skipped: 'Skipped' }[s] + ' · Undo', () => set('', 'Removed'), 'text') : button('Save for later', () => set('saved', 'Saved to Mine'), 'text')),
-    hero, el('div', {}, el('p', {}, el('strong', {}, by)), el('p', { class: 'mut' }, [warn || why, e.paid && 'Has an entry fee', `Listed on ${e.source}`].filter(Boolean).join(' · ')), e.travel && el('p', {}, el('strong', {}, 'Travel: '), e.travel)),
+    hero, el('div', {}, el('p', {}, el('strong', {}, by)), el('p', { class: 'mut' }, [warn || why, e.paid && 'Has an entry fee', `Listed on ${e.source}`].filter(Boolean).join(' · ')), e.note && el('p', {}, el('strong', {}, e.note)), e.travel && el('p', {}, el('strong', {}, 'Travel: '), e.travel)),
     ready && el('div', {}, el('h2', {}, 'Your answers are ready'), el('p', { class: 'mut' }, 'Edit anything, copy it across, then submit on the official page. Nothing is sent from here.')), answers,
     ready && button('Copy a prompt to polish these with AI', () => copy(aiPrompt(e, p), 'Prompt'), 'wide'),
     s !== 'applied' && button("I've applied", () => set('applied', 'Nice work. Moved to Applied.'), 'wide'), el('div', { class: 'dock' }, out(e.url, isOpen(e) ? 'Open registration' : 'Open event page', 'btn go wide'))));

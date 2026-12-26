@@ -30,7 +30,7 @@ export function judge(e, prefs = {}, profile = {}) {
   const near = e.mode !== 'online' && isNear(e.place, prefs.city), d = daysLeft(e);
   const short = prefs.team === 'solo' && minTeam(e) > 1;
   const score = Math.min(liked.length, 3) * 3 + Math.min(built.length, 2) + (near ? 3 : 0) + (e.notable ? 4 : 0) + (e.travel ? 3 : 0)
-    + (d !== null && d >= 2 && d <= 21 ? 2 : 0) - (d === 0 ? 3 : 0) - (short ? 3 : 0) - (e.paid ? 2 : 0);
+    + (d !== null && d >= 2 && d <= 21 ? 2 : 0) - (d === 0 ? 3 : 0) - (short ? 3 : 0) - (e.paid ? 2 : 0) - (e.note ? 3 : 0);
   const why = [e.travel && 'Mentions travel support', near && 'Near you', liked.length && `You like ${liked.slice(0, 2).join(' and ')}`, !liked.length && built.length && `You've built ${built[0]} projects`].filter(Boolean)[0]
     || (e.notable ? 'A strong prize or host' : 'Open now');
   return { score, why, warn: short ? `Needs a team of ${minTeam(e)}` : '' };

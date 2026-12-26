@@ -86,6 +86,29 @@ export function fromDevfolio(h) {
   };
 }
 
+const blank = { org: '', place: '', starts: '', ends: '', deadline: '', approx: false, paid: false, prizeInr: 0, prizeUsd: 0, prize: '', team: '', travel: '' };
+export function fromHack2skill(x) {
+  const t = x.tags || {}, mode = { VIRTUAL: 'online', HYBRID: 'hybrid', IN_PERSON: 'offline' }[t.mode?.value] || '', size = t.teamSize;
+  return { ...blank, id: `hack2skill-${x._id}`, source: 'Hack2skill', name: text(x.title), url: `https://hack2skill.com/event/${encodeURIComponent(x.eventUrl)}/`, region: 'India', mode, place: mode === 'online' ? 'Online' : '',
+    deadline: closing(x.registrationEnd), paid: !!t.ticket?.value && t.ticket.value !== 'FREE', team: size && !size.isHidden && size.max ? (size.min === size.max ? `${size.max}` : `${size.min}-${size.max}`) : '',
+    topics: topics(`${x.title} ${(t.technology?.value || []).join(' ')}`), strong: x.flag === 'FLAGSHIP' };
+}
+/** Knowafest has no feed, so its hackathon page is read card by card. It gives the event date but not when registration closes. */
+export function fromKnowafest(html) {
+  return html.split('<article class="event-card"').slice(1).flatMap(part => {
+    const c = part.split('</article>')[0], get = r => text((r.exec(c) || [])[1]);
+    const url = (/class="card-title" href="(https:\/\/www\.knowafest\.com\/event\/[^"]+)"/.exec(c) || [])[1], when = /(\d{2}) (\w{3}) (20\d\d)<\/span>/.exec(c);
+    if (!url || !when || !/^hackathons?$/i.test(get(/class="event-type-badge[^>]*>([^<]*)</))) return [];
+    const mode = get(/class="event-mode-badge">([^<]*)</).toLowerCase(), city = get(/class="card-date-pill">.*?<\/svg>[^<]*<\/span>\s*<span>.*?<\/svg>([^<]*)</s), name = get(/class="card-title"[^>]*>([^<]*)</);
+    return [{ ...blank, id: `knowafest-${url.split('/').pop()}`, source: 'Knowafest', name, org: get(/class="college"[^>]*>([^<]*)</), url, region: 'India', mode, place: mode === 'online' ? 'Online' : city, starts: day(when[3], when[2], when[1]), paid: !/free/i.test(get(/class="event-price-badge[^>]*>([^<]*)</)), topics: topics(name) }];
+  });
+}
+export function fromHackClub(h) {
+  const online = !!h.virtual, india = h.countryCode === 'IN';
+  return { ...blank, id: `hackclub-${h.id}`, source: 'Hack Club', name: text(h.name), url: https(h.website), region: india ? 'India' : online ? 'Online' : 'Abroad', mode: online ? 'online' : h.hybrid ? 'hybrid' : 'offline', place: online ? 'Online' : [h.city, h.state].filter(Boolean).join(', '),
+    starts: (h.start || '').slice(0, 10), ends: (h.end || '').slice(0, 10), topics: topics(h.name), note: 'Often only for school students. Check who can enter.' };
+}
+
 export const key = name => name.toLowerCase().normalize('NFKD').replace(/[^a-z0-9]/g, '');
 
 /** Keep what a student in India can act on: open, not invite-only, and abroad in person only with travel support. */
@@ -95,6 +118,7 @@ export function select(events, now = new Date()) {
     if (!e.name || !e.url || e.inviteOnly) continue;
     // A date-only deadline counts until that day has ended everywhere.
     if (e.deadline && new Date(e.deadline).getTime() + (e.approx ? 36 * 36e5 : 0) < now) continue;
+    if (!e.deadline && e.starts && new Date(`${e.starts}T23:59:59+05:30`) < now) continue; // no closing date listed, and it has begun
     if (e.region === 'Abroad' && e.mode !== 'online' && !e.travel) continue;
     const k = key(e.name), had = out.get(k);
     if (!had) out.set(k, e);
@@ -104,4 +128,4 @@ export function select(events, now = new Date()) {
   return [...out.values()].sort((a, b) => (a.deadline || '9') < (b.deadline || '9') ? -1 : 1);
 }
 
-export const isNotable = (e, c) => !!e.travel || (!e.paid && (e.prizeInr >= c.minPrizeInr || e.prizeUsd >= c.minPrizeUsd || NOTED.test(`${e.org} ${e.name}`)));
+export const isNotable = (e, c) => !!e.travel || (!e.paid && !e.note && (e.strong || e.prizeInr >= c.minPrizeInr || e.prizeUsd >= c.minPrizeUsd || NOTED.test(`${e.org} ${e.name}`)));

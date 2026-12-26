@@ -6,7 +6,7 @@ Get a phone notification when a good new hackathon opens, then prepare your appl
 
 ## How it works
 
-1. **Every three hours** a GitHub Action reads open hackathons from Unstop, Devpost and Devfolio.
+1. **Every three hours** a GitHub Action reads open hackathons from Unstop, Devpost, Devfolio, Hack2skill, Knowafest and Hack Club.
 2. **Worthwhile new ones are sent to your phone** through [ntfy](https://ntfy.sh), a free notification app. By default that means free to enter with a prize of at least ₹50,000 or $5,000, hosted by a well-known institute, or offering travel support.
 3. **You decide.** Tap *Prepare application* to see answers drafted from your own profile, or ignore it. In the app, swipe through passes picked for you: right to save, left to skip.
 4. **You submit.** The app opens the official page, where you sign in, paste your answers and register.
@@ -37,7 +37,7 @@ Edit `config.json`: prize thresholds, the most alerts per run, and how early to 
 
 ## Add an event
 
-Many events abroad are not on these three sites. Add one to `curated.json` with a link to the organiser's page and its exact travel wording, then open a pull request.
+Many events abroad are not on these sites. Add one to `curated.json` with a link to the organiser's page and its exact travel wording, then open a pull request.
 
 ## Develop
 
@@ -59,6 +59,7 @@ npm start
 
 ## Limits
 
+- No list of every hackathon site exists. MLH, ETHGlobal, DoraHacks and TAIKAI refuse automated requests, so the app doesn't read them. Add their events to `curated.json`, or add a source that allows it in `scripts/fetch.mjs`.
 - Devfolio sometimes refuses automated requests. The app doesn't work around that: it keeps Devfolio's last results, says so in the app, and carries on with the others.
 - Dates and prizes come from the listings. Always check the organiser's page.
 - Travel support is found by reading the event text on Unstop, and any refusal in the text wins. Devpost and Devfolio listings don't include that text, so in-person events abroad come from `curated.json`.

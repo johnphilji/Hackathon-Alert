@@ -1,5 +1,5 @@
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
-import { fromUnstop, fromDevpost, fromDevfolio, select, isNotable, key } from './normalize.mjs';
+import { fromUnstop, fromDevpost, fromDevfolio, fromHack2skill, fromKnowafest, fromHackClub, select, isNotable, key } from './normalize.mjs';
 
 import { sendDaily } from './email.mjs';
 
@@ -37,6 +37,12 @@ const sources = {
     }
     return all;
   },
+  Hack2skill: async () => {
+    const { data } = await (await get('https://hack2skill.com/api/v1/innovator/public/event/list?page=1&records=100')).json();
+    return (Array.isArray(data) ? data : Object.values(data).find(Array.isArray) || []).map(fromHack2skill);
+  },
+  Knowafest: async () => fromKnowafest(await (await get('https://www.knowafest.com/categories/hackathons')).text()),
+  'Hack Club': async () => (await (await get('https://hackathons.hackclub.com/api/events/upcoming')).json()).map(fromHackClub),
   Devfolio: async () => {
     const html = await (await get('https://devfolio.co/hackathons')).text();
     const m = /__NEXT_DATA__"[^>]*>(.*?)<\/script>/s.exec(html);
