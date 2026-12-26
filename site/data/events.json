@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-26T18:31:36.471Z",
+ "checked": "2026-12-26T19:25:15.566Z",
  "failed": [
   "Devfolio"
  ],
@@ -765,6 +765,31 @@
    "topics": [],
    "notable": true,
    "firstSeen": "2026-12-26T15:18:18.991Z"
+  },
+  {
+   "id": "unstop-1843390",
+   "source": "Unstop",
+   "name": "Dunesday",
+   "org": "Indira Gandhi Delhi Technical University for Women (IGDTUW), Delhi",
+   "url": "https://unstop.com/hackathons/dunesday-igdtuw-delhi-1843390",
+   "region": "India",
+   "mode": "hybrid",
+   "place": "New Delhi, Delhi",
+   "starts": "",
+   "ends": "",
+   "deadline": "2026-12-28T18:29:00.000Z",
+   "approx": false,
+   "paid": false,
+   "prizeInr": 8000,
+   "prizeUsd": 0,
+   "prize": "₹8,000",
+   "team": "1-4",
+   "travel": "",
+   "topics": [
+    "AI"
+   ],
+   "notable": false,
+   "firstSeen": "2026-12-26T19:25:15.566Z"
   },
   {
    "id": "unstop-1833609",
@@ -2411,6 +2436,29 @@
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
   {
+   "id": "unstop-1882095",
+   "source": "Unstop",
+   "name": "UNBound 1.0: 24-Hour Hackathon",
+   "org": "VIT Bhopal University (VIT), Bhopal",
+   "url": "https://unstop.com/hackathons/unbound-10-24-hour-hackathon-vit-bhopal-university-vit-bhopal-1882095",
+   "region": "India",
+   "mode": "offline",
+   "place": "Bhopal, Madhya Pradesh",
+   "starts": "",
+   "ends": "",
+   "deadline": "2026-12-31T18:29:00.000Z",
+   "approx": false,
+   "paid": true,
+   "prizeInr": 0,
+   "prizeUsd": 0,
+   "prize": "",
+   "team": "1-6",
+   "travel": "",
+   "topics": [],
+   "notable": false,
+   "firstSeen": "2026-12-26T15:18:18.991Z"
+  },
+  {
    "id": "unstop-1880095",
    "source": "Unstop",
    "name": "Neural Vault: The Black-Box ML Challenge | Neural Nexus'27",
@@ -2433,29 +2481,6 @@
     "AI",
     "Data"
    ],
-   "notable": false,
-   "firstSeen": "2026-12-26T15:18:18.991Z"
-  },
-  {
-   "id": "unstop-1882095",
-   "source": "Unstop",
-   "name": "UNBound 1.0: 24-Hour Hackathon",
-   "org": "VIT Bhopal University (VIT), Bhopal",
-   "url": "https://unstop.com/hackathons/unbound-10-24-hour-hackathon-vit-bhopal-university-vit-bhopal-1882095",
-   "region": "India",
-   "mode": "offline",
-   "place": "Bhopal, Madhya Pradesh",
-   "starts": "",
-   "ends": "",
-   "deadline": "2026-12-31T18:29:00.000Z",
-   "approx": false,
-   "paid": true,
-   "prizeInr": 0,
-   "prizeUsd": 0,
-   "prize": "",
-   "team": "1-6",
-   "travel": "",
-   "topics": [],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
@@ -3131,31 +3156,6 @@
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
   {
-   "id": "unstop-1866812",
-   "source": "Unstop",
-   "name": "CADDATHON",
-   "org": "Cadd Centre Sriperumbudur",
-   "url": "https://unstop.com/hackathons/caddathon-cadd-centre-sriperumbudur-1866812",
-   "region": "India",
-   "mode": "hybrid",
-   "place": "Chennai, Tamil Nadu",
-   "starts": "",
-   "ends": "",
-   "deadline": "2027-01-02T18:29:00.000Z",
-   "approx": false,
-   "paid": false,
-   "prizeInr": 240000,
-   "prizeUsd": 0,
-   "prize": "₹2,40,000",
-   "team": "1-4",
-   "travel": "",
-   "topics": [
-    "Web"
-   ],
-   "notable": true,
-   "firstSeen": "2026-12-26T15:18:18.991Z"
-  },
-  {
    "id": "unstop-1845850",
    "source": "Unstop",
    "name": "Code Clash",
@@ -3725,7 +3725,7 @@
    "ends": "",
    "deadline": "2027-01-04T18:29:00.000Z",
    "approx": false,
-   "paid": false,
+   "paid": true,
    "prizeInr": 0,
    "prizeUsd": 0,
    "prize": "",
@@ -4252,7 +4252,7 @@
    "id": "unstop-1850452",
    "source": "Unstop",
    "name": "30-Day AI Agent Challenge – Build a Working AI Agent, Get It Verified | OfEd Professionals",
-   "org": "Ofpeople Foundation",
+   "org": "OfPeople Foundation",
    "url": "https://unstop.com/hackathons/30-day-ai-agent-challenge-build-a-working-ai-agent-get-it-verified-ofed-professionals-ofpeople-foundation-1850452",
    "region": "India",
    "mode": "online",
@@ -4687,6 +4687,29 @@
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
   {
+   "id": "unstop-1887398",
+   "source": "Unstop",
+   "name": "VibeX 2.0 – Vibe Coding Hackathon| Google Developers Group On Campus",
+   "org": "Paavai Engineering College (PEC), Namakkal",
+   "url": "https://unstop.com/hackathons/vibex-20-gdg-on-campus-paavai-engineering-college-paavai-engineering-college-pec-namakkal-1887398",
+   "region": "India",
+   "mode": "offline",
+   "place": "Namakkal, Tamil Nadu",
+   "starts": "",
+   "ends": "",
+   "deadline": "2027-01-09T18:29:00.000Z",
+   "approx": false,
+   "paid": false,
+   "prizeInr": 0,
+   "prizeUsd": 0,
+   "prize": "",
+   "team": "1-4",
+   "travel": "",
+   "topics": [],
+   "notable": false,
+   "firstSeen": "2026-12-26T15:18:18.991Z"
+  },
+  {
    "id": "unstop-1888814",
    "source": "Unstop",
    "name": "CTF – Capture The Flag",
@@ -4708,29 +4731,6 @@
    "topics": [
     "Security"
    ],
-   "notable": false,
-   "firstSeen": "2026-12-26T15:18:18.991Z"
-  },
-  {
-   "id": "unstop-1887398",
-   "source": "Unstop",
-   "name": "VibeX 2.0 – Vibe Coding Hackathon| Google Developers Group On Campus",
-   "org": "Paavai Engineering College (PEC), Namakkal",
-   "url": "https://unstop.com/hackathons/vibex-20-gdg-on-campus-paavai-engineering-college-paavai-engineering-college-pec-namakkal-1887398",
-   "region": "India",
-   "mode": "offline",
-   "place": "Namakkal, Tamil Nadu",
-   "starts": "",
-   "ends": "",
-   "deadline": "2027-01-09T18:29:00.000Z",
-   "approx": false,
-   "paid": false,
-   "prizeInr": 0,
-   "prizeUsd": 0,
-   "prize": "",
-   "team": "1-4",
-   "travel": "",
-   "topics": [],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
@@ -4778,6 +4778,31 @@
    "travel": "",
    "topics": [],
    "notable": false,
+   "firstSeen": "2026-12-26T15:18:18.991Z"
+  },
+  {
+   "id": "unstop-1866812",
+   "source": "Unstop",
+   "name": "CADDATHON",
+   "org": "Cadd Centre Sriperumbudur",
+   "url": "https://unstop.com/hackathons/caddathon-cadd-centre-sriperumbudur-1866812",
+   "region": "India",
+   "mode": "hybrid",
+   "place": "Chennai, Tamil Nadu",
+   "starts": "",
+   "ends": "",
+   "deadline": "2027-01-09T18:29:00.000Z",
+   "approx": false,
+   "paid": false,
+   "prizeInr": 240000,
+   "prizeUsd": 0,
+   "prize": "₹2,40,000",
+   "team": "1-4",
+   "travel": "",
+   "topics": [
+    "Web"
+   ],
+   "notable": true,
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
   {
