@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-26T15:18:18.991Z",
+ "checked": "2026-12-26T15:36:54.586Z",
  "failed": [
   "Devfolio"
  ],
@@ -130,8 +130,7 @@
    "team": "3-4",
    "travel": "",
    "topics": [
-    "AI",
-    "Data"
+    "AI"
    ],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -182,12 +181,7 @@
    "team": "2-4",
    "travel": "",
    "topics": [
-    "AI",
-    "Security",
-    "Data",
-    "Fintech",
-    "Health",
-    "Climate"
+    "Health"
    ],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -236,10 +230,7 @@
    "travel": "",
    "topics": [
     "AI",
-    "Web",
-    "Cloud",
-    "Climate",
-    "Education"
+    "Web"
    ],
    "notable": true,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -263,10 +254,7 @@
    "prize": "",
    "team": "1-4",
    "travel": "",
-   "topics": [
-    "Hardware",
-    "Data"
-   ],
+   "topics": [],
    "notable": true,
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
@@ -335,14 +323,7 @@
    "prize": "₹2,00,000",
    "team": "2-4",
    "travel": "",
-   "topics": [
-    "AI",
-    "Web",
-    "Cloud",
-    "Web3",
-    "Hardware",
-    "Security"
-   ],
+   "topics": [],
    "notable": true,
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
@@ -366,11 +347,7 @@
    "team": "1-4",
    "travel": "",
    "topics": [
-    "AI",
-    "Security",
-    "Fintech",
-    "Health",
-    "Climate"
+    "AI"
    ],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -552,7 +529,6 @@
    "team": "1-2",
    "travel": "",
    "topics": [
-    "AI",
     "Data"
    ],
    "notable": true,
@@ -578,8 +554,7 @@
    "team": "1-2",
    "travel": "",
    "topics": [
-    "AI",
-    "Agents"
+    "AI"
    ],
    "notable": true,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -604,7 +579,6 @@
    "team": "1-2",
    "travel": "",
    "topics": [
-    "AI",
     "Data"
    ],
    "notable": true,
@@ -629,9 +603,7 @@
    "prize": "",
    "team": "1-4",
    "travel": "",
-   "topics": [
-    "AI"
-   ],
+   "topics": [],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
@@ -655,8 +627,7 @@
    "team": "1",
    "travel": "",
    "topics": [
-    "AI",
-    "Health"
+    "AI"
    ],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -680,9 +651,7 @@
    "prize": "₹60,000",
    "team": "2-4",
    "travel": "",
-   "topics": [
-    "AI"
-   ],
+   "topics": [],
    "notable": true,
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
@@ -733,14 +702,7 @@
    "travel": "",
    "topics": [
     "AI",
-    "Web",
-    "Web3",
-    "Hardware",
-    "Security",
     "Data",
-    "Fintech",
-    "Health",
-    "Climate",
     "Education"
    ],
    "notable": true,
@@ -766,9 +728,7 @@
    "team": "2-4",
    "travel": "",
    "topics": [
-    "AI",
-    "Security",
-    "Health"
+    "AI"
    ],
    "notable": true,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -820,11 +780,7 @@
    "travel": "",
    "topics": [
     "AI",
-    "Web3",
-    "Hardware",
-    "Data",
-    "Climate",
-    "Voice"
+    "Hardware"
    ],
    "notable": true,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -876,8 +832,7 @@
    "travel": "",
    "topics": [
     "AI",
-    "Cloud",
-    "Data"
+    "Cloud"
    ],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -952,8 +907,7 @@
    "team": "1",
    "travel": "",
    "topics": [
-    "AI",
-    "Voice"
+    "AI"
    ],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -978,9 +932,7 @@
    "team": "1-4",
    "travel": "",
    "topics": [
-    "AI",
-    "Agents",
-    "Web"
+    "AI"
    ],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -1029,9 +981,7 @@
    "prize": "₹68,000",
    "team": "1-4",
    "travel": "",
-   "topics": [
-    "Web"
-   ],
+   "topics": [],
    "notable": true,
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
@@ -1056,10 +1006,7 @@
    "travel": "",
    "topics": [
     "AI",
-    "Agents",
-    "Security",
-    "Fintech",
-    "Voice"
+    "Agents"
    ],
    "notable": true,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -1084,9 +1031,7 @@
    "team": "2-5",
    "travel": "",
    "topics": [
-    "AI",
     "Health",
-    "Climate",
     "Education"
    ],
    "notable": false,
@@ -1112,8 +1057,7 @@
    "team": "1-4",
    "travel": "",
    "topics": [
-    "Fintech",
-    "Climate"
+    "Fintech"
    ],
    "notable": true,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -1137,14 +1081,7 @@
    "prize": "₹1,00,000",
    "team": "2-6",
    "travel": "",
-   "topics": [
-    "AI",
-    "Web",
-    "Fintech",
-    "Health",
-    "Climate",
-    "Education"
-   ],
+   "topics": [],
    "notable": true,
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
@@ -1167,10 +1104,7 @@
    "prize": "₹30,000",
    "team": "1-3",
    "travel": "",
-   "topics": [
-    "AI",
-    "Data"
-   ],
+   "topics": [],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
@@ -1221,9 +1155,7 @@
    "team": "1-4",
    "travel": "",
    "topics": [
-    "AI",
-    "Web",
-    "Fintech"
+    "AI"
    ],
    "notable": true,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -1296,9 +1228,7 @@
    "prize": "₹40,000",
    "team": "1-4",
    "travel": "",
-   "topics": [
-    "Climate"
-   ],
+   "topics": [],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
@@ -1346,10 +1276,7 @@
    "prize": "₹30,000",
    "team": "1-4",
    "travel": "",
-   "topics": [
-    "AI",
-    "Fintech"
-   ],
+   "topics": [],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
@@ -1372,10 +1299,7 @@
    "prize": "₹1,80,000",
    "team": "1-3",
    "travel": "",
-   "topics": [
-    "AI",
-    "Web"
-   ],
+   "topics": [],
    "notable": true,
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
@@ -1399,8 +1323,7 @@
    "team": "1-3",
    "travel": "",
    "topics": [
-    "AI",
-    "Climate"
+    "AI"
    ],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -1569,13 +1492,7 @@
    "prize": "₹2,90,000",
    "team": "2-4",
    "travel": "",
-   "topics": [
-    "Web3",
-    "Hardware",
-    "Security",
-    "Fintech",
-    "Health"
-   ],
+   "topics": [],
    "notable": true,
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
@@ -1599,7 +1516,6 @@
    "team": "1-4",
    "travel": "",
    "topics": [
-    "AI",
     "Hardware"
    ],
    "notable": false,
@@ -1652,11 +1568,7 @@
    "topics": [
     "AI",
     "Web3",
-    "Hardware",
-    "Security",
-    "Data",
-    "Fintech",
-    "Health"
+    "Data"
    ],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -1708,7 +1620,6 @@
    "topics": [
     "AI",
     "Web3",
-    "Data",
     "Fintech"
    ],
    "notable": false,
@@ -1735,10 +1646,7 @@
    "travel": "",
    "topics": [
     "AI",
-    "Agents",
-    "Security",
-    "Health",
-    "Education"
+    "Agents"
    ],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -1757,25 +1665,16 @@
    "deadline": "2026-12-30T18:29:00.000Z",
    "approx": false,
    "paid": false,
-   "prizeInr": 100315000,
+   "prizeInr": 0,
    "prizeUsd": 0,
-   "prize": "₹10,03,15,000",
+   "prize": "",
    "team": "1-4",
    "travel": "",
    "topics": [
     "AI",
-    "Agents",
-    "Cloud",
-    "Web3",
-    "Hardware",
-    "Security",
-    "Data",
-    "Fintech",
-    "Health",
-    "Climate",
     "Voice"
    ],
-   "notable": true,
+   "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
   {
@@ -1812,7 +1711,7 @@
    "url": "https://unstop.com/hackathons/tcu-hack-day-technical-community-universe-1763620",
    "region": "India",
    "mode": "hybrid",
-   "place": "Delhi, Delhi",
+   "place": "Delhi",
    "starts": "",
    "ends": "",
    "deadline": "2026-12-30T18:29:00.000Z",
@@ -1823,9 +1722,7 @@
    "prize": "",
    "team": "2-4",
    "travel": "",
-   "topics": [
-    "Health"
-   ],
+   "topics": [],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
@@ -1872,9 +1769,7 @@
    "team": "2-4",
    "travel": "",
    "topics": [
-    "Security",
-    "Health",
-    "Education"
+    "Health"
    ],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -1899,9 +1794,7 @@
    "team": "2-4",
    "travel": "",
    "topics": [
-    "Security",
-    "Health",
-    "Education"
+    "Health"
    ],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -2076,9 +1969,7 @@
    "team": "2-4",
    "travel": "",
    "topics": [
-    "Security",
-    "Health",
-    "Education"
+    "Health"
    ],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -2103,9 +1994,7 @@
    "team": "2-4",
    "travel": "",
    "topics": [
-    "Security",
-    "Health",
-    "Education"
+    "Health"
    ],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -2132,9 +2021,7 @@
    "topics": [
     "AI",
     "Agents",
-    "Web",
-    "Data",
-    "Climate"
+    "Web"
    ],
    "notable": true,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -2206,9 +2093,7 @@
    "prize": "₹5,000",
    "team": "1",
    "travel": "",
-   "topics": [
-    "Climate"
-   ],
+   "topics": [],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
@@ -2255,8 +2140,7 @@
    "team": "2-5",
    "travel": "",
    "topics": [
-    "AI",
-    "Climate"
+    "AI"
    ],
    "notable": true,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -2352,8 +2236,7 @@
    "team": "1-2",
    "travel": "",
    "topics": [
-    "Security",
-    "Climate"
+    "Security"
    ],
    "notable": true,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -2517,11 +2400,8 @@
    "travel": "",
    "topics": [
     "AI",
-    "Web3",
-    "Hardware",
     "Health",
-    "Climate",
-    "Education"
+    "Climate"
    ],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -2545,9 +2425,7 @@
    "prize": "",
    "team": "2-5",
    "travel": "",
-   "topics": [
-    "Climate"
-   ],
+   "topics": [],
    "notable": true,
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
@@ -2570,10 +2448,7 @@
    "prize": "",
    "team": "2-5",
    "travel": "",
-   "topics": [
-    "AI",
-    "Hardware"
-   ],
+   "topics": [],
    "notable": true,
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
@@ -2596,9 +2471,7 @@
    "prize": "",
    "team": "2-5",
    "travel": "",
-   "topics": [
-    "Fintech"
-   ],
+   "topics": [],
    "notable": true,
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
@@ -2623,8 +2496,6 @@
    "travel": "",
    "topics": [
     "AI",
-    "Mobile",
-    "Fintech",
     "Voice"
    ],
    "notable": true,
@@ -2650,9 +2521,7 @@
    "team": "2-4",
    "travel": "",
    "topics": [
-    "Security",
-    "Health",
-    "Education"
+    "Health"
    ],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -2751,7 +2620,6 @@
    "travel": "",
    "topics": [
     "AI",
-    "Agents",
     "Health",
     "Climate"
    ],
@@ -2777,11 +2645,7 @@
    "prize": "",
    "team": "1-6",
    "travel": "",
-   "topics": [
-    "AI",
-    "Cloud",
-    "Fintech"
-   ],
+   "topics": [],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
@@ -2806,8 +2670,7 @@
    "travel": "",
    "topics": [
     "AI",
-    "Data",
-    "Fintech"
+    "Data"
    ],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -2832,9 +2695,7 @@
    "team": "2-4",
    "travel": "",
    "topics": [
-    "Security",
-    "Health",
-    "Education"
+    "Health"
    ],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -2859,8 +2720,7 @@
    "team": "3-5",
    "travel": "",
    "topics": [
-    "AI",
-    "Fintech"
+    "AI"
    ],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -2885,12 +2745,7 @@
    "team": "2-4",
    "travel": "",
    "topics": [
-    "AI",
-    "Hardware",
-    "Fintech",
-    "Health",
-    "Climate",
-    "Education"
+    "Hardware"
    ],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -2915,8 +2770,7 @@
    "team": "2-5",
    "travel": "",
    "topics": [
-    "Hardware",
-    "Space"
+    "Hardware"
    ],
    "notable": true,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -2941,9 +2795,6 @@
    "team": "1-4",
    "travel": "",
    "topics": [
-    "AI",
-    "Web",
-    "Hardware",
     "Data"
    ],
    "notable": false,
@@ -2969,9 +2820,7 @@
    "team": "2-4",
    "travel": "",
    "topics": [
-    "Security",
-    "Health",
-    "Education"
+    "Health"
    ],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -2996,9 +2845,7 @@
    "team": "2-4",
    "travel": "",
    "topics": [
-    "Security",
-    "Health",
-    "Education"
+    "Health"
    ],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -3023,9 +2870,7 @@
    "team": "2-4",
    "travel": "",
    "topics": [
-    "Security",
-    "Health",
-    "Education"
+    "Health"
    ],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -3050,9 +2895,7 @@
    "team": "2-4",
    "travel": "",
    "topics": [
-    "Security",
-    "Health",
-    "Education"
+    "Health"
    ],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -3077,8 +2920,6 @@
    "team": "2-4",
    "travel": "",
    "topics": [
-    "Security",
-    "Data",
     "Health",
     "Climate",
     "Space"
@@ -3106,12 +2947,7 @@
    "team": "2-4",
    "travel": "",
    "topics": [
-    "AI",
-    "Hardware",
-    "Fintech",
-    "Health",
-    "Climate",
-    "Education"
+    "Hardware"
    ],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -3135,9 +2971,7 @@
    "prize": "₹2,50,000",
    "team": "4-5",
    "travel": "",
-   "topics": [
-    "Fintech"
-   ],
+   "topics": [],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
@@ -3211,9 +3045,7 @@
    "prize": "",
    "team": "3-4",
    "travel": "",
-   "topics": [
-    "Climate"
-   ],
+   "topics": [],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
@@ -3262,14 +3094,7 @@
    "prize": "₹3,00,000",
    "team": "3-5",
    "travel": "",
-   "topics": [
-    "AI",
-    "Hardware",
-    "Security",
-    "Fintech",
-    "Health",
-    "Climate"
-   ],
+   "topics": [],
    "notable": true,
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
@@ -3317,12 +3142,7 @@
    "travel": "",
    "topics": [
     "AI",
-    "Web3",
-    "Hardware",
-    "Security",
-    "Data",
     "Fintech",
-    "Health",
     "Climate",
     "Space",
     "Education"
@@ -3425,8 +3245,7 @@
    "team": "1-3",
    "travel": "",
    "topics": [
-    "AI",
-    "Data"
+    "AI"
    ],
    "notable": true,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -3498,8 +3317,7 @@
    "travel": "",
    "topics": [
     "AI",
-    "Security",
-    "Fintech"
+    "Security"
    ],
    "notable": true,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -3524,10 +3342,7 @@
    "team": "1-4",
    "travel": "",
    "topics": [
-    "AI",
-    "Web",
-    "Hardware",
-    "Voice"
+    "Web"
    ],
    "notable": true,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -3551,9 +3366,7 @@
    "prize": "₹15,000",
    "team": "1",
    "travel": "",
-   "topics": [
-    "AI"
-   ],
+   "topics": [],
    "notable": true,
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
@@ -3576,12 +3389,7 @@
    "prize": "",
    "team": "3-4",
    "travel": "",
-   "topics": [
-    "AI",
-    "Security",
-    "Fintech",
-    "Health"
-   ],
+   "topics": [],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
@@ -3607,13 +3415,9 @@
    "topics": [
     "AI",
     "Web3",
-    "Hardware",
     "Security",
-    "Data",
     "Fintech",
-    "Health",
-    "Climate",
-    "Education"
+    "Climate"
    ],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -3638,10 +3442,7 @@
    "team": "1-4",
    "travel": "",
    "topics": [
-    "AI",
-    "Hardware",
-    "Fintech",
-    "Health"
+    "AI"
    ],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -3690,9 +3491,7 @@
    "prize": "₹30,000",
    "team": "1",
    "travel": "",
-   "topics": [
-    "AI"
-   ],
+   "topics": [],
    "notable": true,
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
@@ -3740,7 +3539,6 @@
    "team": "1-2",
    "travel": "",
    "topics": [
-    "AI",
     "Data"
    ],
    "notable": true,
@@ -3858,9 +3656,7 @@
    "team": "3",
    "travel": "",
    "topics": [
-    "AI",
-    "Mobile",
-    "Voice"
+    "Mobile"
    ],
    "notable": true,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -3931,12 +3727,7 @@
    "team": "1-4",
    "travel": "",
    "topics": [
-    "AI",
-    "Security",
-    "Data",
-    "Fintech",
-    "Health",
-    "Education"
+    "AI"
    ],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -3985,14 +3776,7 @@
    "prize": "",
    "team": "1-2",
    "travel": "",
-   "topics": [
-    "AI",
-    "Security",
-    "Fintech",
-    "Health",
-    "Climate",
-    "Education"
-   ],
+   "topics": [],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
@@ -4016,8 +3800,7 @@
    "team": "1-4",
    "travel": "",
    "topics": [
-    "Web3",
-    "Climate"
+    "Web3"
    ],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -4104,7 +3887,7 @@
    "url": "https://unstop.com/hackathons/codebuild-20-cobuild-1772164",
    "region": "India",
    "mode": "offline",
-   "place": "Delhi, Delhi",
+   "place": "Delhi",
    "starts": "",
    "ends": "",
    "deadline": "2027-01-04T12:59:00.000Z",
@@ -4143,12 +3926,7 @@
    "topics": [
     "AI",
     "Agents",
-    "Cloud",
-    "Hardware",
-    "Fintech",
-    "Health",
-    "Climate",
-    "Education"
+    "Hardware"
    ],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -4172,9 +3950,7 @@
    "prize": "₹2,50,000",
    "team": "1-4",
    "travel": "",
-   "topics": [
-    "Fintech"
-   ],
+   "topics": [],
    "notable": true,
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
@@ -4271,15 +4047,8 @@
    "travel": "",
    "topics": [
     "AI",
-    "Agents",
-    "Web3",
-    "Hardware",
-    "Security",
-    "Data",
-    "Fintech",
     "Health",
-    "Climate",
-    "Education"
+    "Climate"
    ],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -4304,7 +4073,6 @@
    "team": "3-5",
    "travel": "",
    "topics": [
-    "AI",
     "Cloud"
    ],
    "notable": false,
@@ -4376,12 +4144,7 @@
    "team": "1-4",
    "travel": "",
    "topics": [
-    "AI",
-    "Web",
-    "Mobile",
-    "Cloud",
-    "Fintech",
-    "Health"
+    "AI"
    ],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -4429,8 +4192,6 @@
    "team": "2-4",
    "travel": "",
    "topics": [
-    "AI",
-    "Web3",
     "Fintech"
    ],
    "notable": true,
@@ -4456,8 +4217,7 @@
    "team": "3",
    "travel": "",
    "topics": [
-    "AI",
-    "Climate"
+    "AI"
    ],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -4509,9 +4269,7 @@
    "team": "2-4",
    "travel": "",
    "topics": [
-    "AI",
-    "Security",
-    "Health"
+    "AI"
    ],
    "notable": true,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -4535,11 +4293,7 @@
    "prize": "",
    "team": "2-4",
    "travel": "",
-   "topics": [
-    "AI",
-    "Fintech",
-    "Climate"
-   ],
+   "topics": [],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
@@ -4609,10 +4363,7 @@
    "team": "2",
    "travel": "",
    "topics": [
-    "AI",
-    "Data",
-    "Health",
-    "Climate"
+    "Data"
    ],
    "notable": true,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -4637,7 +4388,6 @@
    "team": "1-4",
    "travel": "",
    "topics": [
-    "AI",
     "Cloud",
     "Security"
    ],
@@ -4712,13 +4462,7 @@
    "prize": "₹45,000",
    "team": "1-4",
    "travel": "",
-   "topics": [
-    "AI",
-    "Fintech",
-    "Health",
-    "Climate",
-    "Education"
-   ],
+   "topics": [],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
@@ -4768,12 +4512,7 @@
    "prize": "",
    "team": "2-5",
    "travel": "",
-   "topics": [
-    "AI",
-    "Mobile",
-    "Security",
-    "Health"
-   ],
+   "topics": [],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
@@ -4819,11 +4558,7 @@
    "prize": "₹18,000",
    "team": "1-4",
    "travel": "",
-   "topics": [
-    "AI",
-    "Hardware",
-    "Health"
-   ],
+   "topics": [],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
@@ -4872,9 +4607,7 @@
    "team": "1-4",
    "travel": "",
    "topics": [
-    "AI",
-    "Hardware",
-    "Space"
+    "AI"
    ],
    "notable": true,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -4901,11 +4634,7 @@
    "topics": [
     "AI",
     "Hardware",
-    "Security",
-    "Health",
-    "Climate",
-    "Space",
-    "Education"
+    "Health"
    ],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -4953,11 +4682,7 @@
    "prize": "",
    "team": "1-6",
    "travel": "",
-   "topics": [
-    "AI",
-    "Agents",
-    "Web"
-   ],
+   "topics": [],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
@@ -5031,9 +4756,6 @@
    "topics": [
     "AI",
     "Cloud",
-    "Hardware",
-    "Security",
-    "Data",
     "Climate"
    ],
    "notable": false,
@@ -5058,10 +4780,7 @@
    "prize": "₹15,00,000",
    "team": "4",
    "travel": "",
-   "topics": [
-    "Hardware",
-    "Voice"
-   ],
+   "topics": [],
    "notable": true,
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
@@ -5131,8 +4850,7 @@
    "team": "1-3",
    "travel": "",
    "topics": [
-    "AI",
-    "Voice"
+    "AI"
    ],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -5157,9 +4875,7 @@
    "team": "1-2",
    "travel": "",
    "topics": [
-    "AI",
-    "Security",
-    "Climate"
+    "Security"
    ],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -5229,10 +4945,7 @@
    "prize": "",
    "team": "1-4",
    "travel": "",
-   "topics": [
-    "AI",
-    "Climate"
-   ],
+   "topics": [],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
@@ -5255,14 +4968,7 @@
    "prize": "",
    "team": "3-5",
    "travel": "",
-   "topics": [
-    "AI",
-    "Web3",
-    "Hardware",
-    "Security",
-    "Fintech",
-    "Health"
-   ],
+   "topics": [],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
@@ -5285,10 +4991,7 @@
    "prize": "",
    "team": "1-4",
    "travel": "",
-   "topics": [
-    "AI",
-    "Climate"
-   ],
+   "topics": [],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
@@ -5359,9 +5062,7 @@
    "travel": "",
    "topics": [
     "AI",
-    "Agents",
-    "Hardware",
-    "Space"
+    "Hardware"
    ],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -5386,12 +5087,7 @@
    "team": "2-4",
    "travel": "",
    "topics": [
-    "AI",
-    "Web",
-    "Security",
-    "Health",
-    "Climate",
-    "Education"
+    "AI"
    ],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -5519,9 +5215,7 @@
    "team": "2-4",
    "travel": "",
    "topics": [
-    "Security",
-    "Health",
-    "Education"
+    "Health"
    ],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -5546,9 +5240,7 @@
    "team": "1-3",
    "travel": "",
    "topics": [
-    "AI",
-    "Agents",
-    "Web"
+    "AI"
    ],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -5611,7 +5303,7 @@
    "url": "https://unstop.com/hackathons/sharkhack-2027-impulse-1760483",
    "region": "India",
    "mode": "hybrid",
-   "place": "Delhi, Delhi",
+   "place": "Delhi",
    "starts": "",
    "ends": "",
    "deadline": "2027-01-10T18:29:00.000Z",
@@ -5622,9 +5314,7 @@
    "prize": "₹36,000",
    "team": "1-4",
    "travel": "",
-   "topics": [
-    "AI"
-   ],
+   "topics": [],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
@@ -5674,11 +5364,7 @@
    "team": "3-6",
    "travel": "",
    "topics": [
-    "AI",
-    "Fintech",
-    "Health",
-    "Climate",
-    "Education"
+    "Climate"
    ],
    "notable": true,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -5704,12 +5390,7 @@
    "travel": "",
    "topics": [
     "AI",
-    "Cloud",
-    "Web3",
-    "Security",
-    "Data",
-    "Fintech",
-    "Climate"
+    "Data"
    ],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -5788,10 +5469,7 @@
    "team": "2-4",
    "travel": "",
    "topics": [
-    "AI",
-    "Security",
-    "Data",
-    "Fintech"
+    "Data"
    ],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -5804,7 +5482,7 @@
    "url": "https://unstop.com/hackathons/the-forge-hoollow-1787722",
    "region": "India",
    "mode": "offline",
-   "place": "Delhi, Delhi",
+   "place": "Delhi",
    "starts": "",
    "ends": "",
    "deadline": "2027-01-11T18:29:00.000Z",
@@ -5816,7 +5494,6 @@
    "team": "1-5",
    "travel": "",
    "topics": [
-    "AI",
     "Security"
    ],
    "notable": false,
@@ -5920,9 +5597,7 @@
    "team": "1",
    "travel": "",
    "topics": [
-    "Security",
-    "Health",
-    "Education"
+    "Health"
    ],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -5948,8 +5623,7 @@
    "travel": "",
    "topics": [
     "AI",
-    "Security",
-    "Data"
+    "Security"
    ],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -5997,9 +5671,7 @@
    "team": "2-4",
    "travel": "",
    "topics": [
-    "AI",
-    "Hardware",
-    "Security"
+    "Hardware"
    ],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -6104,13 +5776,7 @@
    "travel": "",
    "topics": [
     "AI",
-    "Agents",
-    "Hardware",
-    "Security",
-    "Fintech",
-    "Health",
-    "Climate",
-    "Education"
+    "Agents"
    ],
    "notable": true,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -6136,7 +5802,6 @@
    "travel": "",
    "topics": [
     "AI",
-    "Fintech",
     "Health"
    ],
    "notable": false,
@@ -6162,10 +5827,7 @@
    "team": "1-4",
    "travel": "",
    "topics": [
-    "AI",
-    "Hardware",
-    "Data",
-    "Voice"
+    "AI"
    ],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -6232,7 +5894,7 @@
    "url": "https://unstop.com/hackathons/hackground-india-20-techhybr-1839990",
    "region": "India",
    "mode": "offline",
-   "place": "Delhi, Delhi",
+   "place": "Delhi",
    "starts": "",
    "ends": "",
    "deadline": "2027-01-15T09:30:00.000Z",
@@ -6248,7 +5910,6 @@
     "Agents",
     "Web3",
     "Hardware",
-    "Security",
     "Climate"
    ],
    "notable": true,
@@ -6262,7 +5923,7 @@
    "url": "https://unstop.com/hackathons/the-black-box-protocol-stage-03-system-convergence-techhelp4u-1745778",
    "region": "India",
    "mode": "offline",
-   "place": "Delhi, Delhi",
+   "place": "Delhi",
    "starts": "",
    "ends": "",
    "deadline": "2027-01-15T12:59:58.000Z",
@@ -6273,17 +5934,7 @@
    "prize": "₹2,00,000",
    "team": "2-4",
    "travel": "",
-   "topics": [
-    "AI",
-    "Agents",
-    "Web",
-    "Cloud",
-    "Web3",
-    "Hardware",
-    "Fintech",
-    "Health",
-    "Climate"
-   ],
+   "topics": [],
    "notable": true,
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
@@ -6380,11 +6031,8 @@
    "travel": "",
    "topics": [
     "AI",
-    "Cloud",
     "Web3",
-    "Hardware",
-    "Security",
-    "Climate"
+    "Security"
    ],
    "notable": true,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -6410,12 +6058,8 @@
    "travel": "",
    "topics": [
     "AI",
-    "Cloud",
     "Fintech",
-    "Health",
-    "Climate",
-    "Voice",
-    "Education"
+    "Health"
    ],
    "notable": true,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -6439,9 +6083,7 @@
    "prize": "",
    "team": "1-3",
    "travel": "",
-   "topics": [
-    "AI"
-   ],
+   "topics": [],
    "notable": true,
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
@@ -6466,16 +6108,11 @@
    "travel": "",
    "topics": [
     "AI",
-    "Agents",
-    "Web",
     "Cloud",
     "Web3",
     "Hardware",
     "Security",
-    "Data",
-    "Fintech",
-    "Health",
-    "Education"
+    "Data"
    ],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -6523,7 +6160,6 @@
    "team": "1-3",
    "travel": "",
    "topics": [
-    "AI",
     "Cloud"
    ],
    "notable": false,
@@ -6549,12 +6185,7 @@
    "team": "1",
    "travel": "",
    "topics": [
-    "AI",
-    "Web",
-    "Mobile",
-    "Web3",
-    "Security",
-    "Climate"
+    "Web"
    ],
    "notable": true,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -6602,8 +6233,7 @@
    "team": "1-4",
    "travel": "",
    "topics": [
-    "AI",
-    "Agents"
+    "AI"
    ],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -6706,9 +6336,7 @@
    "team": "1-4",
    "travel": "",
    "topics": [
-    "AI",
-    "Agents",
-    "Web"
+    "AI"
    ],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -6733,13 +6361,7 @@
    "team": "1-4",
    "travel": "",
    "topics": [
-    "AI",
-    "Agents",
-    "Web",
-    "Mobile",
-    "Web3",
-    "Security",
-    "Data"
+    "AI"
    ],
    "notable": true,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -6896,9 +6518,7 @@
    "team": "1-4",
    "travel": "",
    "topics": [
-    "AI",
-    "Agents",
-    "Web"
+    "AI"
    ],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -6975,8 +6595,7 @@
    "team": "1-3",
    "travel": "",
    "topics": [
-    "Security",
-    "Climate"
+    "Security"
    ],
    "notable": true,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -7001,9 +6620,6 @@
    "team": "1-4",
    "travel": "",
    "topics": [
-    "AI",
-    "Health",
-    "Climate",
     "Education"
    ],
    "notable": false,
@@ -7053,12 +6669,7 @@
    "travel": "",
    "topics": [
     "AI",
-    "Agents",
-    "Web3",
-    "Security",
-    "Health",
-    "Climate",
-    "Education"
+    "Climate"
    ],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -7082,11 +6693,7 @@
    "prize": "",
    "team": "1-6",
    "travel": "",
-   "topics": [
-    "AI",
-    "Agents",
-    "Web"
-   ],
+   "topics": [],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
@@ -7109,11 +6716,7 @@
    "prize": "",
    "team": "2-4",
    "travel": "",
-   "topics": [
-    "AI",
-    "Hardware",
-    "Climate"
-   ],
+   "topics": [],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
@@ -7160,9 +6763,7 @@
    "team": "1-4",
    "travel": "",
    "topics": [
-    "AI",
-    "Web3",
-    "Security"
+    "Web3"
    ],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -7187,7 +6788,6 @@
    "team": "1-2",
    "travel": "",
    "topics": [
-    "Web3",
     "Fintech"
    ],
    "notable": false,
@@ -7317,12 +6917,10 @@
     "Cloud",
     "Web3",
     "Hardware",
-    "Security",
     "Data",
     "Fintech",
     "Health",
-    "Climate",
-    "Education"
+    "Climate"
    ],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -7398,8 +6996,7 @@
    "team": "1-4",
    "travel": "",
    "topics": [
-    "AI",
-    "Agents"
+    "AI"
    ],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -7450,12 +7047,7 @@
    "team": "2-4",
    "travel": "",
    "topics": [
-    "AI",
-    "Web",
-    "Web3",
-    "Hardware",
-    "Security",
-    "Fintech"
+    "Hardware"
    ],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -7555,9 +7147,7 @@
    "prize": "₹70,000",
    "team": "1",
    "travel": "",
-   "topics": [
-    "AI"
-   ],
+   "topics": [],
    "notable": true,
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
@@ -7593,7 +7183,7 @@
    "url": "https://unstop.com/hackathons/tech-eximius-30-tech-circle-1829321",
    "region": "India",
    "mode": "offline",
-   "place": "Delhi, Delhi",
+   "place": "Delhi",
    "starts": "",
    "ends": "",
    "deadline": "2027-01-24T18:29:00.000Z",
@@ -7604,14 +7194,7 @@
    "prize": "",
    "team": "2-4",
    "travel": "",
-   "topics": [
-    "AI",
-    "Web3",
-    "Hardware",
-    "Fintech",
-    "Health",
-    "Climate"
-   ],
+   "topics": [],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
@@ -7636,10 +7219,7 @@
    "travel": "",
    "topics": [
     "AI",
-    "Agents",
-    "Hardware",
-    "Security",
-    "Climate"
+    "Hardware"
    ],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -7743,8 +7323,7 @@
    "team": "1",
    "travel": "",
    "topics": [
-    "AI",
-    "Climate"
+    "AI"
    ],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -7770,7 +7349,6 @@
    "travel": "",
    "topics": [
     "AI",
-    "Agents",
     "Security"
    ],
    "notable": true,
@@ -7784,7 +7362,7 @@
    "url": "https://unstop.com/hackathons/hackchill-40-gdgc-adgips-1874966",
    "region": "India",
    "mode": "hybrid",
-   "place": "Delhi, Delhi",
+   "place": "Delhi",
    "starts": "",
    "ends": "",
    "deadline": "2027-01-25T18:29:00.000Z",
@@ -7795,11 +7373,7 @@
    "prize": "",
    "team": "2-4",
    "travel": "",
-   "topics": [
-    "AI",
-    "Web3",
-    "Security"
-   ],
+   "topics": [],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
@@ -7822,10 +7396,7 @@
    "prize": "",
    "team": "2-3",
    "travel": "",
-   "topics": [
-    "AI",
-    "Security"
-   ],
+   "topics": [],
    "notable": true,
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
@@ -7871,13 +7442,7 @@
    "prize": "₹22,500",
    "team": "2-4",
    "travel": "",
-   "topics": [
-    "AI",
-    "Hardware",
-    "Security",
-    "Data",
-    "Health"
-   ],
+   "topics": [],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
@@ -7900,12 +7465,7 @@
    "prize": "",
    "team": "2-4",
    "travel": "",
-   "topics": [
-    "AI",
-    "Fintech",
-    "Health",
-    "Education"
-   ],
+   "topics": [],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
@@ -7954,9 +7514,7 @@
    "team": "1-4",
    "travel": "",
    "topics": [
-    "AI",
-    "Agents",
-    "Fintech"
+    "AI"
    ],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -8003,10 +7561,7 @@
    "prize": "₹1,500",
    "team": "1-2",
    "travel": "",
-   "topics": [
-    "AI",
-    "Climate"
-   ],
+   "topics": [],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
@@ -8018,7 +7573,7 @@
    "url": "https://unstop.com/hackathons/404-not-foundhackathon-edition-404-afterhours-1828118",
    "region": "India",
    "mode": "offline",
-   "place": "Delhi, Delhi",
+   "place": "Delhi",
    "starts": "",
    "ends": "",
    "deadline": "2027-01-29T18:29:00.000Z",
@@ -8031,14 +7586,8 @@
    "travel": "",
    "topics": [
     "AI",
-    "Web3",
-    "Hardware",
-    "Security",
     "Data",
-    "Fintech",
     "Health",
-    "Climate",
-    "Space",
     "Education"
    ],
    "notable": true,
@@ -8087,12 +7636,7 @@
    "prize": "",
    "team": "1-5",
    "travel": "",
-   "topics": [
-    "AI",
-    "Web3",
-    "Health",
-    "Climate"
-   ],
+   "topics": [],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
@@ -8116,9 +7660,7 @@
    "team": "1-4",
    "travel": "",
    "topics": [
-    "AI",
-    "Web",
-    "Hardware"
+    "AI"
    ],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -8191,8 +7733,7 @@
    "team": "1-4",
    "travel": "",
    "topics": [
-    "Security",
-    "Space"
+    "Security"
    ],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -8217,8 +7758,7 @@
    "team": "1",
    "travel": "",
    "topics": [
-    "AI",
-    "Web"
+    "AI"
    ],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -8271,11 +7811,7 @@
    "travel": "",
    "topics": [
     "AI",
-    "Agents",
-    "Web",
-    "Hardware",
-    "Security",
-    "Data"
+    "Web"
    ],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -8313,7 +7849,7 @@
    "url": "https://unstop.com/hackathons/open-terminal-season-1-eleccio-1867333",
    "region": "India",
    "mode": "offline",
-   "place": "Delhi, Delhi",
+   "place": "Delhi",
    "starts": "",
    "ends": "",
    "deadline": "2027-01-31T18:29:00.000Z",
@@ -8325,10 +7861,7 @@
    "team": "2-4",
    "travel": "",
    "topics": [
-    "AI",
-    "Web",
-    "Cloud",
-    "Voice"
+    "AI"
    ],
    "notable": true,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -8352,9 +7885,7 @@
    "prize": "",
    "team": "1",
    "travel": "",
-   "topics": [
-    "AI"
-   ],
+   "topics": [],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
@@ -8378,10 +7909,7 @@
    "team": "1-4",
    "travel": "",
    "topics": [
-    "AI",
-    "Security",
-    "Data",
-    "Education"
+    "AI"
    ],
    "notable": true,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -8405,18 +7933,7 @@
    "prize": "",
    "team": "3-4",
    "travel": "",
-   "topics": [
-    "AI",
-    "Cloud",
-    "Web3",
-    "Hardware",
-    "Security",
-    "Data",
-    "Fintech",
-    "Health",
-    "Climate",
-    "Education"
-   ],
+   "topics": [],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
@@ -8616,9 +8133,7 @@
    "team": "1-4",
    "travel": "",
    "topics": [
-    "AI",
-    "Mobile",
-    "Climate"
+    "AI"
    ],
    "notable": true,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -8715,10 +8230,7 @@
    "prize": "₹92,10,000",
    "team": "2-4",
    "travel": "",
-   "topics": [
-    "AI",
-    "Cloud"
-   ],
+   "topics": [],
    "notable": true,
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
@@ -8767,9 +8279,7 @@
    "team": "1-4",
    "travel": "",
    "topics": [
-    "AI",
-    "Hardware",
-    "Climate"
+    "AI"
    ],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -8793,9 +8303,7 @@
    "prize": "",
    "team": "2-5",
    "travel": "",
-   "topics": [
-    "AI"
-   ],
+   "topics": [],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
@@ -8818,9 +8326,7 @@
    "prize": "₹55,000",
    "team": "2-4",
    "travel": "",
-   "topics": [
-    "AI"
-   ],
+   "topics": [],
    "notable": true,
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
@@ -8832,7 +8338,7 @@
    "url": "https://unstop.com/hackathons/india-got-spot-10-swastik-community-1771992",
    "region": "India",
    "mode": "offline",
-   "place": "Delhi, Delhi",
+   "place": "Delhi",
    "starts": "",
    "ends": "",
    "deadline": "2027-02-10T18:29:36.000Z",
@@ -8843,11 +8349,7 @@
    "prize": "₹10,62,400",
    "team": "2-4",
    "travel": "",
-   "topics": [
-    "AI",
-    "Web3",
-    "Fintech"
-   ],
+   "topics": [],
    "notable": true,
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
@@ -8975,7 +8477,6 @@
    "travel": "",
    "topics": [
     "AI",
-    "Fintech",
     "Health"
    ],
    "notable": true,
@@ -9026,9 +8527,7 @@
    "prize": "₹5,00,000",
    "team": "2-4",
    "travel": "",
-   "topics": [
-    "Health"
-   ],
+   "topics": [],
    "notable": true,
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
@@ -9040,7 +8539,7 @@
    "url": "https://unstop.com/hackathons/hackrift-hoollow-1865420",
    "region": "India",
    "mode": "offline",
-   "place": "Delhi, Delhi",
+   "place": "Delhi",
    "starts": "",
    "ends": "",
    "deadline": "2027-02-18T18:29:00.000Z",
@@ -9051,9 +8550,7 @@
    "prize": "",
    "team": "1-5",
    "travel": "",
-   "topics": [
-    "Education"
-   ],
+   "topics": [],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
@@ -9076,9 +8573,7 @@
    "prize": "",
    "team": "1-3",
    "travel": "",
-   "topics": [
-    "Climate"
-   ],
+   "topics": [],
    "notable": true,
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
@@ -9151,12 +8646,7 @@
    "team": "2-4",
    "travel": "",
    "topics": [
-    "AI",
-    "Agents",
-    "Cloud",
-    "Security",
-    "Fintech",
-    "Health"
+    "Cloud"
    ],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -9180,9 +8670,7 @@
    "prize": "₹1,05,000",
    "team": "1-4",
    "travel": "",
-   "topics": [
-    "Web"
-   ],
+   "topics": [],
    "notable": true,
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
@@ -9229,9 +8717,7 @@
    "prize": "₹10,000",
    "team": "2-5",
    "travel": "",
-   "topics": [
-    "Web"
-   ],
+   "topics": [],
    "notable": true,
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
@@ -9372,10 +8858,7 @@
    "team": "1",
    "travel": "",
    "topics": [
-    "AI",
-    "Health",
-    "Climate",
-    "Education"
+    "AI"
    ],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -9399,10 +8882,7 @@
    "prize": "₹10,000",
    "team": "1",
    "travel": "",
-   "topics": [
-    "AI",
-    "Security"
-   ],
+   "topics": [],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
@@ -9425,10 +8905,7 @@
    "prize": "₹12,000",
    "team": "1",
    "travel": "",
-   "topics": [
-    "Web",
-    "Data"
-   ],
+   "topics": [],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
@@ -9800,16 +9277,7 @@
    "prize": "₹2,00,000",
    "team": "2-5",
    "travel": "",
-   "topics": [
-    "AI",
-    "Web3",
-    "Hardware",
-    "Security",
-    "Fintech",
-    "Health",
-    "Climate",
-    "Education"
-   ],
+   "topics": [],
    "notable": true,
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
@@ -9911,10 +9379,7 @@
    "team": "1-3",
    "travel": "",
    "topics": [
-    "AI",
-    "Agents",
-    "Cloud",
-    "Fintech"
+    "AI"
    ],
    "notable": true,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -9939,10 +9404,7 @@
    "team": "1-5",
    "travel": "",
    "topics": [
-    "AI",
-    "Security",
-    "Climate",
-    "Education"
+    "AI"
    ],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
