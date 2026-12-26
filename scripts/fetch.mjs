@@ -1,4 +1,4 @@
-import { readFile, writeFile } from 'node:fs/promises';
+import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { fromUnstop, fromDevpost, fromDevfolio, select, isNotable, key } from './normalize.mjs';
 
 const root = new URL('../', import.meta.url);
@@ -81,6 +81,7 @@ for (const { soon, ...m } of messages) {
   if (!r.ok) throw new Error(`Notification failed: ${r.status}`); // nothing is marked as seen, so the next run tries again
   for (const e of soon || []) known[key(e.name)].reminded = true;
 }
+await mkdir(new URL('data/', root), { recursive: true }); // Git doesn't keep the empty folder
 const save = (p, v) => writeFile(new URL(p, root), JSON.stringify(v, null, 1) + '\n');
 await save('site/data/events.json', { checked: now, failed, topic, server, events });
 if (process.env.NOTIFY === '1') await save('data/seen.json', known);
