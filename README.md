@@ -11,7 +11,7 @@ Get a phone notification when a good new hackathon opens, then prepare your appl
 3. **You decide.** Tap *Prepare application* to see answers drafted from your own profile, or ignore it. In the app, swipe through passes picked for you: right to save, left to skip.
 4. **You submit.** The app opens the official page, where you sign in, paste your answers and register.
 
-There is no server and no account. Your profile stays in your browser.
+There is no server to run and no account needed. Your profile stays in your browser. If you want sign-in, sync between devices and email alerts, you can [turn them on](docs/ACCOUNTS.md) with a free Firebase project. See [Privacy](docs/PRIVACY.md).
 
 ### Why it doesn't press submit for you
 
@@ -19,7 +19,7 @@ Registering needs your login and commits you, and often a team, to attend. Unsto
 
 ## What the app asks
 
-Setup takes five answers, and each one changes what you see: your name, what you love building, where you would go, who you hack with, and whether you want phone alerts. Your college, projects and links are only needed when you prepare an application.
+Setup takes five answers, and each one changes what you see: your name, what you love building, where you would go (GPS can fill in your city), who you hack with, and whether you want phone alerts. Your college, projects and links are only needed when you prepare an application.
 
 ## Set up your own copy
 
@@ -41,7 +41,7 @@ Many events abroad are not on these three sites. Add one to `curated.json` with 
 
 ## Develop
 
-Needs Node 20 or later. There is nothing to install.
+Needs Node 20 or later. There is nothing to install. `site/vendor/firebase.js` is Firebase 13.5.1, bundled from `scripts/vendor.js`; it loads only when accounts are on.
 
 ```bash
 npm test
@@ -66,4 +66,4 @@ npm start
 
 ## Licence
 
-MIT. The Big Shoulders and Instrument Sans fonts are under the SIL Open Font License, included in `site/fonts`.
+MIT. City data is from [GeoNames](https://www.geonames.org), CC BY 4.0. Firebase is under Apache 2.0. The Big Shoulders and Instrument Sans fonts are under the SIL Open Font License, included in `site/fonts`.

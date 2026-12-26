@@ -1,6 +1,8 @@
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { fromUnstop, fromDevpost, fromDevfolio, select, isNotable, key } from './normalize.mjs';
 
+import { sendDaily } from './email.mjs';
+
 const root = new URL('../', import.meta.url);
 const read = async (p, fallback) => { try { return JSON.parse(await readFile(new URL(p, root), 'utf8')); } catch (e) { if (e.code === 'ENOENT') return fallback; throw e; } };
 const config = await read('config.json');
@@ -84,5 +86,8 @@ for (const { soon, ...m } of messages) {
 await mkdir(new URL('data/', root), { recursive: true }); // Git doesn't keep the empty folder
 const save = (p, v) => writeFile(new URL(p, root), JSON.stringify(v, null, 1) + '\n');
 await save('site/data/events.json', { checked: now, failed, topic, server, events });
-if (process.env.NOTIFY === '1') await save('data/seen.json', known);
+if (process.env.NOTIFY === '1') {
+  await save('data/seen.json', known);
+  try { await sendDaily(events, siteUrl); } catch (e) { console.log(`::warning::Email alerts failed: ${e.message}`); } // never blocks publishing
+}
 console.log(`${events.length} open, ${fresh.length} new${failed.length ? `, failed: ${failed}` : ''}`);

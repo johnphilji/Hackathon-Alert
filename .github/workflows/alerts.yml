@@ -36,6 +36,9 @@ jobs:
           NOTIFY: '1'
           SITE_URL: ${{ steps.pages.outputs.base_url }}
           NTFY_TOPIC: ${{ vars.NTFY_TOPIC }}
+          EMAIL_FROM: ${{ vars.EMAIL_FROM }}
+          BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
       - name: Remember what was sent
         run: |
           git config user.name 'github-actions[bot]'

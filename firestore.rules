@@ -1,0 +1,24 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Each person can reach only their own data.
+    match /users/{uid} {
+      allow read, delete: if request.auth != null && request.auth.uid == uid;
+      allow create, update: if request.auth != null && request.auth.uid == uid
+        && request.resource.data.keys().hasOnly(['prefs', 'profile', 'state', 'drafts', 'mail', 'stamps']);
+    }
+    // Email alerts. Only your own verified address can be added, and nobody can read the list.
+    // The document id is a long random code, so the link in an email can unsubscribe without signing in.
+    match /subscribers/{code} {
+      allow read: if false;
+      allow create, update: if request.auth != null && code.size() >= 32
+        && (resource == null || resource.data.uid == request.auth.uid)
+        && request.resource.data.keys().hasOnly(['uid', 'email', 'prefs'])
+        && request.resource.data.uid == request.auth.uid
+        && request.auth.token.email_verified == true
+        && request.resource.data.email == request.auth.token.email
+        && request.resource.data.prefs is string && request.resource.data.prefs.size() < 3000;
+      allow delete: if true;
+    }
+  }
+}

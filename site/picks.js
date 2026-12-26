@@ -1,5 +1,6 @@
 // Which events suit someone, and why. Pure functions, no DOM.
 import { fit } from './match.js';
+import { isNear } from './geo.js';
 export const INTERESTS = ['AI', 'Agents', 'Web', 'Mobile', 'Cloud', 'Web3', 'Hardware', 'Security', 'Data', 'Fintech', 'Health', 'Climate', 'Space', 'Voice', 'Education'];
 export const isOpen = (e, now = Date.now()) => !e.deadline || new Date(e.deadline).getTime() + (e.approx ? 36 * 36e5 : 0) > now;
 
@@ -22,11 +23,11 @@ export function reachable(e, prefs) {
   if (e.region === 'Abroad') return w.includes('abroad');
   if (w.includes('india')) return true;
   // An unknown place is kept, so nothing near you is hidden by a gap in the listing.
-  return w.includes('city') && (!prefs.city || !e.place || e.place.toLowerCase().includes(prefs.city.toLowerCase()));
+  return w.includes('city') && (!prefs.city || !e.place || isNear(e.place, prefs.city));
 }
 export function judge(e, prefs = {}, profile = {}) {
   const liked = e.topics.filter(t => (prefs.topics || []).includes(t)), built = fit(e, profile).filter(t => !liked.includes(t));
-  const near = !!prefs.city && (e.place || '').toLowerCase().includes(prefs.city.toLowerCase()), d = daysLeft(e);
+  const near = e.mode !== 'online' && isNear(e.place, prefs.city), d = daysLeft(e);
   const short = prefs.team === 'solo' && minTeam(e) > 1;
   const score = Math.min(liked.length, 3) * 3 + Math.min(built.length, 2) + (near ? 3 : 0) + (e.notable ? 4 : 0) + (e.travel ? 3 : 0)
     + (d !== null && d >= 2 && d <= 21 ? 2 : 0) - (d === 0 ? 3 : 0) - (short ? 3 : 0) - (e.paid ? 2 : 0);
@@ -35,6 +36,6 @@ export function judge(e, prefs = {}, profile = {}) {
   return { score, why, warn: short ? `Needs a team of ${minTeam(e)}` : '' };
 }
 export const picks = (events, prefs, profile, state = {}) => events
-  .filter(e => !state[e.id] && isOpen(e) && reachable(e, prefs))
+  .filter(e => !state[e.id] && isOpen(e) && !(prefs.freeOnly && e.paid) && reachable(e, prefs))
   .map(e => ({ e, ...judge(e, prefs, profile) })).filter(x => x.score >= 4)
   .sort((a, b) => b.score - a.score || (a.e.deadline || '9').localeCompare(b.e.deadline || '9')).slice(0, 40);
