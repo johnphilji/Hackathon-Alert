@@ -157,7 +157,8 @@
   "first": "2026-12-26T15:18:18.991Z"
  },
  "vibeathon2026the18houraibuildathon": {
-  "first": "2026-12-26T15:18:18.991Z"
+  "first": "2026-12-26T15:18:18.991Z",
+  "reminded": true
  },
  "gamejam": {
   "first": "2026-12-26T15:18:18.991Z"
@@ -1208,5 +1209,26 @@
  },
  "questconctf27": {
   "first": "2026-12-27T00:44:48.335Z"
+ },
+ "uecbuildfest": {
+  "first": "2026-12-27T10:14:25.115Z"
+ },
+ "mechnovanewyearedition": {
+  "first": "2026-12-27T10:14:25.115Z"
+ },
+ "devhack80": {
+  "first": "2026-12-27T10:14:25.115Z"
+ },
+ "buildabot40": {
+  "first": "2026-12-27T10:14:25.115Z"
+ },
+ "starquest": {
+  "first": "2026-12-27T10:14:25.115Z"
+ },
+ "univionchronosdenovo": {
+  "first": "2026-12-27T10:14:25.115Z"
+ },
+ "devsprintindiahackathon": {
+  "first": "2026-12-27T10:14:25.115Z"
  }
 }
