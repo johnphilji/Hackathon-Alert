@@ -176,7 +176,8 @@
   "first": "2026-12-26T15:18:18.991Z"
  },
  "clonehackathon": {
-  "first": "2026-12-26T15:18:18.991Z"
+  "first": "2026-12-26T15:18:18.991Z",
+  "reminded": true
  },
  "innovaithon": {
   "first": "2026-12-26T15:18:18.991Z"
@@ -1248,5 +1249,14 @@
  },
  "superbraintheultimateintelligenceinnovationchallenge": {
   "first": "2026-12-27T18:03:40.442Z"
+ },
+ "aurora30": {
+  "first": "2026-12-27T22:15:12.445Z"
+ },
+ "gitcommitpushhackathon": {
+  "first": "2026-12-27T22:15:12.445Z"
+ },
+ "executehackathon": {
+  "first": "2026-12-27T22:15:12.445Z"
  }
 }
