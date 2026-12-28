@@ -1,37 +1,11 @@
 {
- "checked": "2026-12-27T22:15:12.445Z",
+ "checked": "2026-12-28T06:15:02.364Z",
  "failed": [
   "Devfolio"
  ],
  "topic": "hackathon-alert-india",
  "server": "https://ntfy.sh",
  "events": [
-  {
-   "id": "devpost-32274",
-   "source": "Devpost",
-   "name": "NeuroAI Hackathon",
-   "org": "NeuroAI Initiative",
-   "url": "https://neuroai-hackathon.devpost.com/",
-   "region": "Online",
-   "mode": "online",
-   "place": "Online",
-   "starts": "2026-12-13",
-   "ends": "2026-12-27",
-   "deadline": "2026-12-27T00:00:00.000Z",
-   "approx": true,
-   "paid": false,
-   "prizeInr": 0,
-   "prizeUsd": 50,
-   "prize": "$ 50",
-   "team": "",
-   "travel": "",
-   "topics": [
-    "AI"
-   ],
-   "inviteOnly": false,
-   "notable": false,
-   "firstSeen": "2026-12-26T15:18:18.991Z"
-  },
   {
    "id": "devpost-32060",
    "source": "Devpost",
@@ -107,29 +81,6 @@
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
   {
-   "id": "unstop-1843198",
-   "source": "Unstop",
-   "name": "Scetathon 2.0",
-   "org": "Sarvajanik College of Engineering and Technology (SCET), Surat",
-   "url": "https://unstop.com/hackathons/scetathon-20-sarvajanik-college-of-engineering-and-technology-scet-surat-1843198",
-   "region": "India",
-   "mode": "hybrid",
-   "place": "Surat, Gujarat",
-   "starts": "",
-   "ends": "",
-   "deadline": "2026-12-28T05:40:17.000Z",
-   "approx": false,
-   "paid": false,
-   "prizeInr": 30000,
-   "prizeUsd": 0,
-   "prize": "₹30,000",
-   "team": "3-5",
-   "travel": "",
-   "topics": [],
-   "notable": false,
-   "firstSeen": "2026-12-26T15:18:18.991Z"
-  },
-  {
    "id": "unstop-1844897",
    "source": "Unstop",
    "name": "Codesummit 3.0 – National Level Coding Competition",
@@ -200,32 +151,6 @@
     "AI"
    ],
    "notable": false,
-   "firstSeen": "2026-12-26T15:18:18.991Z"
-  },
-  {
-   "id": "unstop-1837448",
-   "source": "Unstop",
-   "name": "Build Setu 2026: National Prototype & AI Hackathon",
-   "org": "Gyan Setu",
-   "url": "https://unstop.com/hackathons/build-setu-2026-national-prototype-ai-hackathon-gyan-setu-1837448",
-   "region": "India",
-   "mode": "online",
-   "place": "Online",
-   "starts": "",
-   "ends": "",
-   "deadline": "2026-12-28T16:30:00.000Z",
-   "approx": false,
-   "paid": false,
-   "prizeInr": 559800,
-   "prizeUsd": 0,
-   "prize": "₹5,59,800",
-   "team": "1-4",
-   "travel": "",
-   "topics": [
-    "AI",
-    "Web"
-   ],
-   "notable": true,
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
   {
@@ -595,6 +520,32 @@
    "travel": "",
    "topics": [],
    "notable": false,
+   "firstSeen": "2026-12-26T15:18:18.991Z"
+  },
+  {
+   "id": "unstop-1837448",
+   "source": "Unstop",
+   "name": "Build Setu 2026: National Prototype & AI Hackathon",
+   "org": "Gyan Setu",
+   "url": "https://unstop.com/hackathons/build-setu-2026-national-prototype-ai-hackathon-gyan-setu-1837448",
+   "region": "India",
+   "mode": "online",
+   "place": "Online",
+   "starts": "",
+   "ends": "",
+   "deadline": "2026-12-29T16:30:00.000Z",
+   "approx": false,
+   "paid": false,
+   "prizeInr": 559800,
+   "prizeUsd": 0,
+   "prize": "₹5,59,800",
+   "team": "1-4",
+   "travel": "",
+   "topics": [
+    "AI",
+    "Web"
+   ],
+   "notable": true,
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
   {
@@ -2094,7 +2045,7 @@
   {
    "id": "unstop-1830666",
    "source": "Unstop",
-   "name": "VishwaNova 2.0: National Level Project Hackathon",
+   "name": "VishwaNova - National Level Project Hackathon",
    "org": "MIT World Peace University, Pune, Maharashtra",
    "url": "https://unstop.com/hackathons/vishwanova-20-mit-world-peace-university-pune-maharashtra-1830666",
    "region": "India",
@@ -2114,7 +2065,7 @@
     "Hardware"
    ],
    "notable": false,
-   "firstSeen": "2026-12-26T15:18:18.991Z"
+   "firstSeen": "2026-12-28T06:15:02.364Z"
   },
   {
    "id": "unstop-1847928",
@@ -2296,7 +2247,7 @@
   {
    "id": "unstop-1858769",
    "source": "Unstop",
-   "name": "VishwaNova 2.0: National Level Project Hackathon 2027",
+   "name": "VishwaNova - National Level Project Hackathon 2027",
    "org": "MIT World Peace University, Pune, Maharashtra",
    "url": "https://unstop.com/hackathons/vishwanova-20-national-level-project-hackathon-mit-world-peace-university-pune-maharashtra-1858769",
    "region": "India",
@@ -2316,7 +2267,7 @@
     "Hardware"
    ],
    "notable": false,
-   "firstSeen": "2026-12-26T15:18:18.991Z"
+   "firstSeen": "2026-12-28T06:15:02.364Z"
   },
   {
    "id": "unstop-1794479",
@@ -2912,6 +2863,30 @@
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
   {
+   "id": "devpost-32470",
+   "source": "Devpost",
+   "name": "VentureForge: Winter Break Startup Challenge",
+   "org": "GlobalInnovationLeague",
+   "url": "https://ventureforge.devpost.com/",
+   "region": "Online",
+   "mode": "online",
+   "place": "Online",
+   "starts": "2026-12-27",
+   "ends": "2027-01-03",
+   "deadline": "2027-01-03T00:00:00.000Z",
+   "approx": true,
+   "paid": false,
+   "prizeInr": 0,
+   "prizeUsd": 0,
+   "prize": "",
+   "team": "",
+   "travel": "",
+   "topics": [],
+   "inviteOnly": false,
+   "notable": false,
+   "firstSeen": "2026-12-26T15:18:18.991Z"
+  },
+  {
    "id": "devpost-32483",
    "source": "Devpost",
    "name": "UEC BuildFest",
@@ -2938,30 +2913,6 @@
    "inviteOnly": false,
    "notable": false,
    "firstSeen": "2026-12-27T10:14:25.115Z"
-  },
-  {
-   "id": "devpost-32470",
-   "source": "Devpost",
-   "name": "VentureForge: Winter Break Startup Challenge",
-   "org": "GlobalInnovationLeague",
-   "url": "https://ventureforge.devpost.com/",
-   "region": "Online",
-   "mode": "online",
-   "place": "Online",
-   "starts": "2026-12-27",
-   "ends": "2027-01-03",
-   "deadline": "2027-01-03T00:00:00.000Z",
-   "approx": true,
-   "paid": false,
-   "prizeInr": 0,
-   "prizeUsd": 0,
-   "prize": "",
-   "team": "",
-   "travel": "",
-   "topics": [],
-   "inviteOnly": false,
-   "notable": false,
-   "firstSeen": "2026-12-26T15:18:18.991Z"
   },
   {
    "id": "unstop-1839499",
@@ -4011,33 +3962,6 @@
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
   {
-   "id": "devpost-32320",
-   "source": "Devpost",
-   "name": "Interloop AI Hackathon",
-   "org": "Interloop Consulting",
-   "url": "https://interloop-ai-hackathon.devpost.com/",
-   "region": "India",
-   "mode": "offline",
-   "place": "Gurugram, Delhi NCR (Exact Venue TBA)",
-   "starts": "2027-01-01",
-   "ends": "2027-01-07",
-   "deadline": "2027-01-07T00:00:00.000Z",
-   "approx": true,
-   "paid": false,
-   "prizeInr": 65000,
-   "prizeUsd": 0,
-   "prize": "₹ 65,000",
-   "team": "2-4",
-   "travel": "",
-   "topics": [
-    "AI",
-    "Security"
-   ],
-   "inviteOnly": false,
-   "notable": true,
-   "firstSeen": "2026-12-26T15:18:18.991Z"
-  },
-  {
    "id": "unstop-1882204",
    "source": "Unstop",
    "name": "VERTEX INNOVATE 2027",
@@ -4183,30 +4107,6 @@
     "Hardware",
     "Health"
    ],
-   "notable": false,
-   "firstSeen": "2026-12-26T15:18:18.991Z"
-  },
-  {
-   "id": "devpost-32277",
-   "source": "Devpost",
-   "name": "MOROCCO DEV CHALLENGE 2027",
-   "org": "Independent Student Organizer",
-   "url": "https://morocco-dev-challenge-2027.devpost.com/",
-   "region": "Online",
-   "mode": "online",
-   "place": "Online",
-   "starts": "2027-01-01",
-   "ends": "2027-01-08",
-   "deadline": "2027-01-08T00:00:00.000Z",
-   "approx": true,
-   "paid": false,
-   "prizeInr": 0,
-   "prizeUsd": 0,
-   "prize": "",
-   "team": "",
-   "travel": "",
-   "topics": [],
-   "inviteOnly": false,
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
@@ -4616,6 +4516,32 @@
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
   {
+   "id": "unstop-1842005",
+   "source": "Unstop",
+   "name": "Interloop AI Hackathon",
+   "org": "Interloop Consulting",
+   "url": "https://unstop.com/hackathons/interloop-ai-hackathon-interloop-consulting-1842005",
+   "region": "India",
+   "mode": "offline",
+   "place": "Gurgaon, Haryana",
+   "starts": "2027-01-01",
+   "ends": "2027-01-07",
+   "deadline": "2027-01-09T18:29:00.000Z",
+   "approx": false,
+   "paid": false,
+   "prizeInr": 180000,
+   "prizeUsd": 0,
+   "prize": "₹1,80,000",
+   "team": "2-4",
+   "travel": "",
+   "topics": [
+    "AI",
+    "Security"
+   ],
+   "notable": true,
+   "firstSeen": "2026-12-26T15:18:18.991Z"
+  },
+  {
    "id": "unstop-1839159",
    "source": "Unstop",
    "name": "SKYVEX'27",
@@ -5009,7 +4935,8 @@
    "team": "2-4",
    "travel": "",
    "topics": [
-    "Health"
+    "Health",
+    "Education"
    ],
    "notable": true,
    "firstSeen": "2026-12-27T18:03:40.442Z"
@@ -5093,31 +5020,6 @@
    "firstSeen": "2026-12-27T10:14:25.115Z"
   },
   {
-   "id": "unstop-1877443",
-   "source": "Unstop",
-   "name": "Build a Bot 4.0",
-   "org": "Indian Institute of Technology (IIT), Dharwad",
-   "url": "https://unstop.com/hackathons/build-a-bot-40-parsec-70-indian-institute-of-technology-iit-dharwad-1877443",
-   "region": "India",
-   "mode": "hybrid",
-   "place": "Dharwad, Karnataka",
-   "starts": "",
-   "ends": "",
-   "deadline": "2027-01-11T18:29:00.000Z",
-   "approx": false,
-   "paid": false,
-   "prizeInr": 45000,
-   "prizeUsd": 0,
-   "prize": "₹45,000",
-   "team": "3-4",
-   "travel": "",
-   "topics": [
-    "Hardware"
-   ],
-   "notable": true,
-   "firstSeen": "2026-12-27T10:14:25.115Z"
-  },
-  {
    "id": "unstop-1877801",
    "source": "Unstop",
    "name": "Singularity 2.0",
@@ -5142,6 +5044,31 @@
    ],
    "notable": true,
    "firstSeen": "2026-12-27T18:03:40.442Z"
+  },
+  {
+   "id": "unstop-1877443",
+   "source": "Unstop",
+   "name": "Build a Bot 4.0",
+   "org": "Indian Institute of Technology (IIT), Dharwad",
+   "url": "https://unstop.com/hackathons/build-a-bot-40-parsec-70-indian-institute-of-technology-iit-dharwad-1877443",
+   "region": "India",
+   "mode": "hybrid",
+   "place": "Dharwad, Karnataka",
+   "starts": "",
+   "ends": "",
+   "deadline": "2027-01-11T18:29:00.000Z",
+   "approx": false,
+   "paid": false,
+   "prizeInr": 45000,
+   "prizeUsd": 0,
+   "prize": "₹45,000",
+   "team": "3-4",
+   "travel": "",
+   "topics": [
+    "Hardware"
+   ],
+   "notable": true,
+   "firstSeen": "2026-12-27T10:14:25.115Z"
   },
   {
    "id": "unstop-1871933",
@@ -5320,6 +5247,32 @@
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
   {
+   "id": "unstop-1896967",
+   "source": "Unstop",
+   "name": "Invest-Thon 2027 by Zetheta | ₹5,00,000 Worth of Internship Stipends",
+   "org": "Zetheta Algorithms Pvt. Ltd",
+   "url": "https://unstop.com/hackathons/invest-thon-2027-by-zetheta-rs500000-worth-of-internship-stipends-zetheta-algorithms-pvt-ltd-1896967",
+   "region": "India",
+   "mode": "online",
+   "place": "Online",
+   "starts": "",
+   "ends": "",
+   "deadline": "2027-01-13T18:29:00.000Z",
+   "approx": false,
+   "paid": false,
+   "prizeInr": 500000,
+   "prizeUsd": 0,
+   "prize": "₹5,00,000",
+   "team": "1-3",
+   "travel": "",
+   "topics": [
+    "AI",
+    "Fintech"
+   ],
+   "notable": true,
+   "firstSeen": "2026-12-28T06:15:02.364Z"
+  },
+  {
    "id": "unstop-1889876",
    "source": "Unstop",
    "name": "CodeStorm X – AI Cybersecurity Open Innovation Hackathon",
@@ -5391,6 +5344,32 @@
     "Hardware"
    ],
    "notable": false,
+   "firstSeen": "2026-12-26T15:18:18.991Z"
+  },
+  {
+   "id": "unstop-1877958",
+   "source": "Unstop",
+   "name": "ZECKATHON | Mega-Hackathon 2027 – Win to Get Hired | ₹30 Lakhs Worth of Stipends",
+   "org": "Zetheta Algorithms Pvt. Ltd",
+   "url": "https://unstop.com/hackathons/zeckathon-mega-hackathon-2027-win-to-get-hired-rs30-lakhs-worth-of-stipends-zetheta-algorithms-pvt-ltd-1877958",
+   "region": "India",
+   "mode": "online",
+   "place": "Online",
+   "starts": "",
+   "ends": "",
+   "deadline": "2027-01-13T18:31:00.000Z",
+   "approx": false,
+   "paid": false,
+   "prizeInr": 500000,
+   "prizeUsd": 0,
+   "prize": "₹5,00,000",
+   "team": "1-3",
+   "travel": "",
+   "topics": [
+    "AI",
+    "Health"
+   ],
+   "notable": true,
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
   {
@@ -5571,6 +5550,30 @@
    ],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
+  },
+  {
+   "id": "claude-electrothon902027",
+   "source": "Web search",
+   "name": "Electrothon 9.0 (2027)",
+   "org": "",
+   "url": "https://electrothon-9.devfolio.co/",
+   "region": "India",
+   "mode": "offline",
+   "place": "NIT Hamirpur",
+   "starts": "2027-03-05",
+   "ends": "2027-03-07",
+   "deadline": "2027-01-15",
+   "approx": true,
+   "paid": false,
+   "prize": "",
+   "prizeInr": 0,
+   "prizeUsd": 0,
+   "team": "",
+   "travel": "",
+   "topics": [],
+   "note": "Not confirmed yet, so check the event page. Entry fee not listed. From the Devfolio listing",
+   "notable": false,
+   "firstSeen": "2026-12-28T06:15:02.364Z"
   },
   {
    "id": "devpost-30740",
@@ -6179,6 +6182,30 @@
    ],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
+  },
+  {
+   "id": "claude-hacktu80",
+   "source": "Web search",
+   "name": "HackTU 8.0",
+   "org": "",
+   "url": "https://hacktu-8.devfolio.co/",
+   "region": "India",
+   "mode": "offline",
+   "place": "Thapar Institute, Patiala",
+   "starts": "2027-02-06",
+   "ends": "2027-02-07",
+   "deadline": "2027-01-18",
+   "approx": true,
+   "paid": false,
+   "prize": "₹1,70,000",
+   "prizeInr": 170000,
+   "prizeUsd": 0,
+   "team": "4-5",
+   "travel": "",
+   "topics": [],
+   "note": "Not confirmed yet, so check the event page. Teams of 4-5",
+   "notable": false,
+   "firstSeen": "2026-12-28T06:15:02.364Z"
   },
   {
    "id": "devpost-30455",
@@ -6944,6 +6971,32 @@
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
   {
+   "id": "devpost-32338",
+   "source": "Devpost",
+   "name": "BrewHacks 2027",
+   "org": "COFFEE at UC Davis",
+   "url": "https://brewhacks-2027.devpost.com/",
+   "region": "Online",
+   "mode": "online",
+   "place": "Online",
+   "starts": "2027-01-23",
+   "ends": "2027-01-23",
+   "deadline": "2027-01-23T00:00:00.000Z",
+   "approx": true,
+   "paid": false,
+   "prizeInr": 0,
+   "prizeUsd": 0,
+   "prize": "",
+   "team": "",
+   "travel": "",
+   "topics": [
+    "Hardware"
+   ],
+   "inviteOnly": false,
+   "notable": false,
+   "firstSeen": "2026-12-28T06:15:02.364Z"
+  },
+  {
    "id": "unstop-1887116",
    "source": "Unstop",
    "name": "CodeOrCope Hackathon",
@@ -7041,30 +7094,6 @@
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
   {
-   "org": "",
-   "place": "",
-   "starts": "",
-   "ends": "",
-   "deadline": "2027-01-24T18:29:00.000Z",
-   "approx": false,
-   "paid": false,
-   "prizeInr": 0,
-   "prizeUsd": 0,
-   "prize": "",
-   "team": "",
-   "travel": "",
-   "id": "hack2skill-6acdd86333dcbd6a9ae92b88",
-   "source": "Hack2skill",
-   "name": "NEST 3.0",
-   "url": "https://hack2skill.com/event/nest3/",
-   "region": "India",
-   "mode": "hybrid",
-   "topics": [],
-   "strong": true,
-   "notable": true,
-   "firstSeen": "2026-12-26T16:29:36.236Z"
-  },
-  {
    "id": "unstop-1886805",
    "source": "Unstop",
    "name": "CUREX 2k27: 36-Hour National-Level Online Hackathon 2027",
@@ -7111,6 +7140,30 @@
    "topics": [],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
+  },
+  {
+   "org": "",
+   "place": "",
+   "starts": "",
+   "ends": "",
+   "deadline": "2027-01-24T18:29:00.000Z",
+   "approx": false,
+   "paid": false,
+   "prizeInr": 0,
+   "prizeUsd": 0,
+   "prize": "",
+   "team": "",
+   "travel": "",
+   "id": "hack2skill-6acdd86333dcbd6a9ae92b88",
+   "source": "Hack2skill",
+   "name": "NEST 3.0",
+   "url": "https://hack2skill.com/event/nest3/",
+   "region": "India",
+   "mode": "hybrid",
+   "topics": [],
+   "strong": true,
+   "notable": true,
+   "firstSeen": "2026-12-26T16:29:36.236Z"
   },
   {
    "id": "unstop-1864049",
@@ -7507,6 +7560,30 @@
     "Education"
    ],
    "notable": true,
+   "firstSeen": "2026-12-26T15:18:18.991Z"
+  },
+  {
+   "id": "devpost-32277",
+   "source": "Devpost",
+   "name": "MOROCCO DEV CHALLENGE 2027",
+   "org": "Independent Student Organizer",
+   "url": "https://morocco-dev-challenge-2027.devpost.com/",
+   "region": "Online",
+   "mode": "online",
+   "place": "Online",
+   "starts": "2027-01-24",
+   "ends": "2027-01-30",
+   "deadline": "2027-01-30T00:00:00.000Z",
+   "approx": true,
+   "paid": false,
+   "prizeInr": 0,
+   "prizeUsd": 0,
+   "prize": "",
+   "team": "",
+   "travel": "",
+   "topics": [],
+   "inviteOnly": false,
+   "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
   {
@@ -8393,32 +8470,6 @@
     "AI"
    ],
    "inviteOnly": false,
-   "notable": true,
-   "firstSeen": "2026-12-26T15:18:18.991Z"
-  },
-  {
-   "id": "unstop-1877958",
-   "source": "Unstop",
-   "name": "ZECKATHON | Mega-Hackathon 2027 – Win to Get Hired | ₹30 Lakhs Worth of Stipends",
-   "org": "Zetheta Algorithms Pvt. Ltd",
-   "url": "https://unstop.com/hackathons/zeckathon-mega-hackathon-2027-win-to-get-hired-rs30-lakhs-worth-of-stipends-zetheta-algorithms-pvt-ltd-1877958",
-   "region": "India",
-   "mode": "online",
-   "place": "Online",
-   "starts": "",
-   "ends": "",
-   "deadline": "2027-02-13T18:31:00.000Z",
-   "approx": false,
-   "paid": false,
-   "prizeInr": 500000,
-   "prizeUsd": 0,
-   "prize": "₹5,00,000",
-   "team": "1-3",
-   "travel": "",
-   "topics": [
-    "AI",
-    "Health"
-   ],
    "notable": true,
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
@@ -9427,29 +9478,6 @@
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
   {
-   "org": "Erode Sengunthar Engineering College",
-   "place": "Erode",
-   "starts": "2026-12-28",
-   "ends": "",
-   "deadline": "",
-   "approx": false,
-   "paid": true,
-   "prizeInr": 0,
-   "prizeUsd": 0,
-   "prize": "",
-   "team": "",
-   "travel": "",
-   "id": "knowafest-national-hackathon-on-innovation-to-enterprisenhi2e-2026",
-   "source": "Knowafest",
-   "name": "CSIR Sponsored National Hackathon on Innovation to Enterprise(NHI2E)-2026",
-   "url": "https://www.knowafest.com/event/national-hackathon-on-innovation-to-enterprisenhi2e-2026",
-   "region": "India",
-   "mode": "offline",
-   "topics": [],
-   "notable": false,
-   "firstSeen": "2026-12-26T16:29:36.236Z"
-  },
-  {
    "org": "S. A. Engineering College",
    "place": "Chennai",
    "starts": "2026-12-29",
@@ -9563,6 +9591,30 @@
    "travel": "Accepted hackers can apply for reimbursement, aimed mainly at US East Coast travel. Check whether applications are open.",
    "notable": true,
    "firstSeen": "2026-12-26T15:18:18.991Z"
+  },
+  {
+   "id": "claude-treehacks2027",
+   "source": "Web search",
+   "name": "TreeHacks 2027",
+   "org": "",
+   "url": "https://treehacks.com/",
+   "region": "Abroad",
+   "mode": "offline",
+   "place": "Stanford, USA",
+   "starts": "2027-02-12",
+   "ends": "2027-02-14",
+   "deadline": "",
+   "approx": true,
+   "paid": false,
+   "prize": "",
+   "prizeInr": 0,
+   "prizeUsd": 0,
+   "team": "",
+   "travel": "Flights covered up to regional caps, per search results; the cap for India was not found",
+   "topics": [],
+   "note": "Not confirmed yet, so check the event page. Listings disagree: one says applications closed 1 Nov, others say open. Check the official site",
+   "notable": false,
+   "firstSeen": "2026-12-28T06:15:02.364Z"
   }
  ]
 }
