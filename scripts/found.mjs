@@ -39,9 +39,11 @@ export function fromClaude(x) {
     starts, ends, deadline: x.deadline || '', approx: true, paid: /[₹$]\s?\d/.test(fee), prize, prizeInr, prizeUsd, team: team ? team[1] + (team[2] ? `-${team[2]}` : '') : '', travel: clip(x.travel), topics: topics(name),
     ...(x.confirmed === true ? (x.deadlineNote ? { detail: clip(x.deadlineNote, 260) } : {}) : { note: clip(`Not confirmed yet, so check the event page.${fee ? '' : ' Entry fee not listed.'} ${x.deadlineNote || ''}`, 260) }) };
 }
+/** "Makeathon 9.0 (2027)" and "Makeathon 9.0" are the same event. */
+const plain = name => key(name.replace(/\([^)]*\)/g, ' ').replace(/\b20\d\d(-\d\d)?\b/g, ' ')) || key(name);
 /** Adds only what the app lacks. `direct` names the sites read successfully this run: if one of them no longer lists its own event, it has closed. */
 export function addFound(events, extra, direct = []) {
-  const links = new Set(events.map(e => linkId(e.url))), names = new Set(events.map(e => key(e.name)));
+  const links = new Set(events.map(e => linkId(e.url))), names = new Set(events.map(e => plain(e.name)));
   const home = u => { const h = new URL(u).host; return /(^|\.)unstop\.com$/.test(h) ? 'Unstop' : /(^|\.)devpost\.com$/.test(h) ? 'Devpost' : /(^|\.)devfolio\.co$/.test(h) ? 'Devfolio' : /(^|\.)hack2skill\.com$/.test(h) ? 'Hack2skill' : ''; };
-  return extra.filter(e => { const l = linkId(e.url), n = key(e.name); if (links.has(l) || names.has(n) || direct.includes(home(e.url))) return false; links.add(l); names.add(n); return true; });
+  return extra.filter(e => { const l = linkId(e.url), n = plain(e.name); if (links.has(l) || names.has(n) || direct.includes(home(e.url))) return false; links.add(l); names.add(n); return true; });
 }

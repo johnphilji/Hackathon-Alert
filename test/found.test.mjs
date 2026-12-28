@@ -17,6 +17,7 @@ test('a find becomes an app event, and bad ones are refused', () => {
 test('only what the app lacks is added', () => {
   const e = fromClaude(x), u = fromClaude({ ...x, name: 'LOOP 2.0 (2027)', url: 'https://unstop.com/hackathons/loop-20-navi-mumbai-1856859' });
   assert.equal(addFound([{ name: 'Other words', url: 'https://unstop.com/hackathons/renamed-1856859' }], [u]).length, 0);
+  assert.equal(addFound([{ name: 'HackTU 8.0', url: 'https://other.co/' }], [fromClaude({ ...x, name: 'HackTU 8.0 (2027)', url: 'https://hacktu.in/' })]).length, 0);
   assert.equal(addFound([], [u], ['Unstop']).length, 0); assert.equal(addFound([], [u, u, e], ['Devpost']).length, 2);
   assert.equal(linkId('https://www.hacktu-8.devfolio.co/overview?x=1'), 'hacktu-8.devfolio.co');
 });
