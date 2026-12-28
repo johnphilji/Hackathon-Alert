@@ -201,7 +201,8 @@
   "first": "2026-12-26T15:18:18.991Z"
  },
  "innerve11": {
-  "first": "2026-12-26T15:18:18.991Z"
+  "first": "2026-12-26T15:18:18.991Z",
+  "reminded": true
  },
  "tekzithon2027nationallevel36hourhardwarehackathon": {
   "first": "2026-12-26T15:18:18.991Z"
@@ -213,7 +214,8 @@
   "first": "2026-12-26T15:18:18.991Z"
  },
  "interactupnexusnationalhackathon": {
-  "first": "2026-12-26T15:18:18.991Z"
+  "first": "2026-12-26T15:18:18.991Z",
+  "reminded": true
  },
  "financenexthackathon2026": {
   "first": "2026-12-26T15:18:18.991Z"
@@ -225,7 +227,8 @@
   "first": "2026-12-26T15:18:18.991Z"
  },
  "lighthousehackathon": {
-  "first": "2026-12-26T15:18:18.991Z"
+  "first": "2026-12-26T15:18:18.991Z",
+  "reminded": true
  },
  "tcuhackday": {
   "first": "2026-12-26T15:18:18.991Z"
@@ -1312,5 +1315,47 @@
  },
  "mailambuilds27": {
   "first": "2026-12-28T06:46:08.522Z"
+ },
+ "espresso100daydsachallenge": {
+  "first": "2026-12-28T19:59:56.904Z"
+ },
+ "punehacks": {
+  "first": "2026-12-28T19:59:56.904Z"
+ },
+ "synapseforge2026autonomousaicodesprint": {
+  "first": "2026-12-28T19:59:56.904Z"
+ },
+ "theflutterprotocol": {
+  "first": "2026-12-28T19:59:56.904Z"
+ },
+ "bankathon2027hackathonbyzetheta5lakhsworthofinternshipstipends": {
+  "first": "2026-12-28T19:59:56.904Z"
+ },
+ "marketingstrategyideathon2027hackathonbyzetheta5lakhsworthofinternshipstipends": {
+  "first": "2026-12-28T19:59:56.904Z"
+ },
+ "finideathon2027hackathonbyzetheta5lakhsworthofinternshipstipends": {
+  "first": "2026-12-28T19:59:56.904Z"
+ },
+ "healthtech2027hackathonbyzetheta5lakhsworthofinternshipstipends": {
+  "first": "2026-12-28T19:59:56.904Z"
+ },
+ "hackyourpath80": {
+  "first": "2026-12-28T19:59:56.904Z"
+ },
+ "synapversehackathon2ndglobalaisummit2027": {
+  "first": "2026-12-28T19:59:56.904Z"
+ },
+ "ignitiononlineprojectcompetitionjanuary2027": {
+  "first": "2026-12-28T19:59:56.904Z"
+ },
+ "speeddemoniigoldengategrandprix": {
+  "first": "2026-12-28T19:59:56.904Z"
+ },
+ "hackaxios2k27": {
+  "first": "2026-12-28T19:59:56.904Z"
+ },
+ "devsprint": {
+  "first": "2026-12-28T19:59:56.904Z"
  }
 }
