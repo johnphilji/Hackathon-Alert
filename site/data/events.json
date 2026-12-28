@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-28T06:15:02.364Z",
+ "checked": "2026-12-28T06:24:04.057Z",
  "failed": [
   "Devfolio"
  ],
@@ -3962,6 +3962,33 @@
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
   {
+   "id": "devpost-32320",
+   "source": "Devpost",
+   "name": "Interloop AI Hackathon",
+   "org": "Interloop Consulting",
+   "url": "https://interloop-ai-hackathon.devpost.com/",
+   "region": "India",
+   "mode": "offline",
+   "place": "Gurugram, Delhi NCR (Exact Venue TBA)",
+   "starts": "2027-01-01",
+   "ends": "2027-01-07",
+   "deadline": "2027-01-07T00:00:00.000Z",
+   "approx": true,
+   "paid": false,
+   "prizeInr": 65000,
+   "prizeUsd": 0,
+   "prize": "₹ 65,000",
+   "team": "2-4",
+   "travel": "",
+   "topics": [
+    "AI",
+    "Security"
+   ],
+   "inviteOnly": false,
+   "notable": true,
+   "firstSeen": "2026-12-26T15:18:18.991Z"
+  },
+  {
    "id": "unstop-1882204",
    "source": "Unstop",
    "name": "VERTEX INNOVATE 2027",
@@ -4513,32 +4540,6 @@
    "travel": "",
    "topics": [],
    "notable": false,
-   "firstSeen": "2026-12-26T15:18:18.991Z"
-  },
-  {
-   "id": "unstop-1842005",
-   "source": "Unstop",
-   "name": "Interloop AI Hackathon",
-   "org": "Interloop Consulting",
-   "url": "https://unstop.com/hackathons/interloop-ai-hackathon-interloop-consulting-1842005",
-   "region": "India",
-   "mode": "offline",
-   "place": "Gurgaon, Haryana",
-   "starts": "2027-01-01",
-   "ends": "2027-01-07",
-   "deadline": "2027-01-09T18:29:00.000Z",
-   "approx": false,
-   "paid": false,
-   "prizeInr": 180000,
-   "prizeUsd": 0,
-   "prize": "₹1,80,000",
-   "team": "2-4",
-   "travel": "",
-   "topics": [
-    "AI",
-    "Security"
-   ],
-   "notable": true,
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
   {
@@ -7094,6 +7095,30 @@
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
   {
+   "org": "",
+   "place": "",
+   "starts": "",
+   "ends": "",
+   "deadline": "2027-01-24T18:29:00.000Z",
+   "approx": false,
+   "paid": false,
+   "prizeInr": 0,
+   "prizeUsd": 0,
+   "prize": "",
+   "team": "",
+   "travel": "",
+   "id": "hack2skill-6acdd86333dcbd6a9ae92b88",
+   "source": "Hack2skill",
+   "name": "NEST 3.0",
+   "url": "https://hack2skill.com/event/nest3/",
+   "region": "India",
+   "mode": "hybrid",
+   "topics": [],
+   "strong": true,
+   "notable": true,
+   "firstSeen": "2026-12-26T16:29:36.236Z"
+  },
+  {
    "id": "unstop-1886805",
    "source": "Unstop",
    "name": "CUREX 2k27: 36-Hour National-Level Online Hackathon 2027",
@@ -7140,30 +7165,6 @@
    "topics": [],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
-  },
-  {
-   "org": "",
-   "place": "",
-   "starts": "",
-   "ends": "",
-   "deadline": "2027-01-24T18:29:00.000Z",
-   "approx": false,
-   "paid": false,
-   "prizeInr": 0,
-   "prizeUsd": 0,
-   "prize": "",
-   "team": "",
-   "travel": "",
-   "id": "hack2skill-6acdd86333dcbd6a9ae92b88",
-   "source": "Hack2skill",
-   "name": "NEST 3.0",
-   "url": "https://hack2skill.com/event/nest3/",
-   "region": "India",
-   "mode": "hybrid",
-   "topics": [],
-   "strong": true,
-   "notable": true,
-   "firstSeen": "2026-12-26T16:29:36.236Z"
   },
   {
    "id": "unstop-1864049",
