@@ -18,7 +18,8 @@
   "prizeUsd": 0,
   "team": "3-4",
   "travel": "",
-  "topics": []
+  "topics": [],
+  "detail": "Event text says 11:59 PM IST; Unstop shows 6:29 PM, so submit before then. UG and PG students, teams of 3-4"
  },
  {
   "id": "claude-beachhackseason8",
@@ -39,7 +40,8 @@
   "prizeUsd": 0,
   "team": "4",
   "travel": "",
-  "topics": []
+  "topics": [],
+  "detail": "Teams of exactly 4; college students; about 1 in 10 applications selected"
  },
  {
   "id": "claude-bitathon2027",
@@ -60,7 +62,8 @@
   "prizeUsd": 0,
   "team": "1-3",
   "travel": "",
-  "topics": []
+  "topics": [],
+  "detail": "Data analytics; full-time UG and PG students, teams of 1-3"
  },
  {
   "id": "claude-buildbreakesummit27",
@@ -81,7 +84,8 @@
   "prizeUsd": 0,
   "team": "",
   "travel": "",
-  "topics": []
+  "topics": [],
+  "detail": "Unstop closes at 12:00 noon IST; event text says 11:59 PM"
  },
  {
   "id": "claude-buildwithaipicospaceprogram202627",
@@ -148,7 +152,8 @@
   "prizeUsd": 0,
   "team": "",
   "travel": "",
-  "topics": []
+  "topics": [],
+  "detail": "Round 1 closes; Unstop registration shows 4 Jan, 6:29 PM IST"
  },
  {
   "id": "claude-codestormigdtuw2027",
@@ -169,7 +174,8 @@
   "prizeUsd": 0,
   "team": "",
   "travel": "",
-  "topics": []
+  "topics": [],
+  "detail": "Unstop closes at midnight as 20 Jan begins. Solo; must deploy on Serverpod"
  },
  {
   "id": "claude-cognizantopenagenticwebchallenge202627",
@@ -214,7 +220,8 @@
   "prizeUsd": 0,
   "team": "1-4",
   "travel": "",
-  "topics": []
+  "topics": [],
+  "detail": "Event text says 15 Jan; Unstop stays open to the end of 28 Jan. Teams of 1-4"
  },
  {
   "id": "claude-dataforge2027esummit27",
@@ -235,7 +242,8 @@
   "prizeUsd": 0,
   "team": "2-5",
   "travel": "",
-  "topics": []
+  "topics": [],
+  "detail": "Unstop closes 11:59 PM IST. AI/ML; college students, teams of 2-5"
  },
  {
   "id": "claude-dataquest2027megalith",
@@ -256,7 +264,30 @@
   "prizeUsd": 0,
   "team": "",
   "travel": "",
-  "topics": []
+  "topics": [],
+  "detail": "Engineering students only"
+ },
+ {
+  "id": "claude-developerweek2027hackathon",
+  "source": "Web search",
+  "name": "DeveloperWeek 2027 Hackathon",
+  "org": "",
+  "url": "https://developerweek-2027-hackathon.devpost.com/",
+  "region": "Online",
+  "mode": "online",
+  "place": "Online",
+  "starts": "2027-01-25",
+  "ends": "2027-02-11",
+  "deadline": "2027-02-11",
+  "approx": true,
+  "paid": false,
+  "prize": "$13,000",
+  "prizeInr": 0,
+  "prizeUsd": 13000,
+  "team": "",
+  "travel": "",
+  "topics": [],
+  "note": "Not confirmed yet, so check the event page. Entry fee not listed. Submissions due 10:00 AM PT, 11:30 PM IST; India eligibility not verified"
  },
  {
   "id": "claude-devhack80parsec702027",
@@ -277,7 +308,30 @@
   "prizeUsd": 0,
   "team": "3-5",
   "travel": "",
-  "topics": []
+  "topics": [],
+  "detail": "Part 1 due 11:59 PM IST; Unstop registration shows 11 Jan. Teams of 3-5"
+ },
+ {
+  "id": "claude-diversion2k27",
+  "source": "Web search",
+  "name": "Diversion 2k27",
+  "org": "",
+  "url": "https://diversion2k27.devfolio.co/",
+  "region": "India",
+  "mode": "offline",
+  "place": "IEM, Sector V, Bidhannagar, Kolkata",
+  "starts": "2027-03-06",
+  "ends": "2027-03-07",
+  "deadline": "2027-02-10",
+  "approx": true,
+  "paid": false,
+  "prize": "$550",
+  "prizeInr": 0,
+  "prizeUsd": 550,
+  "team": "1-4",
+  "travel": "",
+  "topics": [],
+  "note": "Not confirmed yet, so check the event page. From third-party listings; check Devfolio. Teams of 1-4"
  },
  {
   "id": "claude-dotslash100",
@@ -298,7 +352,30 @@
   "prizeUsd": 0,
   "team": "3-4",
   "travel": "",
-  "topics": []
+  "topics": [],
+  "detail": "Teams of 3-4"
+ },
+ {
+  "id": "claude-doubleslash502027",
+  "source": "Web search",
+  "name": "doubleSlash 5.0 (2027)",
+  "org": "",
+  "url": "https://doubleslash5.ieee-jaduniv.in/",
+  "region": "India",
+  "mode": "offline",
+  "place": "In person, by IEEE Jadavpur University, Kolkata",
+  "starts": "2027-02-27",
+  "ends": "2027-02-28",
+  "deadline": "2027-01-15",
+  "approx": true,
+  "paid": false,
+  "prize": "",
+  "prizeInr": 0,
+  "prizeUsd": 0,
+  "team": "",
+  "travel": "",
+  "topics": [],
+  "note": "Not confirmed yet, so check the event page. Entry fee not listed. From the Devfolio listing"
  },
  {
   "id": "claude-electrothon902027",
@@ -341,7 +418,8 @@
   "prizeUsd": 0,
   "team": "",
   "travel": "",
-  "topics": []
+  "topics": [],
+  "detail": "Extended: Unstop now closes at midnight as 6 Jan begins"
  },
  {
   "id": "claude-firstcheqbuildwithaichallenge2027",
@@ -364,7 +442,8 @@
   "travel": "",
   "topics": [
    "AI"
-  ]
+  ],
+  "detail": "Event text says 3 Jan; Unstop stays open to the end of 9 Jan. 18+, living in India, solo or up to 4"
  },
  {
   "id": "claude-genesis6gamejam2027",
@@ -385,7 +464,8 @@
   "prizeUsd": 0,
   "team": "",
   "travel": "",
-  "topics": []
+  "topics": [],
+  "detail": "UG and PG students, squads of 1-4"
  },
  {
   "id": "claude-genisysesummit27",
@@ -406,7 +486,8 @@
   "prizeUsd": 0,
   "team": "",
   "travel": "",
-  "topics": []
+  "topics": [],
+  "detail": "Pitch deck also due on the E-Summit site"
  },
  {
   "id": "claude-goabuildathon27",
@@ -428,7 +509,7 @@
   "team": "",
   "travel": "",
   "topics": [],
-  "note": "Not confirmed yet, so check the event page. Entry fee not listed. From the Devfolio listing; venue not announced in listings"
+  "note": "Not confirmed yet, so check the event page. Entry fee not listed. Unstop closes 12:59 PM IST; Devfolio shows the end of 31 Dec. Venue not announced in listings"
  },
  {
   "id": "claude-hack2027",
@@ -475,6 +556,28 @@
   "note": "Not confirmed yet, so check the event page. Entry fee not listed. From the Devfolio listing"
  },
  {
+  "id": "claude-hackcelerate27",
+  "source": "Web search",
+  "name": "Hackcelerate '27",
+  "org": "",
+  "url": "https://unstop.com/hackathons/hackcelerate-27-national-level-24-hour-innovation-hackathon-srm-university-ramapuram-chennai-1876816",
+  "region": "India",
+  "mode": "hybrid",
+  "place": "Online screening, then SRM IST Ramapuram, Chennai",
+  "starts": "2027-01-29",
+  "ends": "2027-01-30",
+  "deadline": "2027-01-20",
+  "approx": true,
+  "paid": true,
+  "prize": "₹1,00,000",
+  "prizeInr": 100000,
+  "prizeUsd": 0,
+  "team": "2-4",
+  "travel": "",
+  "topics": [],
+  "detail": "Presentation due 11:59 PM IST. Students, graduates and professionals, teams of 2-4"
+ },
+ {
   "id": "claude-hackkrmu60",
   "source": "Web search",
   "name": "HACK KRMU 6.0",
@@ -493,7 +596,32 @@
   "prizeUsd": 0,
   "team": "",
   "travel": "",
-  "topics": []
+  "topics": [],
+  "detail": "Unstop closes at midnight as 5 Jan begins"
+ },
+ {
+  "id": "claude-hacknationglobalaihackathon82027",
+  "source": "Web search",
+  "name": "Hack-Nation Global AI Hackathon 8 (2027)",
+  "org": "",
+  "url": "https://hack-nation.ai/hackathon",
+  "region": "Online",
+  "mode": "online",
+  "place": "Online",
+  "starts": "2027-02-27",
+  "ends": "2027-02-28",
+  "deadline": "",
+  "approx": true,
+  "paid": false,
+  "prize": "$30,000",
+  "prizeInr": 0,
+  "prizeUsd": 30000,
+  "team": "",
+  "travel": "",
+  "topics": [
+   "AI"
+  ],
+  "note": "Not confirmed yet, so check the event page. Applications reviewed in batches; some listings wrongly show 30-31 Jan"
  },
  {
   "id": "claude-hacknitr80",
@@ -514,7 +642,8 @@
   "prizeUsd": 0,
   "team": "",
   "travel": "",
-  "topics": []
+  "topics": [],
+  "detail": "Unstop closes at midnight as 31 Jan begins"
  },
  {
   "id": "claude-hacknsky2027",
@@ -535,7 +664,8 @@
   "prizeUsd": 0,
   "team": "2",
   "travel": "",
-  "topics": []
+  "topics": [],
+  "detail": "Engineering students, teams of exactly 2 from the same college; 15 external teams selected"
  },
  {
   "id": "claude-hacksmart20",
@@ -556,7 +686,8 @@
   "prizeUsd": 0,
   "team": "",
   "travel": "",
-  "topics": []
+  "topics": [],
+  "detail": "Event text says 31 Dec; Unstop shows 15 Jan. Earliest shown"
  },
  {
   "id": "claude-hacktu80",
@@ -579,6 +710,30 @@
   "travel": "",
   "topics": [],
   "note": "Not confirmed yet, so check the event page. Teams of 4-5"
+ },
+ {
+  "id": "claude-ieeeiesgenerativeaichallenge2027",
+  "source": "Web search",
+  "name": "IEEE IES Generative AI Challenge 2027",
+  "org": "",
+  "url": "https://ai.ieee-ies.org/",
+  "region": "Abroad",
+  "mode": "hybrid",
+  "place": "Online, then IRAI 2027 conference in Colombo, Sri Lanka",
+  "starts": "",
+  "ends": "",
+  "deadline": "2026-12-31",
+  "approx": true,
+  "paid": false,
+  "prize": "",
+  "prizeInr": 0,
+  "prizeUsd": 0,
+  "team": "",
+  "travel": "At least 6 travel grants to present in Colombo: up to $2,000 each for the top 3 teams, up to $1,000 each for the next 3. Paid as reimbursement; official pages differ on whether one or all members need",
+  "topics": [
+   "AI"
+  ],
+  "note": "Not confirmed yet, so check the event page. Entry fee not listed. Team registration and short proposal due; shortlist in early January"
  },
  {
   "id": "claude-indiaaifest2027aihackathon",
@@ -624,7 +779,8 @@
   "travel": "",
   "topics": [
    "Hardware"
-  ]
+  ],
+  "detail": "Registration and idea PPT due 11:59 PM IST; teams of 2-5"
  },
  {
   "id": "claude-innerve11",
@@ -645,7 +801,32 @@
   "prizeUsd": 0,
   "team": "",
   "travel": "",
-  "topics": []
+  "topics": [],
+  "detail": "Registration closes end of 30 Dec on Unstop and Devfolio; event text says 31 Dec. Undergraduates only"
+ },
+ {
+  "id": "claude-interloopaihackathon2027",
+  "source": "Web search",
+  "name": "Interloop AI Hackathon 2027",
+  "org": "",
+  "url": "https://unstop.com/hackathons/interloop-ai-hackathon-interloop-consulting-1842005",
+  "region": "India",
+  "mode": "hybrid",
+  "place": "Online rounds, final at Le Meridien, Gurgaon",
+  "starts": "",
+  "ends": "",
+  "deadline": "2027-01-09",
+  "approx": true,
+  "paid": false,
+  "prize": "₹75,000",
+  "prizeInr": 75000,
+  "prizeUsd": 0,
+  "team": "2-4",
+  "travel": "",
+  "topics": [
+   "AI"
+  ],
+  "detail": "Unstop closes at midnight as 10 Jan begins; Devpost shows 7 Jan. 2nd to 4th year students, teams of 2-4 from one college; must deploy on Zoho Catalyst"
  },
  {
   "id": "claude-kalpa2026deeptechhackathon",
@@ -666,7 +847,8 @@
   "prizeUsd": 0,
   "team": "4",
   "travel": "",
-  "topics": []
+  "topics": [],
+  "detail": "Solo or teams of up to 4; aimed at researchers and advanced students"
  },
  {
   "id": "claude-lnmhacks90",
@@ -687,7 +869,8 @@
   "prizeUsd": 0,
   "team": "",
   "travel": "",
-  "topics": []
+  "topics": [],
+  "detail": "Unstop closes at midnight as 21 Jan begins"
  },
  {
   "id": "claude-loop202027",
@@ -708,7 +891,52 @@
   "prizeUsd": 0,
   "team": "3-5",
   "travel": "",
-  "topics": []
+  "topics": [],
+  "detail": "Idea PPT due 25 Jan. Teams of 3-5"
+ },
+ {
+  "id": "claude-makeathon902027",
+  "source": "Web search",
+  "name": "Makeathon 9.0 (2027)",
+  "org": "",
+  "url": "https://makeathon9.mlsctiet.com/",
+  "region": "India",
+  "mode": "offline",
+  "place": "In person; appears to be run by MLSC at Thapar Institute, Patiala",
+  "starts": "2027-01-30",
+  "ends": "2027-01-31",
+  "deadline": "2027-01-05",
+  "approx": true,
+  "paid": false,
+  "prize": "",
+  "prizeInr": 0,
+  "prizeUsd": 0,
+  "team": "",
+  "travel": "",
+  "topics": [],
+  "note": "Not confirmed yet, so check the event page. Entry fee not listed. From the Devfolio listing"
+ },
+ {
+  "id": "claude-microsoftimaginecup2027",
+  "source": "Web search",
+  "name": "Microsoft Imagine Cup 2027",
+  "org": "",
+  "url": "https://imaginecup.microsoft.com/en-us",
+  "region": "Online",
+  "mode": "online",
+  "place": "Online",
+  "starts": "",
+  "ends": "",
+  "deadline": "2027-02-28",
+  "approx": true,
+  "paid": false,
+  "prize": "$250,000",
+  "prizeInr": 0,
+  "prizeUsd": 250000,
+  "team": "",
+  "travel": "",
+  "topics": [],
+  "detail": "For early-stage startups with a software product, 18+; separate student startup category. India eligibility not verified"
  },
  {
   "id": "claude-nebiusaibuilderhackathon",
@@ -735,6 +963,30 @@
   "note": "Not confirmed yet, so check the event page. Entry fee not listed. 12:00 PM PST, 1:30 AM IST on 12 Mar"
  },
  {
+  "id": "claude-nsmaiforsciencehackathon2027",
+  "source": "Web search",
+  "name": "NSM AI for Science Hackathon 2027",
+  "org": "",
+  "url": "https://nsmindia.in/human-resource-development/nsm-ai-for-science-hackathon-2027/",
+  "region": "India",
+  "mode": "hybrid",
+  "place": "Online, then final at C-DAC Pune",
+  "starts": "",
+  "ends": "",
+  "deadline": "2027-01-04",
+  "approx": true,
+  "paid": false,
+  "prize": "₹50,000",
+  "prizeInr": 50000,
+  "prizeUsd": 0,
+  "team": "2-5",
+  "travel": "",
+  "topics": [
+   "AI"
+  ],
+  "note": "Not confirmed yet, so check the event page. Entry fee not listed. 11:59 PM IST or the first 600 submissions, whichever is earlier. Students and research scholars, teams of 2-5"
+ },
+ {
   "id": "claude-openterminalseason12027",
   "source": "Web search",
   "name": "Open Terminal Season 1 (2027)",
@@ -753,7 +1005,30 @@
   "prizeUsd": 0,
   "team": "2-4",
   "travel": "",
-  "topics": []
+  "topics": [],
+  "detail": "Unstop closes at midnight as 1 Feb begins. Working prototype needed; teams of 2-4"
+ },
+ {
+  "id": "claude-pennappsxxvii2027",
+  "source": "Web search",
+  "name": "PennApps XXVII (2027)",
+  "org": "",
+  "url": "https://pennapps.com/",
+  "region": "Abroad",
+  "mode": "offline",
+  "place": "University of Pennsylvania, Philadelphia, USA",
+  "starts": "2027-02-05",
+  "ends": "2027-02-07",
+  "deadline": "2027-01-06",
+  "approx": true,
+  "paid": false,
+  "prize": "",
+  "prizeInr": 0,
+  "prizeUsd": 0,
+  "team": "",
+  "travel": "Some travel assistance for accepted hackers, shown in the application portal; amount not published and not guaranteed",
+  "topics": [],
+  "note": "Not confirmed yet, so check the event page. Regular round. Eligibility from India not verified; allow for US visa time"
  },
  {
   "id": "claude-sozobyhondadigitalinnovationindia",
@@ -774,7 +1049,8 @@
   "prizeUsd": 0,
   "team": "3",
   "travel": "",
-  "topics": []
+  "topics": [],
+  "detail": "Teams of 3; pre-final and final year students"
  },
  {
   "id": "claude-ssojethackathonindia2027",
@@ -795,7 +1071,8 @@
   "prizeUsd": 0,
   "team": "",
   "travel": "",
-  "topics": []
+  "topics": [],
+  "detail": "Submissions due 28 Feb"
  },
  {
   "id": "claude-techacks50",
@@ -838,7 +1115,8 @@
   "prizeUsd": 0,
   "team": "",
   "travel": "",
-  "topics": []
+  "topics": [],
+  "detail": "Unstop closes at 12:00 noon IST"
  },
  {
   "id": "claude-tiforge20hactivate2027",
@@ -859,7 +1137,8 @@
   "prizeUsd": 0,
   "team": "3-5",
   "travel": "",
-  "topics": []
+  "topics": [],
+  "detail": "Unstop closes 7:57 PM IST, but only registrations on titaniumfest.com count; idea PPT due 19 Jan. Teams of 3-5"
  },
  {
   "id": "claude-treehacks2027",

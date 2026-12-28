@@ -37,7 +37,7 @@ export function fromClaude(x) {
   const [starts, ends] = span(x.dates), [prize, prizeInr, prizeUsd] = money(x.prize), fee = clip(x.fee), team = /teams? of (?:exactly |up to )?(\d+)(?:\s?[-–]\s?(\d+))?/i.exec(x.deadlineNote || '');
   return { id: `claude-${key(name).slice(0, 60)}`, source: 'Web search', name, org: '', url: url.href, region: x.region === 'Abroad' && mode === 'online' ? 'Online' : x.region, mode, place: mode === 'online' ? 'Online' : where,
     starts, ends, deadline: x.deadline || '', approx: true, paid: /[₹$]\s?\d/.test(fee), prize, prizeInr, prizeUsd, team: team ? team[1] + (team[2] ? `-${team[2]}` : '') : '', travel: clip(x.travel), topics: topics(name),
-    ...(x.confirmed === true ? {} : { note: clip(`Not confirmed yet, so check the event page.${fee ? '' : ' Entry fee not listed.'} ${x.deadlineNote || ''}`, 260) }) };
+    ...(x.confirmed === true ? (x.deadlineNote ? { detail: clip(x.deadlineNote, 260) } : {}) : { note: clip(`Not confirmed yet, so check the event page.${fee ? '' : ' Entry fee not listed.'} ${x.deadlineNote || ''}`, 260) }) };
 }
 /** Adds only what the app lacks. `direct` names the sites read successfully this run: if one of them no longer lists its own event, it has closed. */
 export function addFound(events, extra, direct = []) {
