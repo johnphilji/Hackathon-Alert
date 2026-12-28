@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['site/**', 'scripts/**', 'config.json', 'curated.json', '.github/workflows/alerts.yml', '!site/data/**']
+    paths: ['site/**', 'scripts/**', 'config.json', 'curated.json', 'found.json', '.github/workflows/alerts.yml', '!site/data/**']
 permissions:
   contents: write
   pages: write

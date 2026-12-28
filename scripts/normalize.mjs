@@ -128,4 +128,4 @@ export function select(events, now = new Date()) {
   return [...out.values()].sort((a, b) => (a.deadline || '9') < (b.deadline || '9') ? -1 : 1);
 }
 
-export const isNotable = (e, c) => !!e.travel || (!e.paid && !e.note && (e.strong || e.prizeInr >= c.minPrizeInr || e.prizeUsd >= c.minPrizeUsd || NOTED.test(`${e.org} ${e.name}`)));
+export const isNotable = (e, c) => !(e.source === 'Web search' && e.note) && (!!e.travel || (!e.paid && !e.note && (e.strong || e.prizeInr >= c.minPrizeInr || e.prizeUsd >= c.minPrizeUsd || NOTED.test(`${e.org} ${e.name}`))));

@@ -57,6 +57,10 @@ npm start
 
 `npm run fetch` prints the alerts it would send. It sends them only when `NOTIFY=1` is set.
 
+## Daily web search
+
+A scheduled Claude task searches the web once a day for hackathons these sites miss, and merges them into `found.json` with `node scripts/add-found.mjs new.json`. The app adds only events it doesn't already have, matched by link and name. Unconfirmed ones are labelled and never trigger a phone alert.
+
 ## Limits
 
 - No list of every hackathon site exists. MLH, ETHGlobal, DoraHacks and TAIKAI refuse automated requests, so the app doesn't read them. Add their events to `curated.json`, or add a source that allows it in `scripts/fetch.mjs`.

@@ -1,6 +1,7 @@
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { fromUnstop, fromDevpost, fromDevfolio, fromHack2skill, fromKnowafest, fromHackClub, select, isNotable, key } from './normalize.mjs';
 
+import { addFound } from './found.mjs';
 import { sendDaily } from './email.mjs';
 
 const root = new URL('../', import.meta.url);
@@ -62,6 +63,7 @@ await Promise.all(Object.entries(sources).map(async ([name, load]) => {
 }));
 if (failed.length === Object.keys(sources).length) { console.error('Every source failed.'); process.exit(1); }
 found.push(...(await read('curated.json', [])).map(e => ({ source: 'Community', mode: 'offline', approx: true, paid: false, prizeInr: 0, prizeUsd: 0, prize: '', team: '', topics: [], starts: '', ends: '', deadline: '', org: '', ...e })));
+found.push(...addFound(found, await read('found.json', []), Object.keys(sources).filter(s => !failed.includes(s))));
 
 const events = select(found).map(e => ({ ...e, notable: isNotable(e, config.notable) }));
 const now = new Date().toISOString(), known = seen || {};
