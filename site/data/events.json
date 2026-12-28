@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-28T06:27:50.443Z",
+ "checked": "2026-12-28T06:46:08.522Z",
  "failed": [
   "Devfolio"
  ],
@@ -78,29 +78,6 @@
    ],
    "inviteOnly": false,
    "notable": false,
-   "firstSeen": "2026-12-26T15:18:18.991Z"
-  },
-  {
-   "id": "unstop-1844897",
-   "source": "Unstop",
-   "name": "Codesummit 3.0 – National Level Coding Competition",
-   "org": "D.Y. Patil Ramrao Adik Institute of Technology (RAIT), Navi Mumbai",
-   "url": "https://unstop.com/hackathons/codesummit-30-national-level-coding-competition-dy-patil-ramrao-adik-institute-of-technology-rait-navi-mumbai-1844897",
-   "region": "India",
-   "mode": "hybrid",
-   "place": "Navi Mumbai, Maharashtra",
-   "starts": "",
-   "ends": "",
-   "deadline": "2026-12-28T06:30:32.000Z",
-   "approx": false,
-   "paid": false,
-   "prizeInr": 50000,
-   "prizeUsd": 0,
-   "prize": "₹50,000",
-   "team": "1",
-   "travel": "",
-   "topics": [],
-   "notable": true,
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
   {
@@ -5326,7 +5303,7 @@
   {
    "id": "unstop-1896967",
    "source": "Unstop",
-   "name": "Invest-Thon 2027 by Zetheta | ₹5,00,000 Worth of Internship Stipends",
+   "name": "Invest-Thon 2027 | Hackathon by Zetheta | ₹5,00,000 Worth of Internship Stipends",
    "org": "Zetheta Algorithms Pvt. Ltd",
    "url": "https://unstop.com/hackathons/invest-thon-2027-by-zetheta-rs500000-worth-of-internship-stipends-zetheta-algorithms-pvt-ltd-1896967",
    "region": "India",
@@ -5347,7 +5324,7 @@
     "Fintech"
    ],
    "notable": true,
-   "firstSeen": "2026-12-28T06:15:02.364Z"
+   "firstSeen": "2026-12-28T06:46:08.522Z"
   },
   {
    "id": "unstop-1889876",
@@ -8033,6 +8010,30 @@
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
   {
+   "id": "claude-hacksaigoninnovationsprint2027",
+   "source": "Web search",
+   "name": "HackSaigon: Innovation Sprint 2027",
+   "org": "",
+   "url": "https://internshala.com/competitions/hacksaigon-innovation-sprint/",
+   "region": "Online",
+   "mode": "online",
+   "place": "Online",
+   "starts": "2027-02-19",
+   "ends": "2027-02-21",
+   "deadline": "2027-02-01",
+   "approx": true,
+   "paid": false,
+   "prize": "",
+   "prizeInr": 0,
+   "prizeUsd": 0,
+   "team": "",
+   "travel": "",
+   "topics": [],
+   "note": "Not confirmed yet, so check the event page. Entry fee not listed. From an Internshala listing seen in search results; India eligibility not verified",
+   "notable": false,
+   "firstSeen": "2026-12-28T06:46:08.522Z"
+  },
+  {
    "id": "devpost-31886",
    "source": "Devpost",
    "name": "Build with AI - PICO Space Program",
@@ -9144,6 +9145,30 @@
    "inviteOnly": false,
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
+  },
+  {
+   "id": "claude-mailambuilds27",
+   "source": "Web search",
+   "name": "Mailam Builds '27",
+   "org": "",
+   "url": "https://internshala.com/competitions/mailam-builds-hackathon/",
+   "region": "India",
+   "mode": "offline",
+   "place": "In person, Tamil Nadu, by HackIndia with Mailam Engineering College",
+   "starts": "2027-03-12",
+   "ends": "2027-03-13",
+   "deadline": "2027-03-05",
+   "approx": true,
+   "paid": false,
+   "prize": "",
+   "prizeInr": 0,
+   "prizeUsd": 0,
+   "team": "",
+   "travel": "",
+   "topics": [],
+   "note": "Not confirmed yet, so check the event page. From an Internshala listing seen in search results",
+   "notable": false,
+   "firstSeen": "2026-12-28T06:46:08.522Z"
   },
   {
    "id": "devpost-32197",
