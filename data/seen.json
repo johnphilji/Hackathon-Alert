@@ -346,7 +346,8 @@
   "reminded": true
  },
  "brandrebrand2026": {
-  "first": "2026-12-26T15:18:18.991Z"
+  "first": "2026-12-26T15:18:18.991Z",
+  "reminded": true
  },
  "craftncodetamilnadu": {
   "first": "2026-12-26T15:18:18.991Z"
@@ -379,7 +380,8 @@
   "first": "2026-12-26T15:18:18.991Z"
  },
  "ingeniumpragyan27hardwarehackathon": {
-  "first": "2026-12-26T15:18:18.991Z"
+  "first": "2026-12-26T15:18:18.991Z",
+  "reminded": true
  },
  "rabinjathonprime1": {
   "first": "2026-12-26T15:18:18.991Z"
@@ -1431,5 +1433,38 @@
  },
  "buildwithaihackahton": {
   "first": "2026-12-29T14:59:04.410Z"
+ },
+ "beyondtomorrowsummit": {
+  "first": "2026-12-29T21:50:28.787Z"
+ },
+ "skillinfopenchallenge2027": {
+  "first": "2026-12-29T21:50:28.787Z"
+ },
+ "claudebuildchallenge2026": {
+  "first": "2026-12-29T21:50:28.787Z"
+ },
+ "technovation2027bughuntcodeauditor": {
+  "first": "2026-12-29T21:50:28.787Z"
+ },
+ "grandhackathontechnovation2027": {
+  "first": "2026-12-29T21:50:28.787Z"
+ },
+ "hacksync202724hourhackathon": {
+  "first": "2026-12-29T21:50:28.787Z"
+ },
+ "aronex1024hoursnationallevelhackathon": {
+  "first": "2026-12-29T21:50:28.787Z"
+ },
+ "cybersecurityinnovationchallenge20": {
+  "first": "2026-12-29T21:50:28.787Z"
+ },
+ "codeft70": {
+  "first": "2026-12-29T21:50:28.787Z"
+ },
+ "dataverse20": {
+  "first": "2026-12-29T21:50:28.787Z"
+ },
+ "hackersinside": {
+  "first": "2026-12-29T21:50:28.787Z"
  }
 }
