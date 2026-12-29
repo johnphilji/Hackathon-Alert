@@ -268,52 +268,67 @@
   "first": "2026-12-26T15:18:18.991Z"
  },
  "goabuildathon27": {
-  "first": "2026-12-26T15:18:18.991Z"
+  "first": "2026-12-26T15:18:18.991Z",
+  "reminded": true
  },
  "roboracetechkritiiitkanpur": {
-  "first": "2026-12-26T15:18:18.991Z"
+  "first": "2026-12-26T15:18:18.991Z",
+  "reminded": true
  },
  "dronesoccertechkritiiitkanpur": {
-  "first": "2026-12-26T15:18:18.991Z"
+  "first": "2026-12-26T15:18:18.991Z",
+  "reminded": true
  },
  "competitiveprogramming": {
   "first": "2026-12-26T15:18:18.991Z"
  },
  "pitchpremiertechkritiiitkanpur": {
-  "first": "2026-12-26T15:18:18.991Z"
+  "first": "2026-12-26T15:18:18.991Z",
+  "reminded": true
  },
  "beatthemarkettechkritiiitkanpur": {
-  "first": "2026-12-26T15:18:18.991Z"
+  "first": "2026-12-26T15:18:18.991Z",
+  "reminded": true
  },
  "multirotortechkritiiitkanpur": {
-  "first": "2026-12-26T15:18:18.991Z"
+  "first": "2026-12-26T15:18:18.991Z",
+  "reminded": true
  },
  "speedquanttechkritiiitkanpur": {
-  "first": "2026-12-26T15:18:18.991Z"
+  "first": "2026-12-26T15:18:18.991Z",
+  "reminded": true
  },
  "hovermaniatechkritiiitkanpur": {
-  "first": "2026-12-26T15:18:18.991Z"
+  "first": "2026-12-26T15:18:18.991Z",
+  "reminded": true
  },
  "capturetheflagtechkritiiitkanpur": {
-  "first": "2026-12-26T15:18:18.991Z"
+  "first": "2026-12-26T15:18:18.991Z",
+  "reminded": true
  },
  "codencompetetechkritiiitkanpur": {
-  "first": "2026-12-26T15:18:18.991Z"
+  "first": "2026-12-26T15:18:18.991Z",
+  "reminded": true
  },
  "skysparksboeingnationalaeromodellingcompetitiontechkritiiitkanpur": {
-  "first": "2026-12-26T15:18:18.991Z"
+  "first": "2026-12-26T15:18:18.991Z",
+  "reminded": true
  },
  "techkritigrandprixtechkritiiitkanpur": {
-  "first": "2026-12-26T15:18:18.991Z"
+  "first": "2026-12-26T15:18:18.991Z",
+  "reminded": true
  },
  "iarctechkritiiitkanpur": {
-  "first": "2026-12-26T15:18:18.991Z"
+  "first": "2026-12-26T15:18:18.991Z",
+  "reminded": true
  },
  "manoeuvretechkritiiitkanpur": {
-  "first": "2026-12-26T15:18:18.991Z"
+  "first": "2026-12-26T15:18:18.991Z",
+  "reminded": true
  },
  "robowarstechkritiiitkanpur": {
-  "first": "2026-12-26T15:18:18.991Z"
+  "first": "2026-12-26T15:18:18.991Z",
+  "reminded": true
  },
  "hacknova2720": {
   "first": "2026-12-26T15:18:18.991Z"
@@ -1174,7 +1189,8 @@
   "first": "2026-12-26T15:18:18.991Z"
  },
  "buildwithaipromptwars": {
-  "first": "2026-12-26T16:29:36.236Z"
+  "first": "2026-12-26T16:29:36.236Z",
+  "reminded": true
  },
  "iryspresentsprovebuild": {
   "first": "2026-12-26T16:29:36.236Z"
@@ -1373,5 +1389,41 @@
  },
  "hackindiachennaioverdrive2027": {
   "first": "2026-12-29T05:20:16.534Z"
+ },
+ "codeclubonlineassessmentsyandty": {
+  "first": "2026-12-29T12:57:27.096Z"
+ },
+ "ebhigna2k27bug2gold": {
+  "first": "2026-12-29T12:57:27.096Z"
+ },
+ "prompttoprototypehackathon": {
+  "first": "2026-12-29T12:57:27.096Z"
+ },
+ "hacktech2027caltech": {
+  "first": "2026-12-29T12:57:27.096Z"
+ },
+ "sudocode": {
+  "first": "2026-12-29T12:57:27.096Z"
+ },
+ "marketingstrategyideathon2027hackathonbyzetheta30lakhsworthofinternshipstipends": {
+  "first": "2026-12-29T12:57:27.096Z"
+ },
+ "finideathon2027hackathonbyzetheta30lakhsworthofinternshipstipends": {
+  "first": "2026-12-29T12:57:27.096Z"
+ },
+ "healthtech2027hackathonbyzetheta30lakhsworthofinternshipstipends": {
+  "first": "2026-12-29T12:57:27.096Z"
+ },
+ "bankathon2027hackathonbyzetheta30lakhsworthofinternshipstipends": {
+  "first": "2026-12-29T12:57:27.096Z"
+ },
+ "investthon2027hackathonbyzetheta3000000worthofinternshipstipends": {
+  "first": "2026-12-29T12:57:27.096Z"
+ },
+ "devwars": {
+  "first": "2026-12-29T12:57:27.096Z"
+ },
+ "duhacks602027": {
+  "first": "2026-12-29T12:57:27.096Z"
  }
 }
