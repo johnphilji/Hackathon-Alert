@@ -334,13 +334,16 @@
   "first": "2026-12-26T15:18:18.991Z"
  },
  "strategysprinttechkritiiitkanpur": {
-  "first": "2026-12-26T15:18:18.991Z"
+  "first": "2026-12-26T15:18:18.991Z",
+  "reminded": true
  },
  "productchallengetechkritiiitkanpur": {
-  "first": "2026-12-26T15:18:18.991Z"
+  "first": "2026-12-26T15:18:18.991Z",
+  "reminded": true
  },
  "tradequesttechkritiiitkanpur": {
-  "first": "2026-12-26T15:18:18.991Z"
+  "first": "2026-12-26T15:18:18.991Z",
+  "reminded": true
  },
  "brandrebrand2026": {
   "first": "2026-12-26T15:18:18.991Z"
@@ -1425,5 +1428,8 @@
  },
  "duhacks602027": {
   "first": "2026-12-29T12:57:27.096Z"
+ },
+ "buildwithaihackahton": {
+  "first": "2026-12-29T14:59:04.410Z"
  }
 }
