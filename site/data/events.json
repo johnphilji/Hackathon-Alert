@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-28T19:59:56.904Z",
+ "checked": "2026-12-29T03:42:08.395Z",
  "failed": [
   "Devfolio"
  ],
@@ -26,32 +26,6 @@
    "team": "",
    "travel": "",
    "topics": [],
-   "inviteOnly": false,
-   "notable": false,
-   "firstSeen": "2026-12-26T15:18:18.991Z"
-  },
-  {
-   "id": "devpost-32282",
-   "source": "Devpost",
-   "name": "UrbanForge: Engineering Tomorrow's Cities",
-   "org": "GlobalInnovationLeague",
-   "url": "https://urbanforge.devpost.com/",
-   "region": "Online",
-   "mode": "online",
-   "place": "Online",
-   "starts": "2026-12-01",
-   "ends": "2026-12-28",
-   "deadline": "2026-12-28T00:00:00.000Z",
-   "approx": true,
-   "paid": false,
-   "prizeInr": 0,
-   "prizeUsd": 0,
-   "prize": "",
-   "team": "",
-   "travel": "",
-   "topics": [
-    "AI"
-   ],
    "inviteOnly": false,
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
@@ -202,32 +176,6 @@
    "travel": "",
    "topics": [],
    "notable": false,
-   "firstSeen": "2026-12-26T15:18:18.991Z"
-  },
-  {
-   "id": "unstop-1837448",
-   "source": "Unstop",
-   "name": "Build Setu 2026: National Prototype & AI Hackathon",
-   "org": "Gyan Setu",
-   "url": "https://unstop.com/hackathons/build-setu-2026-national-prototype-ai-hackathon-gyan-setu-1837448",
-   "region": "India",
-   "mode": "online",
-   "place": "Online",
-   "starts": "",
-   "ends": "",
-   "deadline": "2026-12-29T16:30:00.000Z",
-   "approx": false,
-   "paid": false,
-   "prizeInr": 559800,
-   "prizeUsd": 0,
-   "prize": "₹5,59,800",
-   "team": "1-4",
-   "travel": "",
-   "topics": [
-    "AI",
-    "Web"
-   ],
-   "notable": true,
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
   {
@@ -469,6 +417,32 @@
    "travel": "",
    "topics": [],
    "notable": false,
+   "firstSeen": "2026-12-26T15:18:18.991Z"
+  },
+  {
+   "id": "unstop-1837448",
+   "source": "Unstop",
+   "name": "Build Setu 2026: National Prototype & AI Hackathon",
+   "org": "Gyan Setu",
+   "url": "https://unstop.com/hackathons/build-setu-2026-national-prototype-ai-hackathon-gyan-setu-1837448",
+   "region": "India",
+   "mode": "online",
+   "place": "Online",
+   "starts": "",
+   "ends": "",
+   "deadline": "2026-12-30T14:30:00.000Z",
+   "approx": false,
+   "paid": false,
+   "prizeInr": 559800,
+   "prizeUsd": 0,
+   "prize": "₹5,59,800",
+   "team": "1-4",
+   "travel": "",
+   "topics": [
+    "AI",
+    "Web"
+   ],
+   "notable": true,
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
   {
@@ -1766,6 +1740,7 @@
    "team": "2-4",
    "travel": "",
    "topics": [
+    "AI",
     "Health"
    ],
    "notable": false,
@@ -5126,32 +5101,6 @@
    "firstSeen": "2026-12-28T19:59:56.904Z"
   },
   {
-   "id": "unstop-1897001",
-   "source": "Unstop",
-   "name": "Bank-a-Thon 2027 | Hackathon by Zetheta | ₹5 Lakhs Worth of Internship Stipends",
-   "org": "Zetheta Algorithms Pvt. Ltd",
-   "url": "https://unstop.com/hackathons/bank-a-thon-2027-hackathon-by-zetheta-rs5-lakhs-worth-of-internship-stipends-zetheta-algorithms-pvt-ltd-1897001",
-   "region": "India",
-   "mode": "online",
-   "place": "Online",
-   "starts": "",
-   "ends": "",
-   "deadline": "2027-01-13T18:29:00.000Z",
-   "approx": false,
-   "paid": false,
-   "prizeInr": 500000,
-   "prizeUsd": 0,
-   "prize": "₹5,00,000",
-   "team": "1-3",
-   "travel": "",
-   "topics": [
-    "AI",
-    "Fintech"
-   ],
-   "notable": true,
-   "firstSeen": "2026-12-28T19:59:56.904Z"
-  },
-  {
    "id": "unstop-1896967",
    "source": "Unstop",
    "name": "Invest-Thon 2027 | Hackathon by Zetheta | ₹5,00,000 Worth of Internship Stipends",
@@ -5248,6 +5197,32 @@
    "topics": [
     "AI",
     "Health"
+   ],
+   "notable": true,
+   "firstSeen": "2026-12-28T19:59:56.904Z"
+  },
+  {
+   "id": "unstop-1897001",
+   "source": "Unstop",
+   "name": "Bank-a-Thon 2027 | Hackathon by Zetheta | ₹5 Lakhs Worth of Internship Stipends",
+   "org": "Zetheta Algorithms Pvt. Ltd",
+   "url": "https://unstop.com/hackathons/bank-a-thon-2027-hackathon-by-zetheta-rs5-lakhs-worth-of-internship-stipends-zetheta-algorithms-pvt-ltd-1897001",
+   "region": "India",
+   "mode": "online",
+   "place": "Online",
+   "starts": "",
+   "ends": "",
+   "deadline": "2027-01-13T18:29:00.000Z",
+   "approx": false,
+   "paid": false,
+   "prizeInr": 500000,
+   "prizeUsd": 0,
+   "prize": "₹5,00,000",
+   "team": "1-3",
+   "travel": "",
+   "topics": [
+    "AI",
+    "Fintech"
    ],
    "notable": true,
    "firstSeen": "2026-12-28T19:59:56.904Z"
