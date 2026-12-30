@@ -1198,7 +1198,8 @@
   "reminded": true
  },
  "iryspresentsprovebuild": {
-  "first": "2026-12-26T16:29:36.236Z"
+  "first": "2026-12-26T16:29:36.236Z",
+  "reminded": true
  },
  "nest30": {
   "first": "2026-12-26T16:29:36.236Z"
@@ -1490,5 +1491,11 @@
  },
  "aivibecodinghackathon2027endangereddevelopersfoundation": {
   "first": "2026-12-30T05:20:30.369Z"
+ },
+ "xgenai": {
+  "first": "2026-12-30T16:59:21.984Z"
+ },
+ "androforge27": {
+  "first": "2026-12-30T16:59:21.984Z"
  }
 }
