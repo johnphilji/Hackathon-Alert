@@ -448,13 +448,15 @@
   "first": "2026-12-26T15:18:18.991Z"
  },
  "ysecarena2027internationalctf105000cashprizepool": {
-  "first": "2026-12-26T15:18:18.991Z"
+  "first": "2026-12-26T15:18:18.991Z",
+  "reminded": true
  },
  "caddathon": {
   "first": "2026-12-26T15:18:18.991Z"
  },
  "codeclash": {
-  "first": "2026-12-26T15:18:18.991Z"
+  "first": "2026-12-26T15:18:18.991Z",
+  "reminded": true
  },
  "acmcodenite2027": {
   "first": "2026-12-26T15:18:18.991Z"
@@ -469,7 +471,8 @@
   "first": "2026-12-26T15:18:18.991Z"
  },
  "codathon1globalcodingcontest": {
-  "first": "2026-12-26T15:18:18.991Z"
+  "first": "2026-12-26T15:18:18.991Z",
+  "reminded": true
  },
  "ventureforgewinterbreakstartupchallenge": {
   "first": "2026-12-26T15:18:18.991Z"
@@ -1260,7 +1263,8 @@
   "first": "2026-12-27T10:14:25.115Z"
  },
  "electroverse": {
-  "first": "2026-12-27T18:03:40.442Z"
+  "first": "2026-12-27T18:03:40.442Z",
+  "reminded": true
  },
  "asiahackathon": {
   "first": "2026-12-27T18:03:40.442Z"
@@ -1558,5 +1562,59 @@
  },
  "developerweek2027hackathon": {
   "first": "2026-12-31T14:39:16.273Z"
+ },
+ "cloudfesthackathon2027": {
+  "first": "2027-01-01T05:23:27.975Z"
+ },
+ "devquest2027cmruniversity": {
+  "first": "2027-01-01T05:23:27.975Z"
+ },
+ "masoulen27murdermysteryhackathon": {
+  "first": "2027-01-01T05:23:27.975Z"
+ },
+ "nysewiredphysicalaihackathon2027": {
+  "first": "2027-01-01T05:23:27.975Z"
+ },
+ "bluetechhackathon2027kufos": {
+  "first": "2027-01-01T05:23:27.975Z"
+ },
+ "redbrickhacksiv2027": {
+  "first": "2027-01-01T05:23:27.975Z"
+ },
+ "hackjnu502027": {
+  "first": "2027-01-01T05:23:27.975Z"
+ },
+ "buildforviksitbharat": {
+  "first": "2027-01-01T05:23:27.975Z"
+ },
+ "nationallevelsinhgadhackathon2k27": {
+  "first": "2027-01-01T05:23:27.975Z"
+ },
+ "astrathon2027": {
+  "first": "2027-01-01T05:23:27.975Z"
+ },
+ "dayzero2027": {
+  "first": "2027-01-01T05:23:27.975Z"
+ },
+ "quillctfjanuary2027": {
+  "first": "2027-01-01T05:23:27.975Z"
+ },
+ "adaptbuildx": {
+  "first": "2027-01-01T05:23:27.975Z"
+ },
+ "astravav2": {
+  "first": "2027-01-01T05:23:27.975Z"
+ },
+ "navonmesh27": {
+  "first": "2027-01-01T05:23:27.975Z"
+ },
+ "leekuanyewglobalbusinessplancompetition202713th": {
+  "first": "2027-01-01T05:23:27.975Z"
+ },
+ "72hourresearchhackathon2027": {
+  "first": "2027-01-01T05:23:27.975Z"
+ },
+ "incursion2027ditpimpri": {
+  "first": "2027-01-01T05:23:27.975Z"
  }
 }
