@@ -478,7 +478,8 @@
   "first": "2026-12-26T15:18:18.991Z"
  },
  "winterdatasciencehackathon": {
-  "first": "2026-12-26T15:18:18.991Z"
+  "first": "2026-12-26T15:18:18.991Z",
+  "reminded": true
  },
  "noczerolearnbuildfix": {
   "first": "2026-12-26T15:18:18.991Z"
@@ -1616,5 +1617,11 @@
  },
  "incursion2027ditpimpri": {
   "first": "2027-01-01T05:23:27.975Z"
+ },
+ "mockagentaihackathon2027buildtestinnovateaiagents": {
+  "first": "2027-01-01T06:50:24.740Z"
+ },
+ "innovatensut27": {
+  "first": "2027-01-01T06:50:24.740Z"
  }
 }

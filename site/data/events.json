@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01T05:23:27.975Z",
+ "checked": "2027-01-01T06:50:24.740Z",
  "failed": [
   "Devpost",
   "Devfolio"
@@ -56,6 +56,30 @@
    "note": "Not confirmed yet, so check the event page. Team registration and short proposal due; shortlist in early January. Teams of 1-5",
    "notable": false,
    "firstSeen": "2026-12-28T06:26:49.877Z"
+  },
+  {
+   "id": "claude-techacks50",
+   "source": "Web search",
+   "name": "Techacks 5.0",
+   "org": "",
+   "url": "https://techacks05.devfolio.co/",
+   "region": "India",
+   "mode": "offline",
+   "place": "Rajpura, Punjab (MLH event)",
+   "starts": "2027-01-15",
+   "ends": "2027-01-16",
+   "deadline": "2026-12-31",
+   "approx": true,
+   "paid": false,
+   "prize": "",
+   "prizeInr": 0,
+   "prizeUsd": 0,
+   "team": "",
+   "travel": "",
+   "topics": [],
+   "note": "Not confirmed yet, so check the event page. Entry fee not listed. From the Devfolio listing",
+   "notable": false,
+   "firstSeen": "2026-12-26T15:18:18.991Z"
   },
   {
    "id": "claude-techfiesta27pict",
@@ -233,32 +257,6 @@
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
   {
-   "id": "unstop-1888478",
-   "source": "Unstop",
-   "name": "CHEM-HACK ’27",
-   "org": "Rajalakshmi Engineering College (REC), Chennai",
-   "url": "https://unstop.com/hackathons/chem-hack-27-hactivate-2027-rajalakshmi-engineering-college-rec-chennai-1888478",
-   "region": "India",
-   "mode": "offline",
-   "place": "Chennai, Tamil Nadu",
-   "starts": "",
-   "ends": "",
-   "deadline": "2027-01-01T06:42:55.000Z",
-   "approx": false,
-   "paid": false,
-   "prizeInr": 0,
-   "prizeUsd": 0,
-   "prize": "",
-   "team": "2-5",
-   "travel": "",
-   "topics": [
-    "Hardware",
-    "Climate"
-   ],
-   "notable": false,
-   "firstSeen": "2026-12-26T15:18:18.991Z"
-  },
-  {
    "org": "",
    "place": "",
    "starts": "",
@@ -306,6 +304,29 @@
     "Health",
     "Climate"
    ],
+   "notable": false,
+   "firstSeen": "2026-12-26T15:18:18.991Z"
+  },
+  {
+   "id": "unstop-1843198",
+   "source": "Unstop",
+   "name": "Scetathon 2.0",
+   "org": "Sarvajanik College of Engineering and Technology (SCET), Surat",
+   "url": "https://unstop.com/hackathons/scetathon-20-sarvajanik-college-of-engineering-and-technology-scet-surat-1843198",
+   "region": "India",
+   "mode": "hybrid",
+   "place": "Surat, Gujarat",
+   "starts": "",
+   "ends": "",
+   "deadline": "2027-01-01T07:30:17.000Z",
+   "approx": false,
+   "paid": false,
+   "prizeInr": 30000,
+   "prizeUsd": 0,
+   "prize": "₹30,000",
+   "team": "3-5",
+   "travel": "",
+   "topics": [],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
@@ -2949,6 +2970,32 @@
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
   {
+   "id": "unstop-1880095",
+   "source": "Unstop",
+   "name": "Neural Vault: The Black-Box ML Challenge | Neural Nexus'27",
+   "org": "D.Y. Patil Ramrao Adik Institute of Technology (RAIT), Navi Mumbai",
+   "url": "https://unstop.com/hackathons/neural-vault-the-black-box-ml-challenge-neural-nexus27-neural-nexus27-the-ai-bootcamp-dy-patil-ramrao-adik-in-1880095",
+   "region": "India",
+   "mode": "hybrid",
+   "place": "Navi Mumbai, Maharashtra",
+   "starts": "",
+   "ends": "",
+   "deadline": "2027-01-08T06:24:53.000Z",
+   "approx": false,
+   "paid": false,
+   "prizeInr": 15000,
+   "prizeUsd": 0,
+   "prize": "₹15,000",
+   "team": "1-2",
+   "travel": "",
+   "topics": [
+    "AI",
+    "Data"
+   ],
+   "notable": false,
+   "firstSeen": "2026-12-26T15:18:18.991Z"
+  },
+  {
    "id": "unstop-1849847",
    "source": "Unstop",
    "name": "ChaiAndCode Hackathon",
@@ -4303,6 +4350,32 @@
    "firstSeen": "2026-12-28T19:59:56.904Z"
   },
   {
+   "id": "unstop-1908207",
+   "source": "Unstop",
+   "name": "MockAgent AI Hackathon 2027 – Build, Test & Innovate AI Agents",
+   "org": "Mockagent",
+   "url": "https://unstop.com/hackathons/mockagent-ai-hackathon-2027-build-test-innovate-ai-agents-mockagent-ai-innovation-challenge-2027-mockagent-1908207",
+   "region": "India",
+   "mode": "online",
+   "place": "Online",
+   "starts": "",
+   "ends": "",
+   "deadline": "2027-01-13T18:29:00.000Z",
+   "approx": false,
+   "paid": false,
+   "prizeInr": 0,
+   "prizeUsd": 0,
+   "prize": "",
+   "team": "1",
+   "travel": "",
+   "topics": [
+    "AI",
+    "Agents"
+   ],
+   "notable": false,
+   "firstSeen": "2027-01-01T06:50:24.740Z"
+  },
+  {
    "id": "unstop-1883760",
    "source": "Unstop",
    "name": "The Flutter Protocol",
@@ -5304,6 +5377,29 @@
    ],
    "notable": false,
    "firstSeen": "2026-12-26T15:18:18.991Z"
+  },
+  {
+   "id": "unstop-1903124",
+   "source": "Unstop",
+   "name": "InnovateNSUT'27",
+   "org": "Netaji Subhas University of Technology (NSUT), Delhi",
+   "url": "https://unstop.com/hackathons/innovatensut27-avinya27-netaji-subhas-university-of-technology-nsut-delhi-1903124",
+   "region": "India",
+   "mode": "offline",
+   "place": "New Delhi, Delhi",
+   "starts": "",
+   "ends": "",
+   "deadline": "2027-01-15T18:29:29.000Z",
+   "approx": false,
+   "paid": false,
+   "prizeInr": 200000,
+   "prizeUsd": 0,
+   "prize": "₹2,00,000",
+   "team": "1-4",
+   "travel": "",
+   "topics": [],
+   "notable": true,
+   "firstSeen": "2027-01-01T06:50:24.740Z"
   },
   {
    "id": "claude-redbrickhacksiv2027",
