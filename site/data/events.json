@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-02T05:20:58.160Z",
+ "checked": "2027-01-02T06:06:51.079Z",
  "failed": [
   "Devpost",
   "Devfolio"
@@ -6736,7 +6736,7 @@
   {
    "id": "unstop-1906321",
    "source": "Unstop",
-   "name": "Navonmesh 2027",
+   "name": "Navonmesh 2027 National Level 24 Hours Hackathon",
    "org": "MES Institute of Management & Career Courses (IMCC), Pune",
    "url": "https://unstop.com/hackathons/navonmesh-27-mes-institute-of-management-career-courses-imcc-pune-1906321",
    "region": "India",
@@ -6754,7 +6754,7 @@
    "travel": "",
    "topics": [],
    "notable": true,
-   "firstSeen": "2027-01-01T23:35:09.955Z"
+   "firstSeen": "2027-01-02T06:06:51.079Z"
   },
   {
    "id": "claude-astrathon2027",
