@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-02T06:06:51.079Z",
+ "checked": "2027-01-02T13:40:15.873Z",
  "failed": [
   "Devpost",
   "Devfolio"
@@ -32,6 +32,30 @@
    "firstSeen": "2026-12-29T05:20:16.534Z"
   },
   {
+   "id": "claude-innerve11",
+   "source": "Web search",
+   "name": "INNERVE 11",
+   "org": "",
+   "url": "https://innerve-11.devfolio.co/",
+   "region": "India",
+   "mode": "offline",
+   "place": "Army Institute of Technology, Pune",
+   "starts": "2027-01-29",
+   "ends": "2027-01-30",
+   "deadline": "2027-01-02",
+   "approx": true,
+   "paid": false,
+   "prize": "₹12,00,000",
+   "prizeInr": 1200000,
+   "prizeUsd": 0,
+   "team": "2-4",
+   "travel": "",
+   "topics": [],
+   "detail": "Extended on Devfolio to 11:59 PM IST on 2 Jan; Unstop registration has closed. Undergraduates only, teams of 2-4",
+   "notable": true,
+   "firstSeen": "2026-12-26T15:18:18.991Z"
+  },
+  {
    "id": "devpost-31108",
    "source": "Devpost",
    "name": "InnovArt 2027: Art and Technology Hack Day",
@@ -53,54 +77,6 @@
    "topics": [],
    "inviteOnly": false,
    "notable": false,
-   "firstSeen": "2026-12-26T15:18:18.991Z"
-  },
-  {
-   "id": "unstop-1883713",
-   "source": "Unstop",
-   "name": "DataQuest 2027",
-   "org": "Indian Institute of Technology (IIT), Kharagpur",
-   "url": "https://unstop.com/hackathons/dataquest-2027-iit-kharagpur-1883713",
-   "region": "India",
-   "mode": "online",
-   "place": "Online",
-   "starts": "",
-   "ends": "",
-   "deadline": "2027-01-02T06:29:00.000Z",
-   "approx": false,
-   "paid": false,
-   "prizeInr": 0,
-   "prizeUsd": 0,
-   "prize": "",
-   "team": "1-3",
-   "travel": "",
-   "topics": [
-    "AI"
-   ],
-   "notable": true,
-   "firstSeen": "2026-12-26T15:18:18.991Z"
-  },
-  {
-   "id": "unstop-1879265",
-   "source": "Unstop",
-   "name": "INNERVE 11",
-   "org": "Army Institute of Technology (AIT), Pune",
-   "url": "https://unstop.com/hackathons/innerve-11-army-institute-of-technology-ait-pune-1879265",
-   "region": "India",
-   "mode": "hybrid",
-   "place": "Pune, Maharashtra",
-   "starts": "",
-   "ends": "",
-   "deadline": "2027-01-02T12:59:00.000Z",
-   "approx": false,
-   "paid": false,
-   "prizeInr": 290000,
-   "prizeUsd": 0,
-   "prize": "₹2,90,000",
-   "team": "2-4",
-   "travel": "",
-   "topics": [],
-   "notable": true,
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
   {
@@ -2568,6 +2544,33 @@
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
   {
+   "id": "unstop-1889657",
+   "source": "Unstop",
+   "name": "Wellness Vault – National Health-Tech Hackathon | ₹1.5 Lakh Prize Pool + 18-Month Incubation Opportunity",
+   "org": "VNIT Ventures Vault Foundation (V3F)",
+   "url": "https://unstop.com/hackathons/wellness-vault-national-health-tech-hackathon-rs15-lakh-prize-pool-18-month-incubation-opportunity-vnit-ventu-1889657",
+   "region": "India",
+   "mode": "offline",
+   "place": "Nagpur, Maharashtra",
+   "starts": "",
+   "ends": "",
+   "deadline": "2027-01-08T18:29:00.000Z",
+   "approx": false,
+   "paid": false,
+   "prizeInr": 0,
+   "prizeUsd": 0,
+   "prize": "",
+   "team": "1-5",
+   "travel": "",
+   "topics": [
+    "AI",
+    "Health",
+    "Climate"
+   ],
+   "notable": false,
+   "firstSeen": "2026-12-26T15:18:18.991Z"
+  },
+  {
    "id": "unstop-1759192",
    "source": "Unstop",
    "name": "BeachHack Season 8",
@@ -2659,6 +2662,31 @@
    "note": "Not confirmed yet, so check the event page. 11:59 PM PT, 1:29 PM IST on 10 Jan, per search results. Undergraduates; graduate students only from Caltech. India eligibility not verified; US visa time is very tight",
    "notable": false,
    "firstSeen": "2026-12-29T12:57:27.096Z"
+  },
+  {
+   "id": "unstop-1910706",
+   "source": "Unstop",
+   "name": "PROMPT TO PRODUCT 2K27 – AI-Assisted Software Development Challenge",
+   "org": "Jadavpur University (JU), Kolkata",
+   "url": "https://unstop.com/hackathons/prompt-to-product-2k27-ai-assisted-software-development-challenge-jadavpur-university-kolkata-1910706",
+   "region": "India",
+   "mode": "online",
+   "place": "Online",
+   "starts": "",
+   "ends": "",
+   "deadline": "2027-01-09T18:29:00.000Z",
+   "approx": false,
+   "paid": false,
+   "prizeInr": 1000,
+   "prizeUsd": 0,
+   "prize": "₹1,000",
+   "team": "1-3",
+   "travel": "",
+   "topics": [
+    "AI"
+   ],
+   "notable": false,
+   "firstSeen": "2027-01-02T13:40:15.873Z"
   },
   {
    "id": "unstop-1907549",
@@ -3626,31 +3654,6 @@
    "firstSeen": "2027-01-01T17:22:45.542Z"
   },
   {
-   "id": "unstop-1881869",
-   "source": "Unstop",
-   "name": "DevHack 8.0",
-   "org": "IIT Dharwad",
-   "url": "https://unstop.com/hackathons/devhack-80-parsec-70-iit-dharwad-1881869",
-   "region": "India",
-   "mode": "hybrid",
-   "place": "Dharwad, Karnataka",
-   "starts": "",
-   "ends": "",
-   "deadline": "2027-01-11T18:29:00.000Z",
-   "approx": false,
-   "paid": false,
-   "prizeInr": 0,
-   "prizeUsd": 0,
-   "prize": "",
-   "team": "3-5",
-   "travel": "",
-   "topics": [
-    "AI"
-   ],
-   "notable": true,
-   "firstSeen": "2026-12-27T10:14:25.115Z"
-  },
-  {
    "id": "unstop-1896177",
    "source": "Unstop",
    "name": "Ideathon",
@@ -3698,6 +3701,31 @@
    ],
    "notable": true,
    "firstSeen": "2026-12-27T18:03:40.442Z"
+  },
+  {
+   "id": "unstop-1881869",
+   "source": "Unstop",
+   "name": "DevHack 8.0",
+   "org": "IIT Dharwad",
+   "url": "https://unstop.com/hackathons/devhack-80-parsec-70-iit-dharwad-1881869",
+   "region": "India",
+   "mode": "hybrid",
+   "place": "Dharwad, Karnataka",
+   "starts": "",
+   "ends": "",
+   "deadline": "2027-01-11T18:29:00.000Z",
+   "approx": false,
+   "paid": false,
+   "prizeInr": 0,
+   "prizeUsd": 0,
+   "prize": "",
+   "team": "2-5",
+   "travel": "",
+   "topics": [
+    "AI"
+   ],
+   "notable": true,
+   "firstSeen": "2026-12-27T10:14:25.115Z"
   },
   {
    "id": "unstop-1877443",
@@ -3876,29 +3904,6 @@
    "firstSeen": "2027-01-01T17:22:45.542Z"
   },
   {
-   "id": "unstop-1909294",
-   "source": "Unstop",
-   "name": "HACK 60 | VEKTO ’27 × OSEN Tech Fest",
-   "org": "Government Polytechnic College Attingal",
-   "url": "https://unstop.com/hackathons/hack-60-vekto-27-osen-tech-fest-vekto-27-osen-kerala-state-level-tech-fest-government-polytechnic-college-att-1909294",
-   "region": "India",
-   "mode": "offline",
-   "place": "Thiruvananthapuram, Kerala",
-   "starts": "",
-   "ends": "",
-   "deadline": "2027-01-12T18:29:00.000Z",
-   "approx": false,
-   "paid": false,
-   "prizeInr": 350000,
-   "prizeUsd": 0,
-   "prize": "₹3,50,000",
-   "team": "1-3",
-   "travel": "",
-   "topics": [],
-   "notable": true,
-   "firstSeen": "2027-01-01T17:22:45.542Z"
-  },
-  {
    "id": "unstop-1909296",
    "source": "Unstop",
    "name": "BLIND 30 | VEKTO ’27 × OSEN Tech Fest",
@@ -3970,6 +3975,29 @@
    ],
    "notable": false,
    "firstSeen": "2026-12-31T05:20:21.933Z"
+  },
+  {
+   "id": "unstop-1909294",
+   "source": "Unstop",
+   "name": "HACK 60 | VEKTO ’27 × OSEN Tech Fest",
+   "org": "Government Polytechnic College Attingal",
+   "url": "https://unstop.com/hackathons/hack-60-vekto-27-osen-tech-fest-vekto-27-osen-kerala-state-level-tech-fest-government-polytechnic-college-att-1909294",
+   "region": "India",
+   "mode": "offline",
+   "place": "Thiruvananthapuram, Kerala",
+   "starts": "",
+   "ends": "",
+   "deadline": "2027-01-12T18:29:00.000Z",
+   "approx": false,
+   "paid": false,
+   "prizeInr": 350000,
+   "prizeUsd": 0,
+   "prize": "₹3,50,000",
+   "team": "1-3",
+   "travel": "",
+   "topics": [],
+   "notable": true,
+   "firstSeen": "2027-01-01T17:22:45.542Z"
   },
   {
    "id": "unstop-1877961",
@@ -4068,6 +4096,32 @@
    ],
    "notable": false,
    "firstSeen": "2026-12-28T19:59:56.904Z"
+  },
+  {
+   "id": "unstop-1911304",
+   "source": "Unstop",
+   "name": "BIRTS INNOVATE 2027",
+   "org": "Bansal Institute of Research, Technology & Science",
+   "url": "https://unstop.com/hackathons/birts-innovate-2027-bansal-institute-of-research-technology-science-1911304",
+   "region": "India",
+   "mode": "online",
+   "place": "Online",
+   "starts": "",
+   "ends": "",
+   "deadline": "2027-01-13T18:29:00.000Z",
+   "approx": false,
+   "paid": false,
+   "prizeInr": 0,
+   "prizeUsd": 0,
+   "prize": "",
+   "team": "1",
+   "travel": "",
+   "topics": [
+    "AI",
+    "Health"
+   ],
+   "notable": false,
+   "firstSeen": "2027-01-02T13:40:15.873Z"
   },
   {
    "id": "unstop-1908207",
@@ -4575,7 +4629,7 @@
   {
    "id": "unstop-1747444",
    "source": "Unstop",
-   "name": "National Level Hackathon 2027",
+   "name": "National Level Hackathon 2027 on 29th and 30th of January 2027",
    "org": "Thakur Institute of Management Studies, Career Development and Research (TIMSCDR), Mumbai",
    "url": "https://unstop.com/hackathons/national-level-hackathon-2027-thakur-institute-of-management-studies-career-development-and-research-timscdr--1747444",
    "region": "India",
@@ -4595,7 +4649,7 @@
     "AI"
    ],
    "notable": false,
-   "firstSeen": "2026-12-26T15:18:18.991Z"
+   "firstSeen": "2027-01-02T13:40:15.873Z"
   },
   {
    "id": "claude-bharatbuildersprize2027",
@@ -5392,6 +5446,31 @@
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
   {
+   "id": "unstop-1903749",
+   "source": "Unstop",
+   "name": "HACK HEIST 3.0",
+   "org": "Meerut Institute of Engineering & Technology (MIET) in Meerut, Uttar Pradesh",
+   "url": "https://unstop.com/hackathons/hack-heist-30-meerut-institute-of-engineering-technology-miet-in-meerut-uttar-pradesh-1903749",
+   "region": "India",
+   "mode": "offline",
+   "place": "Meerut, Uttar Pradesh",
+   "starts": "",
+   "ends": "",
+   "deadline": "2027-01-17T18:29:00.000Z",
+   "approx": false,
+   "paid": false,
+   "prizeInr": 0,
+   "prizeUsd": 0,
+   "prize": "",
+   "team": "2-4",
+   "travel": "",
+   "topics": [
+    "AI"
+   ],
+   "notable": false,
+   "firstSeen": "2027-01-02T13:40:15.873Z"
+  },
+  {
    "id": "unstop-1899284",
    "source": "Unstop",
    "name": "DEVWARS",
@@ -5746,31 +5825,6 @@
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
   {
-   "id": "unstop-1888883",
-   "source": "Unstop",
-   "name": "Hackathon-AI for Business Reinvention",
-   "org": "Thiagarajar School of Management (TSM), Tamil Nadu",
-   "url": "https://unstop.com/hackathons/hackathon-ai-for-business-reinvention-yukti-27-thiagarajar-school-of-management-tsm-tamil-nadu-1888883",
-   "region": "India",
-   "mode": "offline",
-   "place": "Madurai, Tamil Nadu",
-   "starts": "",
-   "ends": "",
-   "deadline": "2027-01-19T18:29:00.000Z",
-   "approx": false,
-   "paid": false,
-   "prizeInr": 50000,
-   "prizeUsd": 0,
-   "prize": "₹50,000",
-   "team": "2-3",
-   "travel": "",
-   "topics": [
-    "AI"
-   ],
-   "notable": true,
-   "firstSeen": "2026-12-31T14:39:16.273Z"
-  },
-  {
    "id": "unstop-1862324",
    "source": "Unstop",
    "name": "Turbo Horizon 1.0",
@@ -5817,6 +5871,31 @@
    "topics": [],
    "notable": false,
    "firstSeen": "2026-12-31T05:20:21.933Z"
+  },
+  {
+   "id": "unstop-1888883",
+   "source": "Unstop",
+   "name": "Hackathon-AI for Business Reinvention",
+   "org": "Thiagarajar School of Management (TSM), Tamil Nadu",
+   "url": "https://unstop.com/hackathons/hackathon-ai-for-business-reinvention-yukti-27-thiagarajar-school-of-management-tsm-tamil-nadu-1888883",
+   "region": "India",
+   "mode": "offline",
+   "place": "Madurai, Tamil Nadu",
+   "starts": "",
+   "ends": "",
+   "deadline": "2027-01-19T18:29:00.000Z",
+   "approx": false,
+   "paid": false,
+   "prizeInr": 50000,
+   "prizeUsd": 0,
+   "prize": "₹50,000",
+   "team": "2-3",
+   "travel": "",
+   "topics": [
+    "AI"
+   ],
+   "notable": true,
+   "firstSeen": "2026-12-31T14:39:16.273Z"
   },
   {
    "id": "unstop-1891373",
@@ -7107,6 +7186,29 @@
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
   {
+   "id": "unstop-1906958",
+   "source": "Unstop",
+   "name": "PU Code Hackathon 4.0 | ₹3 Lakh Prize Pool",
+   "org": "Parul University",
+   "url": "https://unstop.com/hackathons/pu-code-hackathon-40-rs3-lakh-prize-pool-parul-university-1906958",
+   "region": "India",
+   "mode": "offline",
+   "place": "Vadodara, Gujarat",
+   "starts": "",
+   "ends": "",
+   "deadline": "2027-01-25T18:29:00.000Z",
+   "approx": false,
+   "paid": false,
+   "prizeInr": 300000,
+   "prizeUsd": 0,
+   "prize": "₹3,00,000",
+   "team": "1-4",
+   "travel": "",
+   "topics": [],
+   "notable": true,
+   "firstSeen": "2027-01-02T13:40:15.873Z"
+  },
+  {
    "id": "unstop-1894840",
    "source": "Unstop",
    "name": "OBSCURA_27",
@@ -7295,6 +7397,57 @@
    "note": "Not confirmed yet, so check the event page. Entry fee not listed. From the Devfolio listing: applications open 30 Dec and close at midnight as 28 Jan begins",
    "notable": false,
    "firstSeen": "2026-12-29T12:57:27.096Z"
+  },
+  {
+   "id": "unstop-1911309",
+   "source": "Unstop",
+   "name": "HackXetra | TechXetra 2027 x Tezpur University",
+   "org": "Tezpur University",
+   "url": "https://unstop.com/hackathons/hackxetra-techxetra-2027-x-tezpur-university-tezpur-university-1911309",
+   "region": "India",
+   "mode": "offline",
+   "place": "Tezpur, Assam",
+   "starts": "",
+   "ends": "",
+   "deadline": "2027-01-27T18:29:00.000Z",
+   "approx": false,
+   "paid": false,
+   "prizeInr": 0,
+   "prizeUsd": 0,
+   "prize": "",
+   "team": "2-5",
+   "travel": "",
+   "topics": [
+    "AI"
+   ],
+   "notable": false,
+   "firstSeen": "2027-01-02T13:40:15.873Z"
+  },
+  {
+   "id": "unstop-1909602",
+   "source": "Unstop",
+   "name": "AgentSprint India 2027: AI Agent Hackathon",
+   "org": "Studio Hexraei",
+   "url": "https://unstop.com/hackathons/agentsprint-india-2027-ai-agent-hackathon-studio-hexraei-1909602",
+   "region": "India",
+   "mode": "online",
+   "place": "Online",
+   "starts": "",
+   "ends": "",
+   "deadline": "2027-01-28T18:29:00.000Z",
+   "approx": false,
+   "paid": false,
+   "prizeInr": 70000,
+   "prizeUsd": 0,
+   "prize": "₹70,000",
+   "team": "1-5",
+   "travel": "",
+   "topics": [
+    "AI",
+    "Agents"
+   ],
+   "notable": true,
+   "firstSeen": "2027-01-02T13:40:15.873Z"
   },
   {
    "id": "unstop-1907017",
@@ -8700,6 +8853,29 @@
    "firstSeen": "2026-12-26T15:18:18.991Z"
   },
   {
+   "id": "unstop-1889868",
+   "source": "Unstop",
+   "name": "Hack With Mumbai 4.0",
+   "org": "Bharati Vidyapeeth Deemed University Department of Engineering and Technology, Navi Mumbai",
+   "url": "https://unstop.com/hackathons/hack-with-mumbai-40-bharati-vidyapeeth-deemed-university-department-of-engineering-and-technology-navi-mumbai-1889868",
+   "region": "India",
+   "mode": "offline",
+   "place": "Navi Mumbai, Maharashtra",
+   "starts": "",
+   "ends": "",
+   "deadline": "2027-02-14T18:29:00.000Z",
+   "approx": false,
+   "paid": true,
+   "prizeInr": 0,
+   "prizeUsd": 0,
+   "prize": "",
+   "team": "2-4",
+   "travel": "",
+   "topics": [],
+   "notable": false,
+   "firstSeen": "2027-01-02T13:40:15.873Z"
+  },
+  {
    "id": "devpost-31905",
    "source": "Devpost",
    "name": "Teens in AI Global Challenge 2027",
@@ -8793,6 +8969,32 @@
    "topics": [],
    "notable": true,
    "firstSeen": "2026-12-26T15:18:18.991Z"
+  },
+  {
+   "id": "unstop-1911508",
+   "source": "Unstop",
+   "name": "BUILD WITH ADAPTION",
+   "org": "National Institute of Technology (NIT), Delhi",
+   "url": "https://unstop.com/hackathons/build-with-adaption-national-institute-of-technology-nit-delhi-1911508",
+   "region": "India",
+   "mode": "offline",
+   "place": "Delhi",
+   "starts": "",
+   "ends": "",
+   "deadline": "2027-02-20T18:29:00.000Z",
+   "approx": false,
+   "paid": false,
+   "prizeInr": 0,
+   "prizeUsd": 0,
+   "prize": "",
+   "team": "1",
+   "travel": "",
+   "topics": [
+    "AI",
+    "Data"
+   ],
+   "notable": true,
+   "firstSeen": "2027-01-02T13:40:15.873Z"
   },
   {
    "id": "unstop-1880576",
